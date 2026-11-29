@@ -33,9 +33,21 @@ const palpites = {
       "0553"
     ],
     "frases": [
-      "10h - MALUCA - Resultado do dia 29/11/2026 (Domingo)\nDeu Dezena, Palpite 8693 no 3º Prêmio!",
-      "10h - MALUCA - Resultado do dia 29/11/2026 (Domingo)\nDeu Dezena, Palpite 8093 no 3º Prêmio!",
-      "10h - MALUCA - Resultado do dia 29/11/2026 (Domingo)\nDeu Dezena, Palpite 8393 no 3º Prêmio!"
+      "10h - MALUCA - Resultado do dia 29/11/2026 (Domingo)\nDeu Dezena, Palpite 3593 no 3º Prêmio!",
+      "10h - MALUCA - Resultado do dia 29/11/2026 (Domingo)\nDeu Dezena, Palpite 3693 no 3º Prêmio!",
+      "10h - MALUCA - Resultado do dia 29/11/2026 (Domingo)\nDeu Dezena, Palpite 3793 no 3º Prêmio!",
+      "10h - MALUCA - Resultado do dia 29/11/2026 (Domingo)\nDeu Centena, Palpite 3515 no 5º Prêmio!",
+      "10h - MALUCA - Resultado do dia 29/11/2026 (Domingo)\nDeu Dezena, Palpite 3515 no 5º Prêmio!",
+      "10h - MALUCA - Resultado do dia 29/11/2026 (Domingo)\nDeu Dezena, Palpite 3615 no 5º Prêmio!",
+      "10h - MALUCA - Resultado do dia 29/11/2026 (Domingo)\nDeu Dezena, Palpite 3715 no 5º Prêmio!",
+      "10h - MALUCA - Resultado do dia 29/11/2026 (Domingo)\nDeu Dezena, Palpite 3553 no 6º Prêmio!",
+      "10h - MALUCA - Resultado do dia 29/11/2026 (Domingo)\nDeu Centena, Palpite 3653 no 6º Prêmio!",
+      "10h - MALUCA - Resultado do dia 29/11/2026 (Domingo)\nDeu Dezena, Palpite 3653 no 6º Prêmio!",
+      "10h - MALUCA - Resultado do dia 29/11/2026 (Domingo)\nDeu Dezena, Palpite 3753 no 6º Prêmio!",
+      "10h - MALUCA - Resultado do dia 29/11/2026 (Domingo)\nDeu Dezena, Palpite 0553 no 6º Prêmio!",
+      "10h - MALUCA - Resultado do dia 29/11/2026 (Domingo)\nDeu Dezena, Palpite 3596 no 9º Prêmio!",
+      "10h - MALUCA - Resultado do dia 29/11/2026 (Domingo)\nDeu Dezena, Palpite 3696 no 9º Prêmio!",
+      "10h - MALUCA - Resultado do dia 29/11/2026 (Domingo)\nDeu Dezena, Palpite 3796 no 9º Prêmio!"
     ]
   },
   "BAHIA": {
@@ -72,9 +84,16 @@ const palpites = {
       "6353"
     ],
     "frases": [
-      "10h - BA - Resultado do dia 29/11/2026 (Domingo)\nDeu Dezena, Palpite 7063 no 9º Prêmio!",
-      "10h - BA - Resultado do dia 29/11/2026 (Domingo)\nDeu Dezena, Palpite 7163 no 9º Prêmio!",
-      "10h - BA - Resultado do dia 29/11/2026 (Domingo)\nDeu Dezena, Palpite 7263 no 9º Prêmio!"
+      "10h - BA - Resultado do dia 29/11/2026 (Domingo)\nDeu Milhar, Palpite 5372 no 4º Prêmio!",
+      "10h - BA - Resultado do dia 29/11/2026 (Domingo)\nDeu Dezena, Palpite 5672 no 4º Prêmio!",
+      "10h - BA - Resultado do dia 29/11/2026 (Domingo)\nDeu Dezena, Palpite 5772 no 4º Prêmio!",
+      "10h - BA - Resultado do dia 29/11/2026 (Domingo)\nDeu Centena, Palpite 5302 no 6º Prêmio!",
+      "10h - BA - Resultado do dia 29/11/2026 (Domingo)\nDeu Dezena, Palpite 5302 no 6º Prêmio!",
+      "10h - BA - Resultado do dia 29/11/2026 (Domingo)\nDeu Dezena, Palpite 5602 no 6º Prêmio!",
+      "10h - BA - Resultado do dia 29/11/2026 (Domingo)\nDeu Dezena, Palpite 5702 no 6º Prêmio!",
+      "10h - BA - Resultado do dia 29/11/2026 (Domingo)\nDeu Dezena, Palpite 5375 no 10º Prêmio!",
+      "10h - BA - Resultado do dia 29/11/2026 (Domingo)\nDeu Dezena, Palpite 5675 no 10º Prêmio!",
+      "10h - BA - Resultado do dia 29/11/2026 (Domingo)\nDeu Milhar, Palpite 5775 no 10º Prêmio!"
     ]
   },
   "LOTECE": {
@@ -248,6 +267,41 @@ const palpites = {
       "0011"
     ],
     "frases": [
+      "Resultado do Jogo do Bicho PB, Paratodos 09:45\nDeu Dezena, Palpite 5100 no 10º Prêmio!",
+      "Resultado do Jogo do Bicho PB, Paratodos 09:45\nDeu Dezena, Palpite 5400 no 10º Prêmio!",
+      "Resultado do Jogo do Bicho PB, Paratodos 09:45\nDeu Dezena, Palpite 5700 no 10º Prêmio!",
+      "Resultado do Jogo do Bicho PB, Paratodos 09:45\nDeu Dezena, Palpite 4048 no 3º Prêmio!",
+      "Resultado do Jogo do Bicho PB, Paratodos 09:45\nDeu Centena, Palpite 4548 no 3º Prêmio!",
+      "Resultado do Jogo do Bicho PB, Paratodos 09:45\nDeu Dezena, Palpite 4548 no 3º Prêmio!",
+      "Resultado do Jogo do Bicho PB, Paratodos 09:45\nDeu Dezena, Palpite 4848 no 3º Prêmio!",
+      "Resultado do Jogo do Bicho PB, Paratodos 09:45\nDeu Dezena, Palpite 4051 no 4º Prêmio!",
+      "Resultado do Jogo do Bicho PB, Paratodos 09:45\nDeu Dezena, Palpite 4551 no 4º Prêmio!",
+      "Resultado do Jogo do Bicho PB, Paratodos 09:45\nDeu Centena, Palpite 4851 no 4º Prêmio!",
+      "Resultado do Jogo do Bicho PB, Paratodos 09:45\nDeu Dezena, Palpite 4851 no 4º Prêmio!",
+      "Resultado do Jogo do Bicho PB, Paratodos 09:45\nDeu Dezena, Palpite 4010 no 6º Prêmio!",
+      "Resultado do Jogo do Bicho PB, Paratodos 09:45\nDeu Milhar, Palpite 4510 no 6º Prêmio!",
+      "Resultado do Jogo do Bicho PB, Paratodos 09:45\nDeu Dezena, Palpite 4810 no 6º Prêmio!",
+      "Resultado do Jogo do Bicho PB, Paratodos 09:45\nDeu Dezena, Palpite 0010 no 6º Prêmio!",
+      "Resultado do Jogo do Bicho PB, Paratodos 09:45\nDeu Centena, Palpite 4058 no 7º Prêmio!",
+      "Resultado do Jogo do Bicho PB, Paratodos 09:45\nDeu Dezena, Palpite 4058 no 7º Prêmio!",
+      "Resultado do Jogo do Bicho PB, Paratodos 09:45\nDeu Dezena, Palpite 4558 no 7º Prêmio!",
+      "Resultado do Jogo do Bicho PB, Paratodos 09:45\nDeu Dezena, Palpite 4858 no 7º Prêmio!",
+      "Resultado do Jogo do Bicho PB, Paratodos 09:45\nDeu Dezena, Palpite 4048 no 3º Prêmio!",
+      "Resultado do Jogo do Bicho PB, Paratodos 09:45\nDeu Centena, Palpite 4548 no 3º Prêmio!",
+      "Resultado do Jogo do Bicho PB, Paratodos 09:45\nDeu Dezena, Palpite 4548 no 3º Prêmio!",
+      "Resultado do Jogo do Bicho PB, Paratodos 09:45\nDeu Dezena, Palpite 4848 no 3º Prêmio!",
+      "Resultado do Jogo do Bicho PB, Paratodos 09:45\nDeu Dezena, Palpite 4051 no 4º Prêmio!",
+      "Resultado do Jogo do Bicho PB, Paratodos 09:45\nDeu Dezena, Palpite 4551 no 4º Prêmio!",
+      "Resultado do Jogo do Bicho PB, Paratodos 09:45\nDeu Centena, Palpite 4851 no 4º Prêmio!",
+      "Resultado do Jogo do Bicho PB, Paratodos 09:45\nDeu Dezena, Palpite 4851 no 4º Prêmio!",
+      "Resultado do Jogo do Bicho PB, Paratodos 09:45\nDeu Dezena, Palpite 4010 no 6º Prêmio!",
+      "Resultado do Jogo do Bicho PB, Paratodos 09:45\nDeu Milhar, Palpite 4510 no 6º Prêmio!",
+      "Resultado do Jogo do Bicho PB, Paratodos 09:45\nDeu Dezena, Palpite 4810 no 6º Prêmio!",
+      "Resultado do Jogo do Bicho PB, Paratodos 09:45\nDeu Dezena, Palpite 0010 no 6º Prêmio!",
+      "Resultado do Jogo do Bicho PB, Paratodos 09:45\nDeu Centena, Palpite 4058 no 7º Prêmio!",
+      "Resultado do Jogo do Bicho PB, Paratodos 09:45\nDeu Dezena, Palpite 4058 no 7º Prêmio!",
+      "Resultado do Jogo do Bicho PB, Paratodos 09:45\nDeu Dezena, Palpite 4558 no 7º Prêmio!",
+      "Resultado do Jogo do Bicho PB, Paratodos 09:45\nDeu Dezena, Palpite 4858 no 7º Prêmio!",
       "Resultado do Jogo do Bicho PB, Paratodos 09:45\nDeu Dezena, Palpite 4048 no 3º Prêmio!",
       "Resultado do Jogo do Bicho PB, Paratodos 09:45\nDeu Centena, Palpite 4548 no 3º Prêmio!",
       "Resultado do Jogo do Bicho PB, Paratodos 09:45\nDeu Dezena, Palpite 4548 no 3º Prêmio!",
