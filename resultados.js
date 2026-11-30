@@ -534,6 +534,77 @@ const resultado = {
       ]
     },
     {
+      "titulo": "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 10:45",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "4486",
+          "22",
+          "Tigre"
+        ],
+        [
+          "2º",
+          "6298",
+          "25",
+          "Vaca"
+        ],
+        [
+          "3º",
+          "3016",
+          "04",
+          "Borboleta"
+        ],
+        [
+          "4º",
+          "6078",
+          "20",
+          "Peru"
+        ],
+        [
+          "5º",
+          "5275",
+          "19",
+          "Pavão"
+        ],
+        [
+          "6º",
+          "4636",
+          "09",
+          "Cobra"
+        ],
+        [
+          "7º",
+          "4200",
+          "25",
+          "Vaca"
+        ],
+        [
+          "8º",
+          "8917",
+          "05",
+          "Cachorro"
+        ],
+        [
+          "9º",
+          "6868",
+          "17",
+          "Macaco"
+        ],
+        [
+          "10º",
+          "9774",
+          "19",
+          "Pavão"
+        ]
+      ]
+    },
+    {
       "titulo": "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45",
       "conteudo": [
         [
@@ -601,6 +672,77 @@ const resultado = {
           "9887",
           "22",
           "Tigre"
+        ]
+      ]
+    },
+    {
+      "titulo": "Resultado do Jogo do Bicho LOTEP - PB, 10:45",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "8125",
+          "07",
+          "Carneiro"
+        ],
+        [
+          "2º",
+          "3095",
+          "24",
+          "Veado"
+        ],
+        [
+          "3º",
+          "6659",
+          "15",
+          "Jacaré"
+        ],
+        [
+          "4º",
+          "4895",
+          "24",
+          "Veado"
+        ],
+        [
+          "5º",
+          "6713",
+          "04",
+          "Borboleta"
+        ],
+        [
+          "6º",
+          "8364",
+          "16",
+          "Leão"
+        ],
+        [
+          "7º",
+          "1068",
+          "17",
+          "Macaco"
+        ],
+        [
+          "8º",
+          "2959",
+          "15",
+          "Jacaré"
+        ],
+        [
+          "9º",
+          "5595",
+          "24",
+          "Veado"
+        ],
+        [
+          "10º",
+          "7473",
+          "19",
+          "Pavão"
         ]
       ]
     }
