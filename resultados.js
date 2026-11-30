@@ -147,7 +147,7 @@ const resultado = {
   ],
   "LOTECE": [
     {
-      "titulo": "Resultado do Jogo do Bicho A FEDERAL DO BRASIL CE - Ceará Federal",
+      "titulo": "Resultado do Jogo do Bicho LOTECE - CE, 11:00 (manhã)",
       "conteudo": [
         [
           "Prêmio",
@@ -157,45 +157,63 @@ const resultado = {
         ],
         [
           "1º",
-          "2204",
-          "01",
-          "Avestruz"
+          "4214",
+          "04",
+          "Borboleta"
         ],
         [
           "2º",
-          "1140",
-          "10",
-          "Coelho"
+          "6481",
+          "21",
+          "Touro"
         ],
         [
           "3º",
-          "2659",
+          "7858",
           "15",
           "Jacaré"
         ],
         [
           "4º",
-          "1341",
-          "11",
-          "Cavalo"
+          "7917",
+          "05",
+          "Cachorro"
         ],
         [
           "5º",
-          "3775",
-          "19",
-          "Pavão"
+          "7337",
+          "10",
+          "Coelho"
         ],
         [
-          "6º · Soma6º prêmio, soma",
-          "1119",
-          "",
-          ""
+          "6º",
+          "4481",
+          "21",
+          "Touro"
         ],
         [
-          "7º · Mult.7º prêmio, multiplicação",
-          "232",
-          "",
-          ""
+          "7º",
+          "4140",
+          "10",
+          "Coelho"
+        ],
+        [
+          "8º",
+          "2233",
+          "09",
+          "Cobra"
+        ],
+        [
+          "9º",
+          "9296",
+          "24",
+          "Veado"
+        ],
+        [
+          "10º",
+          "7853",
+          "14",
+          "Gato"
         ]
       ]
     }
