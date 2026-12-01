@@ -2446,7 +2446,7 @@ const resultado = {
   ],
   "PT SP": [
     {
-      "titulo": "Resultado do Jogo do Bicho SP, 20hs - PTN SP",
+      "titulo": "Resultado do Jogo do Bicho SP, 08hs - PTSP",
       "conteudo": [
         [
           "Prêmio",
@@ -2456,144 +2456,50 @@ const resultado = {
         ],
         [
           "1º",
-          "9197",
+          "0185",
+          "22",
+          "Tigre"
+        ],
+        [
+          "2º",
+          "6152",
+          "13",
+          "Galo"
+        ],
+        [
+          "3º",
+          "6464",
+          "16",
+          "Leão"
+        ],
+        [
+          "4º",
+          "3197",
           "25",
           "Vaca"
         ],
         [
-          "2º",
-          "0148",
-          "12",
-          "Elefante"
-        ],
-        [
-          "3º",
-          "6110",
-          "03",
-          "Burro"
-        ],
-        [
-          "4º",
-          "9515",
-          "04",
-          "Borboleta"
-        ],
-        [
           "5º",
-          "9027",
-          "07",
-          "Carneiro"
-        ],
-        [
-          "6º · Soma6º prêmio, soma",
-          "3997",
-          "",
-          ""
-        ],
-        [
-          "7º · Mult.7º prêmio, multiplicação",
-          "361",
-          "",
-          ""
-        ]
-      ]
-    },
-    {
-      "titulo": "Resultado do Jogo do Bicho SP, 20hs - PTN SP",
-      "conteudo": [
-        [
-          "Prêmio",
-          "Milhar",
-          "Grupo",
-          "Bicho"
-        ],
-        [
-          "6º",
-          "9069",
-          "18",
-          "Porco"
-        ],
-        [
-          "7º",
-          "1115",
-          "04",
-          "Borboleta"
-        ],
-        [
-          "8º",
-          "9411",
-          "03",
-          "Burro"
-        ],
-        [
-          "9º",
-          "7805",
-          "02",
-          "Águia"
-        ],
-        [
-          "10º",
-          "1397",
-          "25",
-          "Vaca"
-        ]
-      ]
-    },
-    {
-      "titulo": "Resultado do Jogo do Bicho SP, 19hs - PTSP",
-      "conteudo": [
-        [
-          "Prêmio",
-          "Milhar",
-          "Grupo",
-          "Bicho"
-        ],
-        [
-          "1º",
-          "3521",
-          "06",
-          "Cabra"
-        ],
-        [
-          "2º",
-          "0809",
-          "03",
-          "Burro"
-        ],
-        [
-          "3º",
-          "8071",
-          "18",
-          "Porco"
-        ],
-        [
-          "4º",
-          "8747",
-          "12",
-          "Elefante"
-        ],
-        [
-          "5º",
-          "3157",
+          "8257",
           "15",
           "Jacaré"
         ],
         [
           "6º · Soma6º prêmio, soma",
-          "4305",
+          "4255",
           "",
           ""
         ],
         [
           "7º · Mult.7º prêmio, multiplicação",
-          "848",
+          "138",
           "",
           ""
         ]
       ]
     },
     {
-      "titulo": "Resultado do Jogo do Bicho SP, 19hs - PTSP",
+      "titulo": "Resultado do Jogo do Bicho SP, 08hs - PTSP",
       "conteudo": [
         [
           "Prêmio",
@@ -2603,556 +2509,33 @@ const resultado = {
         ],
         [
           "6º",
-          "3088",
-          "22",
-          "Tigre"
+          "0663",
+          "16",
+          "Leão"
         ],
         [
           "7º",
-          "5807",
-          "02",
-          "Águia"
-        ],
-        [
-          "8º",
-          "2074",
-          "19",
-          "Pavão"
-        ],
-        [
-          "9º",
-          "1917",
-          "05",
-          "Cachorro"
-        ],
-        [
-          "10º",
-          "7191",
-          "23",
-          "Urso"
-        ]
-      ]
-    },
-    {
-      "titulo": "Resultado do Jogo do Bicho SP, 17hs - PTSP",
-      "conteudo": [
-        [
-          "Prêmio",
-          "Milhar",
-          "Grupo",
-          "Bicho"
-        ],
-        [
-          "1º",
-          "3054",
-          "14",
-          "Gato"
-        ],
-        [
-          "2º",
-          "5037",
-          "10",
-          "Coelho"
-        ],
-        [
-          "3º",
-          "1218",
-          "05",
-          "Cachorro"
-        ],
-        [
-          "4º",
-          "4486",
-          "22",
-          "Tigre"
-        ],
-        [
-          "5º",
-          "6716",
-          "04",
-          "Borboleta"
-        ],
-        [
-          "6º · Soma6º prêmio, soma",
-          "0511",
-          "",
-          ""
-        ],
-        [
-          "7º · Mult.7º prêmio, multiplicação",
-          "382",
-          "",
-          ""
-        ]
-      ]
-    },
-    {
-      "titulo": "Resultado do Jogo do Bicho SP, 17hs - PTSP",
-      "conteudo": [
-        [
-          "Prêmio",
-          "Milhar",
-          "Grupo",
-          "Bicho"
-        ],
-        [
-          "6º",
-          "3514",
-          "04",
-          "Borboleta"
-        ],
-        [
-          "7º",
-          "0024",
-          "06",
-          "Cabra"
-        ],
-        [
-          "8º",
-          "5318",
-          "05",
-          "Cachorro"
-        ],
-        [
-          "9º",
-          "4786",
-          "22",
-          "Tigre"
-        ],
-        [
-          "10º",
-          "4153",
-          "14",
-          "Gato"
-        ]
-      ]
-    },
-    {
-      "titulo": "Resultado do Jogo do Bicho SP, 13hs - PTSP",
-      "conteudo": [
-        [
-          "Prêmio",
-          "Milhar",
-          "Grupo",
-          "Bicho"
-        ],
-        [
-          "1º",
-          "7074",
-          "19",
-          "Pavão"
-        ],
-        [
-          "2º",
-          "7975",
-          "19",
-          "Pavão"
-        ],
-        [
-          "3º",
-          "2143",
+          "1141",
           "11",
           "Cavalo"
         ],
         [
-          "4º",
-          "7787",
-          "22",
-          "Tigre"
-        ],
-        [
-          "5º",
-          "4108",
-          "02",
-          "Águia"
-        ],
-        [
-          "6º · Soma6º prêmio, soma",
-          "9087",
-          "",
-          ""
-        ],
-        [
-          "7º · Mult.7º prêmio, multiplicação",
-          "415",
-          "",
-          ""
-        ]
-      ]
-    },
-    {
-      "titulo": "Resultado do Jogo do Bicho SP, 13hs - PTSP",
-      "conteudo": [
-        [
-          "Prêmio",
-          "Milhar",
-          "Grupo",
-          "Bicho"
-        ],
-        [
-          "6º",
-          "7727",
-          "07",
-          "Carneiro"
-        ],
-        [
-          "7º",
-          "0917",
-          "05",
-          "Cachorro"
-        ],
-        [
           "8º",
-          "7748",
+          "8569",
+          "18",
+          "Porco"
+        ],
+        [
+          "9º",
+          "5247",
           "12",
           "Elefante"
         ],
         [
-          "9º",
-          "4537",
-          "10",
-          "Coelho"
-        ],
-        [
           "10º",
-          "0016",
-          "04",
-          "Borboleta"
-        ]
-      ]
-    },
-    {
-      "titulo": "Resultado do Jogo do Bicho SP, 12:00 - PTSP",
-      "conteudo": [
-        [
-          "Prêmio",
-          "Milhar",
-          "Grupo",
-          "Bicho"
-        ],
-        [
-          "1º",
-          "0736",
-          "09",
-          "Cobra"
-        ],
-        [
-          "2º",
-          "0166",
-          "17",
-          "Macaco"
-        ],
-        [
-          "3º",
-          "8098",
-          "25",
-          "Vaca"
-        ],
-        [
-          "4º",
-          "5536",
-          "09",
-          "Cobra"
-        ],
-        [
-          "5º",
-          "1286",
-          "22",
-          "Tigre"
-        ],
-        [
-          "6º · Soma6º prêmio, soma",
-          "5822",
-          "",
-          ""
-        ],
-        [
-          "7º · Mult.7º prêmio, multiplicação",
-          "122",
-          "",
-          ""
-        ]
-      ]
-    },
-    {
-      "titulo": "Resultado do Jogo do Bicho SP, 10hs - PTSP",
-      "conteudo": [
-        [
-          "Prêmio",
-          "Milhar",
-          "Grupo",
-          "Bicho"
-        ],
-        [
-          "1º",
-          "8780",
-          "20",
-          "Peru"
-        ],
-        [
-          "2º",
-          "6593",
-          "24",
-          "Veado"
-        ],
-        [
-          "3º",
-          "8209",
-          "03",
-          "Burro"
-        ],
-        [
-          "4º",
-          "6788",
-          "22",
-          "Tigre"
-        ],
-        [
-          "5º",
-          "6553",
-          "14",
-          "Gato"
-        ],
-        [
-          "6º · Soma6º prêmio, soma",
-          "6923",
-          "",
-          ""
-        ],
-        [
-          "7º · Mult.7º prêmio, multiplicação",
-          "886",
-          "",
-          ""
-        ]
-      ]
-    },
-    {
-      "titulo": "Resultado do Jogo do Bicho SP, 10hs - PTSP",
-      "conteudo": [
-        [
-          "Prêmio",
-          "Milhar",
-          "Grupo",
-          "Bicho"
-        ],
-        [
-          "6º",
-          "8686",
-          "22",
-          "Tigre"
-        ],
-        [
-          "7º",
-          "7527",
-          "07",
-          "Carneiro"
-        ],
-        [
-          "8º",
-          "8908",
-          "02",
-          "Águia"
-        ],
-        [
-          "9º",
-          "0398",
-          "25",
-          "Vaca"
-        ],
-        [
-          "10º",
-          "2442",
-          "11",
-          "Cavalo"
-        ]
-      ]
-    },
-    {
-      "titulo": "Resultado do Jogo do Bicho SP, 08hs - PTSP",
-      "conteudo": [
-        [
-          "Prêmio",
-          "Milhar",
-          "Grupo",
-          "Bicho"
-        ],
-        [
-          "1º",
-          "3775",
+          "9875",
           "19",
           "Pavão"
-        ],
-        [
-          "2º",
-          "2467",
-          "17",
-          "Macaco"
-        ],
-        [
-          "3º",
-          "3788",
-          "22",
-          "Tigre"
-        ],
-        [
-          "4º",
-          "2412",
-          "03",
-          "Burro"
-        ],
-        [
-          "5º",
-          "7473",
-          "19",
-          "Pavão"
-        ],
-        [
-          "6º · Soma6º prêmio, soma",
-          "9915",
-          "",
-          ""
-        ],
-        [
-          "7º · Mult.7º prêmio, multiplicação",
-          "312",
-          "",
-          ""
-        ]
-      ]
-    },
-    {
-      "titulo": "Resultado do Jogo do Bicho SP, 08hs - PTSP",
-      "conteudo": [
-        [
-          "Prêmio",
-          "Milhar",
-          "Grupo",
-          "Bicho"
-        ],
-        [
-          "6º",
-          "3232",
-          "08",
-          "Camelo"
-        ],
-        [
-          "7º",
-          "7474",
-          "19",
-          "Pavão"
-        ],
-        [
-          "8º",
-          "7681",
-          "21",
-          "Touro"
-        ],
-        [
-          "9º",
-          "5782",
-          "21",
-          "Touro"
-        ],
-        [
-          "10º",
-          "4084",
-          "21",
-          "Touro"
-        ]
-      ]
-    },
-    {
-      "titulo": "Resultado do Jogo do Bicho SP, 15:30 - BANDEIRANTES",
-      "conteudo": [
-        [
-          "Prêmio",
-          "Milhar",
-          "Grupo",
-          "Bicho"
-        ],
-        [
-          "1º",
-          "2021",
-          "06",
-          "Cabra"
-        ],
-        [
-          "2º",
-          "3211",
-          "03",
-          "Burro"
-        ],
-        [
-          "3º",
-          "2953",
-          "14",
-          "Gato"
-        ],
-        [
-          "4º",
-          "7916",
-          "04",
-          "Borboleta"
-        ],
-        [
-          "5º",
-          "6401",
-          "01",
-          "Avestruz"
-        ],
-        [
-          "6º · Soma6º prêmio, soma",
-          "2502",
-          "",
-          ""
-        ],
-        [
-          "7º · Mult.7º prêmio, multiplicação",
-          "489",
-          "",
-          ""
-        ]
-      ]
-    },
-    {
-      "titulo": "Resultado do Jogo do Bicho SP, 15:30 - BANDEIRANTES",
-      "conteudo": [
-        [
-          "Prêmio",
-          "Milhar",
-          "Grupo",
-          "Bicho"
-        ],
-        [
-          "6º",
-          "2327",
-          "07",
-          "Carneiro"
-        ],
-        [
-          "7º",
-          "0299",
-          "25",
-          "Vaca"
-        ],
-        [
-          "8º",
-          "2151",
-          "13",
-          "Galo"
-        ],
-        [
-          "9º",
-          "1136",
-          "09",
-          "Cobra"
-        ],
-        [
-          "10º",
-          "8415",
-          "04",
-          "Borboleta"
         ]
       ]
     }
