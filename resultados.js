@@ -1,6 +1,77 @@
 const resultado = {
   "BAHIA MALUCA": [
     {
+      "titulo": "21h - MALUCA - BA - Resultado do dia 30/11/2026 (Segunda-feira)",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "6889",
+          "23",
+          "Urso"
+        ],
+        [
+          "2º",
+          "2592",
+          "23",
+          "Urso"
+        ],
+        [
+          "3º",
+          "4286",
+          "22",
+          "Tigre"
+        ],
+        [
+          "4º",
+          "8313",
+          "04",
+          "Borboleta"
+        ],
+        [
+          "5º",
+          "2949",
+          "13",
+          "Galo"
+        ],
+        [
+          "6º",
+          "5358",
+          "15",
+          "Jacaré"
+        ],
+        [
+          "7º",
+          "8185",
+          "22",
+          "Tigre"
+        ],
+        [
+          "8º",
+          "4774",
+          "19",
+          "Pavão"
+        ],
+        [
+          "9º",
+          "1618",
+          "05",
+          "Cachorro"
+        ],
+        [
+          "10º",
+          "1344",
+          "11",
+          "Cavalo"
+        ]
+      ]
+    },
+    {
       "titulo": "19h - MALUCA - BA - Resultado do dia 30/11/2026 (Segunda-feira)",
       "conteudo": [
         [
