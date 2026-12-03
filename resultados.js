@@ -1,6 +1,77 @@
 const resultado = {
   "BAHIA MALUCA": [
     {
+      "titulo": "21h - MALUCA - BA - Resultado do dia 02/12/2026 (Quarta-feira)",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "2002",
+          "01",
+          "Avestruz"
+        ],
+        [
+          "2º",
+          "2769",
+          "18",
+          "Porco"
+        ],
+        [
+          "3º",
+          "4600",
+          "25",
+          "Vaca"
+        ],
+        [
+          "4º",
+          "6812",
+          "03",
+          "Burro"
+        ],
+        [
+          "5º",
+          "0504",
+          "01",
+          "Avestruz"
+        ],
+        [
+          "6º",
+          "1688",
+          "22",
+          "Tigre"
+        ],
+        [
+          "7º",
+          "3596",
+          "24",
+          "Veado"
+        ],
+        [
+          "8º",
+          "8879",
+          "20",
+          "Peru"
+        ],
+        [
+          "9º",
+          "4964",
+          "16",
+          "Leão"
+        ],
+        [
+          "10º",
+          "3396",
+          "24",
+          "Veado"
+        ]
+      ]
+    },
+    {
       "titulo": "20h FEDERAL - MALUCA - BA - Resultado do dia 02/12/2026 (Quarta-feira)",
       "conteudo": [
         [
@@ -286,6 +357,77 @@ const resultado = {
     }
   ],
   "BAHIA": [
+    {
+      "titulo": "21h - BA - Resultado do dia 02/12/2026 (Quarta-feira)",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "6422",
+          "06",
+          "Cabra"
+        ],
+        [
+          "2º",
+          "8670",
+          "18",
+          "Porco"
+        ],
+        [
+          "3º",
+          "1060",
+          "15",
+          "Jacaré"
+        ],
+        [
+          "4º",
+          "2092",
+          "23",
+          "Urso"
+        ],
+        [
+          "5º",
+          "4050",
+          "13",
+          "Galo"
+        ],
+        [
+          "6º",
+          "4831",
+          "08",
+          "Camelo"
+        ],
+        [
+          "7º",
+          "9856",
+          "14",
+          "Gato"
+        ],
+        [
+          "8º",
+          "6798",
+          "25",
+          "Vaca"
+        ],
+        [
+          "9º",
+          "4968",
+          "17",
+          "Macaco"
+        ],
+        [
+          "10º",
+          "6933",
+          "09",
+          "Cobra"
+        ]
+      ]
+    },
     {
       "titulo": "20h FEDERAL - BA - Resultado do dia 02/12/2026 (Quarta-feira)",
       "conteudo": [
@@ -1002,6 +1144,100 @@ const resultado = {
           "6853",
           "14",
           "Gato"
+        ]
+      ]
+    },
+    {
+      "titulo": "Resultado do Jogo do Bicho LOOK - GOIÁS, 21h",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "9946",
+          "12",
+          "Elefante"
+        ],
+        [
+          "2º",
+          "6191",
+          "23",
+          "Urso"
+        ],
+        [
+          "3º",
+          "0991",
+          "23",
+          "Urso"
+        ],
+        [
+          "4º",
+          "2431",
+          "08",
+          "Camelo"
+        ],
+        [
+          "5º",
+          "3529",
+          "08",
+          "Camelo"
+        ],
+        [
+          "6º · Soma6º prêmio, soma",
+          "3088",
+          "",
+          ""
+        ],
+        [
+          "7º · Mult.7º prêmio, multiplicação",
+          "575",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "titulo": "Resultado do Jogo do Bicho LOOK - GOIÁS, 21h",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "6º",
+          "9602",
+          "01",
+          "Avestruz"
+        ],
+        [
+          "7º",
+          "9194",
+          "24",
+          "Veado"
+        ],
+        [
+          "8º",
+          "4993",
+          "24",
+          "Veado"
+        ],
+        [
+          "9º",
+          "6111",
+          "03",
+          "Burro"
+        ],
+        [
+          "10º",
+          "2988",
+          "22",
+          "Tigre"
         ]
       ]
     },
