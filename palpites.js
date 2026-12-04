@@ -84,6 +84,13 @@ const palpites = {
       "6050"
     ],
     "frases": [
+      "10h - BA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 2415 no 1º Prêmio!",
+      "10h - BA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 2515 no 1º Prêmio!",
+      "10h - BA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 2715 no 1º Prêmio!",
+      "10h - BA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 5415 no 1º Prêmio!",
+      "10h - BA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 2407 no 2º Prêmio!",
+      "10h - BA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 2507 no 2º Prêmio!",
+      "10h - BA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 2707 no 2º Prêmio!",
       "10h - BA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 9066 no 3º Prêmio!",
       "10h - BA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 9866 no 3º Prêmio!",
       "10h - BA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 9966 no 3º Prêmio!",
@@ -319,10 +326,6 @@ const palpites = {
       "1275"
     ],
     "frases": [
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 2133 no 1º Prêmio!",
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 2333 no 1º Prêmio!",
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Centena, Palpite 2433 no 1º Prêmio!",
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 2433 no 1º Prêmio!",
       "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 2233 no 1º Prêmio!",
       "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Centena, Palpite 2433 no 1º Prêmio!",
       "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 2433 no 1º Prêmio!",
