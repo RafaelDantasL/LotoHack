@@ -32,7 +32,23 @@ const palpites = {
       "5065",
       "5069"
     ],
-    "frases": []
+    "frases": [
+      "10h - MALUCA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 9066 no 1º Prêmio!",
+      "10h - MALUCA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 9366 no 1º Prêmio!",
+      "10h - MALUCA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 9666 no 1º Prêmio!",
+      "10h - MALUCA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 5066 no 1º Prêmio!",
+      "10h - MALUCA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Centena, Palpite 9065 no 2º Prêmio!",
+      "10h - MALUCA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 9065 no 2º Prêmio!",
+      "10h - MALUCA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 9365 no 2º Prêmio!",
+      "10h - MALUCA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 9665 no 2º Prêmio!",
+      "10h - MALUCA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Centena, Palpite 5065 no 2º Prêmio!",
+      "10h - MALUCA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 5065 no 2º Prêmio!",
+      "10h - MALUCA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 9065 no 10º Prêmio!",
+      "10h - MALUCA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 9365 no 10º Prêmio!",
+      "10h - MALUCA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Centena, Palpite 9665 no 10º Prêmio!",
+      "10h - MALUCA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 9665 no 10º Prêmio!",
+      "10h - MALUCA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 5065 no 10º Prêmio!"
+    ]
   },
   "BAHIA": {
     "palpites": [
@@ -68,13 +84,17 @@ const palpites = {
       "6050"
     ],
     "frases": [
-      "10h - BA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 2415 no 1º Prêmio!",
-      "10h - BA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 2515 no 1º Prêmio!",
-      "10h - BA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 2715 no 1º Prêmio!",
-      "10h - BA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 5415 no 1º Prêmio!",
-      "10h - BA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 2407 no 2º Prêmio!",
-      "10h - BA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 2507 no 2º Prêmio!",
-      "10h - BA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 2707 no 2º Prêmio!"
+      "10h - BA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 9066 no 3º Prêmio!",
+      "10h - BA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 9866 no 3º Prêmio!",
+      "10h - BA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 9966 no 3º Prêmio!",
+      "10h - BA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 9056 no 4º Prêmio!",
+      "10h - BA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Centena, Palpite 9856 no 4º Prêmio!",
+      "10h - BA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 9856 no 4º Prêmio!",
+      "10h - BA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 9956 no 4º Prêmio!",
+      "10h - BA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 6056 no 4º Prêmio!",
+      "10h - BA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 9063 no 7º Prêmio!",
+      "10h - BA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 9863 no 7º Prêmio!",
+      "10h - BA - Resultado do dia 04/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 9963 no 7º Prêmio!"
     ]
   },
   "LOTECE": {
@@ -146,6 +166,19 @@ const palpites = {
       "4765"
     ],
     "frases": [
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 9115 no 2º Prêmio!",
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 9215 no 2º Prêmio!",
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 9615 no 2º Prêmio!",
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Centena, Palpite 9102 no 5º Prêmio!",
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 9102 no 5º Prêmio!",
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 9202 no 5º Prêmio!",
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 9602 no 5º Prêmio!",
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Centena, Palpite 0102 no 5º Prêmio!",
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 0102 no 5º Prêmio!",
+      "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Dezena, Palpite 5765 no 1º Prêmio!",
+      "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Dezena, Palpite 5165 no 1º Prêmio!",
+      "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Dezena, Palpite 5265 no 1º Prêmio!",
+      "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Dezena, Palpite 4765 no 1º Prêmio!",
       "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Dezena, Palpite 5765 no 1º Prêmio!",
       "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Dezena, Palpite 5165 no 1º Prêmio!",
       "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Dezena, Palpite 5265 no 1º Prêmio!",
