@@ -1,6 +1,77 @@
 const resultado = {
   "BAHIA MALUCA": [
     {
+      "titulo": "21h - MALUCA - BA - Resultado do dia 03/12/2026 (Quinta-feira)",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "6044",
+          "11",
+          "Cavalo"
+        ],
+        [
+          "2º",
+          "2463",
+          "16",
+          "Leão"
+        ],
+        [
+          "3º",
+          "6141",
+          "11",
+          "Cavalo"
+        ],
+        [
+          "4º",
+          "7199",
+          "25",
+          "Vaca"
+        ],
+        [
+          "5º",
+          "9618",
+          "05",
+          "Cachorro"
+        ],
+        [
+          "6º",
+          "0774",
+          "19",
+          "Pavão"
+        ],
+        [
+          "7º",
+          "9157",
+          "15",
+          "Jacaré"
+        ],
+        [
+          "8º",
+          "5936",
+          "09",
+          "Cobra"
+        ],
+        [
+          "9º",
+          "2204",
+          "01",
+          "Avestruz"
+        ],
+        [
+          "10º",
+          "4948",
+          "12",
+          "Elefante"
+        ]
+      ]
+    },
+    {
       "titulo": "19h - MALUCA - BA - Resultado do dia 03/12/2026 (Quinta-feira)",
       "conteudo": [
         [
@@ -286,6 +357,77 @@ const resultado = {
     }
   ],
   "BAHIA": [
+    {
+      "titulo": "21h - BA - Resultado do dia 03/12/2026 (Quinta-feira)",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "7626",
+          "07",
+          "Carneiro"
+        ],
+        [
+          "2º",
+          "1140",
+          "10",
+          "Coelho"
+        ],
+        [
+          "3º",
+          "9464",
+          "16",
+          "Leão"
+        ],
+        [
+          "4º",
+          "9134",
+          "09",
+          "Cobra"
+        ],
+        [
+          "5º",
+          "8169",
+          "18",
+          "Porco"
+        ],
+        [
+          "6º",
+          "2590",
+          "23",
+          "Urso"
+        ],
+        [
+          "7º",
+          "2917",
+          "05",
+          "Cachorro"
+        ],
+        [
+          "8º",
+          "0357",
+          "15",
+          "Jacaré"
+        ],
+        [
+          "9º",
+          "4674",
+          "19",
+          "Pavão"
+        ],
+        [
+          "10º",
+          "8494",
+          "24",
+          "Veado"
+        ]
+      ]
+    },
     {
       "titulo": "19h - BA - Resultado do dia 03/12/2026 (Quinta-feira)",
       "conteudo": [
