@@ -130,49 +130,6 @@ const palpites = {
       "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Dezena, Palpite 3403 no 6º Prêmio!"
     ]
   },
-  "PT RIO": {
-    "palpites": [
-      "1001",
-      "1005",
-      "1006",
-      "1031",
-      "1035",
-      "1036",
-      "1041",
-      "1045",
-      "1046",
-      "1101",
-      "1105",
-      "1106",
-      "1131",
-      "1135",
-      "1136",
-      "1141",
-      "1145",
-      "1146",
-      "1501",
-      "1505",
-      "1506",
-      "1531",
-      "1535",
-      "1536",
-      "1541",
-      "1545",
-      "1546",
-      "5001",
-      "5005",
-      "5006"
-    ],
-    "frases": [
-      "Resultado do Jogo do Bicho RJ, 09:20, PT\nDeu Dezena, Palpite 1005 no 1º Prêmio!",
-      "Resultado do Jogo do Bicho RJ, 09:20, PT\nDeu Dezena, Palpite 1105 no 1º Prêmio!",
-      "Resultado do Jogo do Bicho RJ, 09:20, PT\nDeu Dezena, Palpite 1505 no 1º Prêmio!",
-      "Resultado do Jogo do Bicho RJ, 09:20, PT\nDeu Dezena, Palpite 5005 no 1º Prêmio!",
-      "Resultado do Jogo do Bicho RJ, 09:20, PT\nDeu Milhar, Palpite 1031 no 4º Prêmio!",
-      "Resultado do Jogo do Bicho RJ, 09:20, PT\nDeu Dezena, Palpite 1131 no 4º Prêmio!",
-      "Resultado do Jogo do Bicho RJ, 09:20, PT\nDeu Dezena, Palpite 1531 no 4º Prêmio!"
-    ]
-  },
   "LOTECE": {
     "palpites": [
       "4405",
@@ -275,6 +232,52 @@ const palpites = {
       "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 5138 no 8º Prêmio!",
       "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 5738 no 8º Prêmio!",
       "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 5938 no 8º Prêmio!"
+    ]
+  },
+  "PT RIO": {
+    "palpites": [
+      "1001",
+      "1005",
+      "1006",
+      "1031",
+      "1035",
+      "1036",
+      "1041",
+      "1045",
+      "1046",
+      "1101",
+      "1105",
+      "1106",
+      "1131",
+      "1135",
+      "1136",
+      "1141",
+      "1145",
+      "1146",
+      "1501",
+      "1505",
+      "1506",
+      "1531",
+      "1535",
+      "1536",
+      "1541",
+      "1545",
+      "1546",
+      "5001",
+      "5005",
+      "5006"
+    ],
+    "frases": [
+      "Resultado do Jogo do Bicho RJ, 09:20, PT\nDeu Dezena, Palpite 8931 no 4º Prêmio!",
+      "Resultado do Jogo do Bicho RJ, 09:20, PT\nDeu Dezena, Palpite 8231 no 4º Prêmio!",
+      "Resultado do Jogo do Bicho RJ, 09:20, PT\nDeu Dezena, Palpite 8631 no 4º Prêmio!",
+      "Resultado do Jogo do Bicho RJ, 09:20, PT\nDeu Dezena, Palpite 1005 no 1º Prêmio!",
+      "Resultado do Jogo do Bicho RJ, 09:20, PT\nDeu Dezena, Palpite 1105 no 1º Prêmio!",
+      "Resultado do Jogo do Bicho RJ, 09:20, PT\nDeu Dezena, Palpite 1505 no 1º Prêmio!",
+      "Resultado do Jogo do Bicho RJ, 09:20, PT\nDeu Dezena, Palpite 5005 no 1º Prêmio!",
+      "Resultado do Jogo do Bicho RJ, 09:20, PT\nDeu Milhar, Palpite 1031 no 4º Prêmio!",
+      "Resultado do Jogo do Bicho RJ, 09:20, PT\nDeu Dezena, Palpite 1131 no 4º Prêmio!",
+      "Resultado do Jogo do Bicho RJ, 09:20, PT\nDeu Dezena, Palpite 1531 no 4º Prêmio!"
     ]
   },
   "PT SP": {
