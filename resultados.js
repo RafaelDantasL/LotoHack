@@ -1187,6 +1187,59 @@ const resultado = {
           "Avestruz"
         ]
       ]
+    },
+    {
+      "titulo": "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "3562",
+          "16",
+          "Leão"
+        ],
+        [
+          "2º",
+          "3063",
+          "16",
+          "Leão"
+        ],
+        [
+          "3º",
+          "4960",
+          "15",
+          "Jacaré"
+        ],
+        [
+          "4º",
+          "8414",
+          "04",
+          "Borboleta"
+        ],
+        [
+          "5º",
+          "9604",
+          "01",
+          "Avestruz"
+        ],
+        [
+          "6º · Soma6º prêmio, soma",
+          "9603",
+          "",
+          ""
+        ],
+        [
+          "7º · Mult.7º prêmio, multiplicação",
+          "910",
+          "",
+          ""
+        ]
+      ]
     }
   ],
   "LOTEP": [
