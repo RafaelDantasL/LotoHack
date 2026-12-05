@@ -1,6 +1,77 @@
 const resultado = {
   "BAHIA MALUCA": [
     {
+      "titulo": "21h - MALUCA - BA - Resultado do dia 04/12/2026 (Sexta-feira)",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "5912",
+          "03",
+          "Burro"
+        ],
+        [
+          "2º",
+          "5252",
+          "13",
+          "Galo"
+        ],
+        [
+          "3º",
+          "6874",
+          "19",
+          "Pavão"
+        ],
+        [
+          "4º",
+          "0742",
+          "11",
+          "Cavalo"
+        ],
+        [
+          "5º",
+          "5678",
+          "20",
+          "Peru"
+        ],
+        [
+          "6º",
+          "6802",
+          "01",
+          "Avestruz"
+        ],
+        [
+          "7º",
+          "9975",
+          "19",
+          "Pavão"
+        ],
+        [
+          "8º",
+          "8479",
+          "20",
+          "Peru"
+        ],
+        [
+          "9º",
+          "9332",
+          "08",
+          "Camelo"
+        ],
+        [
+          "10º",
+          "3290",
+          "23",
+          "Urso"
+        ]
+      ]
+    },
+    {
       "titulo": "19h - MALUCA - BA - Resultado do dia 04/12/2026 (Sexta-feira)",
       "conteudo": [
         [
@@ -286,6 +357,77 @@ const resultado = {
     }
   ],
   "BAHIA": [
+    {
+      "titulo": "21h - BA - Resultado do dia 04/12/2026 (Sexta-feira)",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "0655",
+          "14",
+          "Gato"
+        ],
+        [
+          "2º",
+          "7829",
+          "08",
+          "Camelo"
+        ],
+        [
+          "3º",
+          "4751",
+          "13",
+          "Galo"
+        ],
+        [
+          "4º",
+          "2422",
+          "06",
+          "Cabra"
+        ],
+        [
+          "5º",
+          "8765",
+          "17",
+          "Macaco"
+        ],
+        [
+          "6º",
+          "9896",
+          "24",
+          "Veado"
+        ],
+        [
+          "7º",
+          "3498",
+          "25",
+          "Vaca"
+        ],
+        [
+          "8º",
+          "3770",
+          "18",
+          "Porco"
+        ],
+        [
+          "9º",
+          "2952",
+          "13",
+          "Galo"
+        ],
+        [
+          "10º",
+          "0923",
+          "06",
+          "Cabra"
+        ]
+      ]
+    },
     {
       "titulo": "19h - BA - Resultado do dia 04/12/2026 (Sexta-feira)",
       "conteudo": [
