@@ -72,7 +72,27 @@ const palpites = {
       "5622",
       "5628"
     ],
-    "frases": []
+    "frases": [
+      "10h - BA - Resultado do dia 05/12/2026 (Sábado)\nDeu Dezena, Palpite 9625 no 3º Prêmio!",
+      "10h - BA - Resultado do dia 05/12/2026 (Sábado)\nDeu Centena, Palpite 9725 no 3º Prêmio!",
+      "10h - BA - Resultado do dia 05/12/2026 (Sábado)\nDeu Dezena, Palpite 9725 no 3º Prêmio!",
+      "10h - BA - Resultado do dia 05/12/2026 (Sábado)\nDeu Dezena, Palpite 9125 no 3º Prêmio!",
+      "10h - BA - Resultado do dia 05/12/2026 (Sábado)\nDeu Dezena, Palpite 5625 no 3º Prêmio!",
+      "10h - BA - Resultado do dia 05/12/2026 (Sábado)\nDeu Dezena, Palpite 9668 no 5º Prêmio!",
+      "10h - BA - Resultado do dia 05/12/2026 (Sábado)\nDeu Centena, Palpite 9768 no 5º Prêmio!",
+      "10h - BA - Resultado do dia 05/12/2026 (Sábado)\nDeu Dezena, Palpite 9768 no 5º Prêmio!",
+      "10h - BA - Resultado do dia 05/12/2026 (Sábado)\nDeu Dezena, Palpite 9168 no 5º Prêmio!",
+      "10h - BA - Resultado do dia 05/12/2026 (Sábado)\nDeu Dezena, Palpite 9615 no 7º Prêmio!",
+      "10h - BA - Resultado do dia 05/12/2026 (Sábado)\nDeu Dezena, Palpite 9715 no 7º Prêmio!",
+      "10h - BA - Resultado do dia 05/12/2026 (Sábado)\nDeu Dezena, Palpite 9115 no 7º Prêmio!",
+      "10h - BA - Resultado do dia 05/12/2026 (Sábado)\nDeu Dezena, Palpite 9625 no 8º Prêmio!",
+      "10h - BA - Resultado do dia 05/12/2026 (Sábado)\nDeu Dezena, Palpite 9725 no 8º Prêmio!",
+      "10h - BA - Resultado do dia 05/12/2026 (Sábado)\nDeu Dezena, Palpite 9125 no 8º Prêmio!",
+      "10h - BA - Resultado do dia 05/12/2026 (Sábado)\nDeu Dezena, Palpite 5625 no 8º Prêmio!",
+      "10h - BA - Resultado do dia 05/12/2026 (Sábado)\nDeu Dezena, Palpite 9668 no 9º Prêmio!",
+      "10h - BA - Resultado do dia 05/12/2026 (Sábado)\nDeu Dezena, Palpite 9768 no 9º Prêmio!",
+      "10h - BA - Resultado do dia 05/12/2026 (Sábado)\nDeu Dezena, Palpite 9168 no 9º Prêmio!"
+    ]
   },
   "LOTECE": {
     "palpites": [
