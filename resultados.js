@@ -1313,6 +1313,77 @@ const resultado = {
           "Carneiro"
         ]
       ]
+    },
+    {
+      "titulo": "Resultado do Jogo do Bicho PB, Paratodos 09:45",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "1943",
+          "11",
+          "Cavalo"
+        ],
+        [
+          "2º",
+          "0575",
+          "19",
+          "Pavão"
+        ],
+        [
+          "3º",
+          "4782",
+          "21",
+          "Touro"
+        ],
+        [
+          "4º",
+          "2017",
+          "05",
+          "Cachorro"
+        ],
+        [
+          "5º",
+          "7165",
+          "17",
+          "Macaco"
+        ],
+        [
+          "6º",
+          "1042",
+          "11",
+          "Cavalo"
+        ],
+        [
+          "7º",
+          "9570",
+          "18",
+          "Porco"
+        ],
+        [
+          "8º",
+          "4781",
+          "21",
+          "Touro"
+        ],
+        [
+          "9º",
+          "3527",
+          "07",
+          "Carneiro"
+        ],
+        [
+          "10º",
+          "5402",
+          "01",
+          "Avestruz"
+        ]
+      ]
     }
   ],
   "PT RIO": [
