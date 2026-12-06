@@ -33,12 +33,21 @@ const palpites = {
       "3221"
     ],
     "frases": [
-      "10h - MALUCA - Resultado do dia 06/12/2026 (Domingo)\nDeu Dezena, Palpite 9179 no 3º Prêmio!",
-      "10h - MALUCA - Resultado do dia 06/12/2026 (Domingo)\nDeu Dezena, Palpite 9579 no 3º Prêmio!",
-      "10h - MALUCA - Resultado do dia 06/12/2026 (Domingo)\nDeu Dezena, Palpite 9679 no 3º Prêmio!",
-      "10h - MALUCA - Resultado do dia 06/12/2026 (Domingo)\nDeu Dezena, Palpite 9121 no 8º Prêmio!",
-      "10h - MALUCA - Resultado do dia 06/12/2026 (Domingo)\nDeu Dezena, Palpite 9521 no 8º Prêmio!",
-      "10h - MALUCA - Resultado do dia 06/12/2026 (Domingo)\nDeu Dezena, Palpite 9621 no 8º Prêmio!"
+      "10h - MALUCA - Resultado do dia 06/12/2026 (Domingo)\nDeu Dezena, Palpite 9228 no 4º Prêmio!",
+      "10h - MALUCA - Resultado do dia 06/12/2026 (Domingo)\nDeu Dezena, Palpite 9028 no 4º Prêmio!",
+      "10h - MALUCA - Resultado do dia 06/12/2026 (Domingo)\nDeu Dezena, Palpite 9728 no 4º Prêmio!",
+      "10h - MALUCA - Resultado do dia 06/12/2026 (Domingo)\nDeu Dezena, Palpite 3228 no 4º Prêmio!",
+      "10h - MALUCA - Resultado do dia 06/12/2026 (Domingo)\nDeu Dezena, Palpite 9225 no 7º Prêmio!",
+      "10h - MALUCA - Resultado do dia 06/12/2026 (Domingo)\nDeu Dezena, Palpite 9025 no 7º Prêmio!",
+      "10h - MALUCA - Resultado do dia 06/12/2026 (Domingo)\nDeu Centena, Palpite 9725 no 7º Prêmio!",
+      "10h - MALUCA - Resultado do dia 06/12/2026 (Domingo)\nDeu Dezena, Palpite 9725 no 7º Prêmio!",
+      "10h - MALUCA - Resultado do dia 06/12/2026 (Domingo)\nDeu Dezena, Palpite 3225 no 7º Prêmio!",
+      "10h - MALUCA - Resultado do dia 06/12/2026 (Domingo)\nDeu Centena, Palpite 9221 no 8º Prêmio!",
+      "10h - MALUCA - Resultado do dia 06/12/2026 (Domingo)\nDeu Dezena, Palpite 9221 no 8º Prêmio!",
+      "10h - MALUCA - Resultado do dia 06/12/2026 (Domingo)\nDeu Dezena, Palpite 9021 no 8º Prêmio!",
+      "10h - MALUCA - Resultado do dia 06/12/2026 (Domingo)\nDeu Dezena, Palpite 9721 no 8º Prêmio!",
+      "10h - MALUCA - Resultado do dia 06/12/2026 (Domingo)\nDeu Centena, Palpite 3221 no 8º Prêmio!",
+      "10h - MALUCA - Resultado do dia 06/12/2026 (Domingo)\nDeu Dezena, Palpite 3221 no 8º Prêmio!"
     ]
   },
   "BAHIA": {
