@@ -1112,6 +1112,77 @@ const resultado = {
       ]
     },
     {
+      "titulo": "Resultado do Jogo do Bicho LOTEP - PB, 12:45",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "1177",
+          "20",
+          "Peru"
+        ],
+        [
+          "2º",
+          "9046",
+          "12",
+          "Elefante"
+        ],
+        [
+          "3º",
+          "6446",
+          "12",
+          "Elefante"
+        ],
+        [
+          "4º",
+          "0744",
+          "11",
+          "Cavalo"
+        ],
+        [
+          "5º",
+          "4881",
+          "21",
+          "Touro"
+        ],
+        [
+          "6º",
+          "1960",
+          "15",
+          "Jacaré"
+        ],
+        [
+          "7º",
+          "1047",
+          "12",
+          "Elefante"
+        ],
+        [
+          "8º",
+          "7444",
+          "11",
+          "Cavalo"
+        ],
+        [
+          "9º",
+          "7664",
+          "16",
+          "Leão"
+        ],
+        [
+          "10º",
+          "0409",
+          "03",
+          "Burro"
+        ]
+      ]
+    },
+    {
       "titulo": "Resultado do Jogo do Bicho PB - FEDERAL",
       "conteudo": [
         [
