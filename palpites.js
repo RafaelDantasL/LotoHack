@@ -34,6 +34,41 @@ const palpites = {
     ],
     "frases": []
   },
+  "BAHIA": {
+    "palpites": [
+      "9625",
+      "9622",
+      "9628",
+      "9615",
+      "9612",
+      "9618",
+      "9665",
+      "9662",
+      "9668",
+      "9725",
+      "9722",
+      "9728",
+      "9715",
+      "9712",
+      "9718",
+      "9765",
+      "9762",
+      "9768",
+      "9125",
+      "9122",
+      "9128",
+      "9115",
+      "9112",
+      "9118",
+      "9165",
+      "9162",
+      "9168",
+      "5625",
+      "5622",
+      "5628"
+    ],
+    "frases": []
+  },
   "LOTECE": {
     "palpites": [
       "0133",
@@ -102,7 +137,21 @@ const palpites = {
       "9202",
       "9203"
     ],
-    "frases": []
+    "frases": [
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Centena, Palpite 4206 no 1º Prêmio!",
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 4206 no 1º Prêmio!",
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 4306 no 1º Prêmio!",
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 4806 no 1º Prêmio!",
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Milhar, Palpite 9206 no 1º Prêmio!",
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 4233 no 3º Prêmio!",
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Centena, Palpite 4333 no 3º Prêmio!",
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 4333 no 3º Prêmio!",
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 4833 no 3º Prêmio!",
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 4206 no 4º Prêmio!",
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 4306 no 4º Prêmio!",
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Milhar, Palpite 4806 no 4º Prêmio!",
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 9206 no 4º Prêmio!"
+    ]
   },
   "LOTEP": {
     "palpites": [
@@ -213,40 +262,5 @@ const palpites = {
       "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 3302 no 1º Prêmio!",
       "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 3402 no 1º Prêmio!"
     ]
-  },
-  "BAHIA": {
-    "palpites": [
-      "9625",
-      "9622",
-      "9628",
-      "9615",
-      "9612",
-      "9618",
-      "9665",
-      "9662",
-      "9668",
-      "9725",
-      "9722",
-      "9728",
-      "9715",
-      "9712",
-      "9718",
-      "9765",
-      "9762",
-      "9768",
-      "9125",
-      "9122",
-      "9128",
-      "9115",
-      "9112",
-      "9118",
-      "9165",
-      "9162",
-      "9168",
-      "5625",
-      "5622",
-      "5628"
-    ],
-    "frases": []
   }
 };
