@@ -147,7 +147,7 @@ const resultado = {
   ],
   "LOTECE": [
     {
-      "titulo": "Resultado do Jogo do Bicho A FEDERAL DO BRASIL CE - Ceará Federal",
+      "titulo": "Resultado do Jogo do Bicho LOTECE - CE, 11:00 (manhã)",
       "conteudo": [
         [
           "Prêmio",
@@ -157,45 +157,63 @@ const resultado = {
         ],
         [
           "1º",
-          "2046",
-          "12",
-          "Elefante"
+          "4687",
+          "22",
+          "Tigre"
         ],
         [
           "2º",
-          "6564",
-          "16",
-          "Leão"
+          "0685",
+          "22",
+          "Tigre"
         ],
         [
           "3º",
-          "3708",
-          "02",
-          "Águia"
+          "7316",
+          "04",
+          "Borboleta"
         ],
         [
           "4º",
-          "8061",
-          "16",
-          "Leão"
+          "0621",
+          "06",
+          "Cabra"
         ],
         [
           "5º",
-          "0530",
-          "08",
-          "Camelo"
+          "7350",
+          "13",
+          "Galo"
         ],
         [
-          "6º · Soma6º prêmio, soma",
-          "0909",
-          "",
-          ""
+          "6º",
+          "0882",
+          "21",
+          "Touro"
         ],
         [
-          "7º · Mult.7º prêmio, multiplicação",
-          "989",
-          "",
-          ""
+          "7º",
+          "9051",
+          "13",
+          "Galo"
+        ],
+        [
+          "8º",
+          "2355",
+          "14",
+          "Gato"
+        ],
+        [
+          "9º",
+          "6558",
+          "15",
+          "Jacaré"
+        ],
+        [
+          "10º",
+          "8575",
+          "19",
+          "Pavão"
         ]
       ]
     }
@@ -516,6 +534,77 @@ const resultado = {
       ]
     },
     {
+      "titulo": "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 10:45",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "5851",
+          "13",
+          "Galo"
+        ],
+        [
+          "2º",
+          "3843",
+          "11",
+          "Cavalo"
+        ],
+        [
+          "3º",
+          "0139",
+          "10",
+          "Coelho"
+        ],
+        [
+          "4º",
+          "8665",
+          "17",
+          "Macaco"
+        ],
+        [
+          "5º",
+          "2714",
+          "04",
+          "Borboleta"
+        ],
+        [
+          "6º",
+          "5308",
+          "02",
+          "Águia"
+        ],
+        [
+          "7º",
+          "8816",
+          "04",
+          "Borboleta"
+        ],
+        [
+          "8º",
+          "5436",
+          "09",
+          "Cobra"
+        ],
+        [
+          "9º",
+          "1395",
+          "24",
+          "Veado"
+        ],
+        [
+          "10º",
+          "2167",
+          "17",
+          "Macaco"
+        ]
+      ]
+    },
+    {
       "titulo": "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45",
       "conteudo": [
         [
@@ -583,6 +672,77 @@ const resultado = {
           "8455",
           "14",
           "Gato"
+        ]
+      ]
+    },
+    {
+      "titulo": "Resultado do Jogo do Bicho LOTEP - PB, 10:45",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "4382",
+          "21",
+          "Touro"
+        ],
+        [
+          "2º",
+          "8109",
+          "03",
+          "Burro"
+        ],
+        [
+          "3º",
+          "0385",
+          "22",
+          "Tigre"
+        ],
+        [
+          "4º",
+          "6267",
+          "17",
+          "Macaco"
+        ],
+        [
+          "5º",
+          "0744",
+          "11",
+          "Cavalo"
+        ],
+        [
+          "6º",
+          "4806",
+          "02",
+          "Águia"
+        ],
+        [
+          "7º",
+          "3132",
+          "08",
+          "Camelo"
+        ],
+        [
+          "8º",
+          "8086",
+          "22",
+          "Tigre"
+        ],
+        [
+          "9º",
+          "2957",
+          "15",
+          "Jacaré"
+        ],
+        [
+          "10º",
+          "8868",
+          "17",
+          "Macaco"
         ]
       ]
     }
