@@ -32,7 +32,29 @@ const palpites = {
       "3586",
       "3582"
     ],
-    "frases": []
+    "frases": [
+      "10h - MALUCA - Resultado do dia 08/12/2026 (Terça-feira)\nDeu Dezena, Palpite 0506 no 3º Prêmio!",
+      "10h - MALUCA - Resultado do dia 08/12/2026 (Terça-feira)\nDeu Centena, Palpite 0106 no 3º Prêmio!",
+      "10h - MALUCA - Resultado do dia 08/12/2026 (Terça-feira)\nDeu Dezena, Palpite 0106 no 3º Prêmio!",
+      "10h - MALUCA - Resultado do dia 08/12/2026 (Terça-feira)\nDeu Dezena, Palpite 0006 no 3º Prêmio!",
+      "10h - MALUCA - Resultado do dia 08/12/2026 (Terça-feira)\nDeu Centena, Palpite 0511 no 4º Prêmio!",
+      "10h - MALUCA - Resultado do dia 08/12/2026 (Terça-feira)\nDeu Dezena, Palpite 0511 no 4º Prêmio!",
+      "10h - MALUCA - Resultado do dia 08/12/2026 (Terça-feira)\nDeu Dezena, Palpite 0111 no 4º Prêmio!",
+      "10h - MALUCA - Resultado do dia 08/12/2026 (Terça-feira)\nDeu Dezena, Palpite 0011 no 4º Prêmio!",
+      "10h - MALUCA - Resultado do dia 08/12/2026 (Terça-feira)\nDeu Dezena, Palpite 0516 no 6º Prêmio!",
+      "10h - MALUCA - Resultado do dia 08/12/2026 (Terça-feira)\nDeu Dezena, Palpite 0116 no 6º Prêmio!",
+      "10h - MALUCA - Resultado do dia 08/12/2026 (Terça-feira)\nDeu Dezena, Palpite 0016 no 6º Prêmio!",
+      "10h - MALUCA - Resultado do dia 08/12/2026 (Terça-feira)\nDeu Dezena, Palpite 0581 no 7º Prêmio!",
+      "10h - MALUCA - Resultado do dia 08/12/2026 (Terça-feira)\nDeu Dezena, Palpite 0181 no 7º Prêmio!",
+      "10h - MALUCA - Resultado do dia 08/12/2026 (Terça-feira)\nDeu Dezena, Palpite 0081 no 7º Prêmio!",
+      "10h - MALUCA - Resultado do dia 08/12/2026 (Terça-feira)\nDeu Dezena, Palpite 3581 no 7º Prêmio!",
+      "10h - MALUCA - Resultado do dia 08/12/2026 (Terça-feira)\nDeu Centena, Palpite 0581 no 8º Prêmio!",
+      "10h - MALUCA - Resultado do dia 08/12/2026 (Terça-feira)\nDeu Dezena, Palpite 0581 no 8º Prêmio!",
+      "10h - MALUCA - Resultado do dia 08/12/2026 (Terça-feira)\nDeu Dezena, Palpite 0181 no 8º Prêmio!",
+      "10h - MALUCA - Resultado do dia 08/12/2026 (Terça-feira)\nDeu Dezena, Palpite 0081 no 8º Prêmio!",
+      "10h - MALUCA - Resultado do dia 08/12/2026 (Terça-feira)\nDeu Centena, Palpite 3581 no 8º Prêmio!",
+      "10h - MALUCA - Resultado do dia 08/12/2026 (Terça-feira)\nDeu Dezena, Palpite 3581 no 8º Prêmio!"
+    ]
   },
   "BAHIA": {
     "palpites": [
@@ -68,6 +90,9 @@ const palpites = {
       "5812"
     ],
     "frases": [
+      "10h - BA - Resultado do dia 08/12/2026 (Terça-feira)\nDeu Dezena, Palpite 6324 no 4º Prêmio!",
+      "10h - BA - Resultado do dia 08/12/2026 (Terça-feira)\nDeu Dezena, Palpite 6424 no 4º Prêmio!",
+      "10h - BA - Resultado do dia 08/12/2026 (Terça-feira)\nDeu Dezena, Palpite 6824 no 4º Prêmio!",
       "10h - BA - Resultado do dia 08/12/2026 (Terça-feira)\nDeu Dezena, Palpite 1880 no 5º Prêmio!",
       "10h - BA - Resultado do dia 08/12/2026 (Terça-feira)\nDeu Dezena, Palpite 1180 no 5º Prêmio!",
       "10h - BA - Resultado do dia 08/12/2026 (Terça-feira)\nDeu Centena, Palpite 1580 no 5º Prêmio!",
