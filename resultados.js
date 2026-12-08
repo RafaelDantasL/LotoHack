@@ -1,6 +1,77 @@
 const resultado = {
   "BAHIA MALUCA": [
     {
+      "titulo": "21h - MALUCA - BA - Resultado do dia 07/12/2026 (Segunda-feira)",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "3575",
+          "19",
+          "Pavão"
+        ],
+        [
+          "2º",
+          "2849",
+          "13",
+          "Galo"
+        ],
+        [
+          "3º",
+          "8591",
+          "23",
+          "Urso"
+        ],
+        [
+          "4º",
+          "4972",
+          "18",
+          "Porco"
+        ],
+        [
+          "5º",
+          "4511",
+          "03",
+          "Burro"
+        ],
+        [
+          "6º",
+          "3239",
+          "10",
+          "Coelho"
+        ],
+        [
+          "7º",
+          "1836",
+          "09",
+          "Cobra"
+        ],
+        [
+          "8º",
+          "6136",
+          "09",
+          "Cobra"
+        ],
+        [
+          "9º",
+          "0417",
+          "05",
+          "Cachorro"
+        ],
+        [
+          "10º",
+          "4178",
+          "20",
+          "Peru"
+        ]
+      ]
+    },
+    {
       "titulo": "19h - MALUCA - BA - Resultado do dia 07/12/2026 (Segunda-feira)",
       "conteudo": [
         [
@@ -286,6 +357,77 @@ const resultado = {
     }
   ],
   "BAHIA": [
+    {
+      "titulo": "21h - BA - Resultado do dia 07/12/2026 (Segunda-feira)",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "4823",
+          "06",
+          "Cabra"
+        ],
+        [
+          "2º",
+          "9585",
+          "22",
+          "Tigre"
+        ],
+        [
+          "3º",
+          "7947",
+          "12",
+          "Elefante"
+        ],
+        [
+          "4º",
+          "2195",
+          "24",
+          "Veado"
+        ],
+        [
+          "5º",
+          "1154",
+          "14",
+          "Gato"
+        ],
+        [
+          "6º",
+          "0613",
+          "04",
+          "Borboleta"
+        ],
+        [
+          "7º",
+          "4182",
+          "21",
+          "Touro"
+        ],
+        [
+          "8º",
+          "1333",
+          "09",
+          "Cobra"
+        ],
+        [
+          "9º",
+          "7669",
+          "18",
+          "Porco"
+        ],
+        [
+          "10º",
+          "8714",
+          "04",
+          "Borboleta"
+        ]
+      ]
+    },
     {
       "titulo": "19h - BA - Resultado do dia 07/12/2026 (Segunda-feira)",
       "conteudo": [
