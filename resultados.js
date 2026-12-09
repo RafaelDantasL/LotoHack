@@ -1,6 +1,77 @@
 const resultado = {
   "BAHIA MALUCA": [
     {
+      "titulo": "21h - MALUCA - BA - Resultado do dia 08/12/2026 (Terça-feira)",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "6554",
+          "14",
+          "Gato"
+        ],
+        [
+          "2º",
+          "9089",
+          "23",
+          "Urso"
+        ],
+        [
+          "3º",
+          "9472",
+          "18",
+          "Porco"
+        ],
+        [
+          "4º",
+          "5388",
+          "22",
+          "Tigre"
+        ],
+        [
+          "5º",
+          "3084",
+          "21",
+          "Touro"
+        ],
+        [
+          "6º",
+          "6993",
+          "24",
+          "Veado"
+        ],
+        [
+          "7º",
+          "0054",
+          "14",
+          "Gato"
+        ],
+        [
+          "8º",
+          "3074",
+          "19",
+          "Pavão"
+        ],
+        [
+          "9º",
+          "5357",
+          "15",
+          "Jacaré"
+        ],
+        [
+          "10º",
+          "9506",
+          "02",
+          "Águia"
+        ]
+      ]
+    },
+    {
       "titulo": "19h - MALUCA - BA - Resultado do dia 08/12/2026 (Terça-feira)",
       "conteudo": [
         [
@@ -286,6 +357,77 @@ const resultado = {
     }
   ],
   "BAHIA": [
+    {
+      "titulo": "21h - BA - Resultado do dia 08/12/2026 (Terça-feira)",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "5996",
+          "24",
+          "Veado"
+        ],
+        [
+          "2º",
+          "3405",
+          "02",
+          "Águia"
+        ],
+        [
+          "3º",
+          "8785",
+          "22",
+          "Tigre"
+        ],
+        [
+          "4º",
+          "8294",
+          "24",
+          "Veado"
+        ],
+        [
+          "5º",
+          "4803",
+          "01",
+          "Avestruz"
+        ],
+        [
+          "6º",
+          "5306",
+          "02",
+          "Águia"
+        ],
+        [
+          "7º",
+          "3009",
+          "03",
+          "Burro"
+        ],
+        [
+          "8º",
+          "5759",
+          "15",
+          "Jacaré"
+        ],
+        [
+          "9º",
+          "7443",
+          "11",
+          "Cavalo"
+        ],
+        [
+          "10º",
+          "6059",
+          "15",
+          "Jacaré"
+        ]
+      ]
+    },
     {
       "titulo": "19h - BA - Resultado do dia 08/12/2026 (Terça-feira)",
       "conteudo": [
