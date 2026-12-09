@@ -120,53 +120,5 @@ const palpites = {
       "10h - BA - Resultado do dia 08/12/2026 (Terça-feira)\nDeu Dezena, Palpite 1181 no 8º Prêmio!",
       "10h - BA - Resultado do dia 08/12/2026 (Terça-feira)\nDeu Dezena, Palpite 1581 no 8º Prêmio!"
     ]
-  },
-  "LOOK/GOIAS": {
-    "palpites": [
-      "7159",
-      "7150",
-      "7154",
-      "7109",
-      "7100",
-      "7104",
-      "7119",
-      "7110",
-      "7114",
-      "7359",
-      "7350",
-      "7354",
-      "7309",
-      "7300",
-      "7304",
-      "7319",
-      "7310",
-      "7314",
-      "7559",
-      "7550",
-      "7554",
-      "7509",
-      "7500",
-      "7504",
-      "7519",
-      "7510",
-      "7514",
-      "0159",
-      "0150",
-      "0154"
-    ],
-    "frases": [
-      "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Dezena, Palpite 7119 no 1º Prêmio!",
-      "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Dezena, Palpite 7319 no 1º Prêmio!",
-      "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Milhar, Palpite 7519 no 1º Prêmio!",
-      "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Milhar, Palpite 7159 no 4º Prêmio!",
-      "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Dezena, Palpite 7359 no 4º Prêmio!",
-      "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Dezena, Palpite 7559 no 4º Prêmio!",
-      "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Centena, Palpite 0159 no 4º Prêmio!",
-      "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Dezena, Palpite 0159 no 4º Prêmio!",
-      "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Dezena, Palpite 7104 no 5º Prêmio!",
-      "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Centena, Palpite 7304 no 5º Prêmio!",
-      "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Dezena, Palpite 7304 no 5º Prêmio!",
-      "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Dezena, Palpite 7504 no 5º Prêmio!"
-    ]
   }
 };
