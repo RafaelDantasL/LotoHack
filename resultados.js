@@ -358,6 +358,77 @@ const resultado = {
   ],
   "BAHIA": [
     {
+      "titulo": "21h - BA - Resultado do dia 08/12/2026 (Terça-feira)",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "5996",
+          "24",
+          "Veado"
+        ],
+        [
+          "2º",
+          "3405",
+          "02",
+          "Águia"
+        ],
+        [
+          "3º",
+          "8785",
+          "22",
+          "Tigre"
+        ],
+        [
+          "4º",
+          "8294",
+          "24",
+          "Veado"
+        ],
+        [
+          "5º",
+          "4803",
+          "01",
+          "Avestruz"
+        ],
+        [
+          "6º",
+          "5306",
+          "02",
+          "Águia"
+        ],
+        [
+          "7º",
+          "3009",
+          "03",
+          "Burro"
+        ],
+        [
+          "8º",
+          "5759",
+          "15",
+          "Jacaré"
+        ],
+        [
+          "9º",
+          "7443",
+          "11",
+          "Cavalo"
+        ],
+        [
+          "10º",
+          "6059",
+          "15",
+          "Jacaré"
+        ]
+      ]
+    },
+    {
       "titulo": "19h - BA - Resultado do dia 08/12/2026 (Terça-feira)",
       "conteudo": [
         [
@@ -2637,6 +2708,100 @@ const resultado = {
     }
   ],
   "PT RIO": [
+    {
+      "titulo": "Resultado do Jogo do Bicho RJ, 21:20, CORUJA",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "2980",
+          "20",
+          "Peru"
+        ],
+        [
+          "2º",
+          "0370",
+          "18",
+          "Porco"
+        ],
+        [
+          "3º",
+          "3367",
+          "17",
+          "Macaco"
+        ],
+        [
+          "4º",
+          "7038",
+          "10",
+          "Coelho"
+        ],
+        [
+          "5º",
+          "0683",
+          "21",
+          "Touro"
+        ],
+        [
+          "6º · Soma6º prêmio, soma",
+          "4438",
+          "",
+          ""
+        ],
+        [
+          "7º · Mult.7º prêmio, multiplicação",
+          "102",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "titulo": "Resultado do Jogo do Bicho RJ, 21:20, CORUJA",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "6º",
+          "2037",
+          "10",
+          "Coelho"
+        ],
+        [
+          "7º",
+          "9330",
+          "08",
+          "Camelo"
+        ],
+        [
+          "8º",
+          "8763",
+          "16",
+          "Leão"
+        ],
+        [
+          "9º",
+          "0078",
+          "20",
+          "Peru"
+        ],
+        [
+          "10º",
+          "4646",
+          "12",
+          "Elefante"
+        ]
+      ]
+    },
     {
       "titulo": "Resultado do Jogo do Bicho RJ, 18:20, PTN",
       "conteudo": [
