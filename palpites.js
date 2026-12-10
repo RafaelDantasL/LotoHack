@@ -34,6 +34,41 @@ const palpites = {
     ],
     "frases": []
   },
+  "LOTECE": {
+    "palpites": [
+      "3055",
+      "3059",
+      "3050",
+      "3005",
+      "3009",
+      "3000",
+      "3015",
+      "3019",
+      "3010",
+      "3455",
+      "3459",
+      "3450",
+      "3405",
+      "3409",
+      "3400",
+      "3415",
+      "3419",
+      "3410",
+      "3555",
+      "3559",
+      "3550",
+      "3505",
+      "3509",
+      "3500",
+      "3515",
+      "3519",
+      "3510",
+      "7055",
+      "7059",
+      "7050"
+    ],
+    "frases": []
+  },
   "LOOK/GOIAS": {
     "palpites": [
       "2042",
@@ -129,22 +164,7 @@ const palpites = {
       "0403",
       "0401"
     ],
-    "frases": [
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 3419 no 4º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 3819 no 4º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 3919 no 4º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Centena, Palpite 3433 no 5º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 3433 no 5º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 3833 no 5º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 3933 no 5º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 3433 no 6º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 3833 no 6º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 3933 no 6º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 3401 no 8º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 3801 no 8º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 3901 no 8º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 0401 no 8º Prêmio!"
-    ]
+    "frases": []
   },
   "PT RIO": {
     "palpites": [
@@ -234,75 +254,5 @@ const palpites = {
       "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 3442 no 4º Prêmio!",
       "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 4542 no 4º Prêmio!"
     ]
-  },
-  "BAHIA MALUCA": {
-    "palpites": [
-      "0740",
-      "0741",
-      "0747",
-      "0770",
-      "0771",
-      "0777",
-      "0780",
-      "0781",
-      "0787",
-      "0640",
-      "0641",
-      "0647",
-      "0670",
-      "0671",
-      "0677",
-      "0680",
-      "0681",
-      "0687",
-      "0240",
-      "0241",
-      "0247",
-      "0270",
-      "0271",
-      "0277",
-      "0280",
-      "0281",
-      "0287",
-      "3740",
-      "3741",
-      "3747"
-    ],
-    "frases": []
-  },
-  "LOTECE": {
-    "palpites": [
-      "3055",
-      "3059",
-      "3050",
-      "3005",
-      "3009",
-      "3000",
-      "3015",
-      "3019",
-      "3010",
-      "3455",
-      "3459",
-      "3450",
-      "3405",
-      "3409",
-      "3400",
-      "3415",
-      "3419",
-      "3410",
-      "3555",
-      "3559",
-      "3550",
-      "3505",
-      "3509",
-      "3500",
-      "3515",
-      "3519",
-      "3510",
-      "7055",
-      "7059",
-      "7050"
-    ],
-    "frases": []
   }
 };
