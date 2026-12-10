@@ -1,6 +1,77 @@
 const resultado = {
   "BAHIA MALUCA": [
     {
+      "titulo": "21h - MALUCA - BA - Resultado do dia 09/12/2026 (Quarta-feira)",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "0999",
+          "25",
+          "Vaca"
+        ],
+        [
+          "2º",
+          "5357",
+          "15",
+          "Jacaré"
+        ],
+        [
+          "3º",
+          "9724",
+          "06",
+          "Cabra"
+        ],
+        [
+          "4º",
+          "4347",
+          "12",
+          "Elefante"
+        ],
+        [
+          "5º",
+          "2931",
+          "08",
+          "Camelo"
+        ],
+        [
+          "6º",
+          "7437",
+          "10",
+          "Coelho"
+        ],
+        [
+          "7º",
+          "1186",
+          "22",
+          "Tigre"
+        ],
+        [
+          "8º",
+          "2973",
+          "19",
+          "Pavão"
+        ],
+        [
+          "9º",
+          "1571",
+          "18",
+          "Porco"
+        ],
+        [
+          "10º",
+          "8805",
+          "02",
+          "Águia"
+        ]
+      ]
+    },
+    {
       "titulo": "20h FEDERAL - MALUCA - BA - Resultado do dia 09/12/2026 (Quarta-feira)",
       "conteudo": [
         [
@@ -286,6 +357,77 @@ const resultado = {
     }
   ],
   "BAHIA": [
+    {
+      "titulo": "21h - BA - Resultado do dia 09/12/2026 (Quarta-feira)",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "4950",
+          "13",
+          "Galo"
+        ],
+        [
+          "2º",
+          "3739",
+          "10",
+          "Coelho"
+        ],
+        [
+          "3º",
+          "4259",
+          "15",
+          "Jacaré"
+        ],
+        [
+          "4º",
+          "7479",
+          "20",
+          "Peru"
+        ],
+        [
+          "5º",
+          "1392",
+          "23",
+          "Urso"
+        ],
+        [
+          "6º",
+          "1217",
+          "05",
+          "Cachorro"
+        ],
+        [
+          "7º",
+          "5914",
+          "04",
+          "Borboleta"
+        ],
+        [
+          "8º",
+          "7783",
+          "21",
+          "Touro"
+        ],
+        [
+          "9º",
+          "1367",
+          "17",
+          "Macaco"
+        ],
+        [
+          "10º",
+          "5088",
+          "22",
+          "Tigre"
+        ]
+      ]
+    },
     {
       "titulo": "20h FEDERAL - BA - Resultado do dia 09/12/2026 (Quarta-feira)",
       "conteudo": [
