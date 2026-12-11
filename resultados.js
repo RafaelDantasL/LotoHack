@@ -1001,6 +1001,100 @@ const resultado = {
   ],
   "LOOK/GOIAS": [
     {
+      "titulo": "Resultado do Jogo do Bicho LOOK - GOIÁS, 23h",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "0858",
+          "15",
+          "Jacaré"
+        ],
+        [
+          "2º",
+          "6291",
+          "23",
+          "Urso"
+        ],
+        [
+          "3º",
+          "7978",
+          "20",
+          "Peru"
+        ],
+        [
+          "4º",
+          "7534",
+          "09",
+          "Cobra"
+        ],
+        [
+          "5º",
+          "4271",
+          "18",
+          "Porco"
+        ],
+        [
+          "6º · Soma6º prêmio, soma",
+          "6932",
+          "",
+          ""
+        ],
+        [
+          "7º · Mult.7º prêmio, multiplicação",
+          "397",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "titulo": "Resultado do Jogo do Bicho LOOK - GOIÁS, 23h",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "6º",
+          "0677",
+          "20",
+          "Peru"
+        ],
+        [
+          "7º",
+          "8295",
+          "24",
+          "Veado"
+        ],
+        [
+          "8º",
+          "5973",
+          "19",
+          "Pavão"
+        ],
+        [
+          "9º",
+          "8184",
+          "21",
+          "Touro"
+        ],
+        [
+          "10º",
+          "0061",
+          "16",
+          "Leão"
+        ]
+      ]
+    },
+    {
       "titulo": "Resultado do Jogo do Bicho LOOK - GOIÁS, 21h",
       "conteudo": [
         [
@@ -1655,6 +1749,59 @@ const resultado = {
           "0445",
           "12",
           "Elefante"
+        ]
+      ]
+    },
+    {
+      "titulo": "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 21h",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "5031",
+          "08",
+          "Camelo"
+        ],
+        [
+          "2º",
+          "7247",
+          "12",
+          "Elefante"
+        ],
+        [
+          "3º",
+          "8055",
+          "14",
+          "Gato"
+        ],
+        [
+          "4º",
+          "7325",
+          "07",
+          "Carneiro"
+        ],
+        [
+          "5º",
+          "7173",
+          "19",
+          "Pavão"
+        ],
+        [
+          "6º · Soma6º prêmio, soma",
+          "4831",
+          "",
+          ""
+        ],
+        [
+          "7º · Mult.7º prêmio, multiplicação",
+          "459",
+          "",
+          ""
         ]
       ]
     },
