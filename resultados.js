@@ -1690,6 +1690,77 @@ const resultado = {
   ],
   "LOTEP": [
     {
+      "titulo": "Resultado do Jogo do Bicho PB, Paratodos 20:00",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "9038",
+          "10",
+          "Coelho"
+        ],
+        [
+          "2º",
+          "2928",
+          "07",
+          "Carneiro"
+        ],
+        [
+          "3º",
+          "0365",
+          "17",
+          "Macaco"
+        ],
+        [
+          "4º",
+          "1757",
+          "15",
+          "Jacaré"
+        ],
+        [
+          "5º",
+          "2021",
+          "06",
+          "Cabra"
+        ],
+        [
+          "6º",
+          "9201",
+          "01",
+          "Avestruz"
+        ],
+        [
+          "7º",
+          "0937",
+          "10",
+          "Coelho"
+        ],
+        [
+          "8º",
+          "3265",
+          "17",
+          "Macaco"
+        ],
+        [
+          "9º",
+          "8857",
+          "15",
+          "Jacaré"
+        ],
+        [
+          "10º",
+          "8369",
+          "18",
+          "Porco"
+        ]
+      ]
+    },
+    {
       "titulo": "Resultado do Jogo do Bicho PB, Paratodos 09:45",
       "conteudo": [
         [
