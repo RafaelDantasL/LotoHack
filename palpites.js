@@ -33,6 +33,13 @@ const palpites = {
       "4075"
     ],
     "frases": [
+      "10h - MALUCA - Resultado do dia 11/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 4117 no 3º Prêmio!",
+      "10h - MALUCA - Resultado do dia 11/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 4717 no 3º Prêmio!",
+      "10h - MALUCA - Resultado do dia 11/12/2026 (Sexta-feira)\nDeu Centena, Palpite 4217 no 3º Prêmio!",
+      "10h - MALUCA - Resultado do dia 11/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 4217 no 3º Prêmio!",
+      "10h - MALUCA - Resultado do dia 11/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 4115 no 6º Prêmio!",
+      "10h - MALUCA - Resultado do dia 11/12/2026 (Sexta-feira)\nDeu Milhar, Palpite 4715 no 6º Prêmio!",
+      "10h - MALUCA - Resultado do dia 11/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 4215 no 6º Prêmio!",
       "10h - MALUCA - Resultado do dia 11/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 0070 no 1º Prêmio!",
       "10h - MALUCA - Resultado do dia 11/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 0770 no 1º Prêmio!",
       "10h - MALUCA - Resultado do dia 11/12/2026 (Sexta-feira)\nDeu Milhar, Palpite 0870 no 1º Prêmio!",
