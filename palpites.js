@@ -1,49 +1,4 @@
 const palpites = {
-  "BAHIA MALUCA": {
-    "palpites": [
-      "1805",
-      "1801",
-      "1803",
-      "1815",
-      "1811",
-      "1813",
-      "1825",
-      "1821",
-      "1823",
-      "1205",
-      "1201",
-      "1203",
-      "1215",
-      "1211",
-      "1213",
-      "1225",
-      "1221",
-      "1223",
-      "1005",
-      "1001",
-      "1003",
-      "1015",
-      "1011",
-      "1013",
-      "1025",
-      "1021",
-      "1023",
-      "3805",
-      "3801",
-      "3803"
-    ],
-    "frases": [
-      "10h - MALUCA - Resultado do dia 12/12/2026 (Sábado)\nDeu Centena, Palpite 0075 no 2º Prêmio!",
-      "10h - MALUCA - Resultado do dia 12/12/2026 (Sábado)\nDeu Dezena, Palpite 0075 no 2º Prêmio!",
-      "10h - MALUCA - Resultado do dia 12/12/2026 (Sábado)\nDeu Dezena, Palpite 0775 no 2º Prêmio!",
-      "10h - MALUCA - Resultado do dia 12/12/2026 (Sábado)\nDeu Dezena, Palpite 0875 no 2º Prêmio!",
-      "10h - MALUCA - Resultado do dia 12/12/2026 (Sábado)\nDeu Centena, Palpite 4075 no 2º Prêmio!",
-      "10h - MALUCA - Resultado do dia 12/12/2026 (Sábado)\nDeu Dezena, Palpite 4075 no 2º Prêmio!",
-      "10h - MALUCA - Resultado do dia 12/12/2026 (Sábado)\nDeu Dezena, Palpite 0020 no 9º Prêmio!",
-      "10h - MALUCA - Resultado do dia 12/12/2026 (Sábado)\nDeu Dezena, Palpite 0720 no 9º Prêmio!",
-      "10h - MALUCA - Resultado do dia 12/12/2026 (Sábado)\nDeu Dezena, Palpite 0820 no 9º Prêmio!"
-    ]
-  },
   "BAHIA": {
     "palpites": [
       "1083",
@@ -82,41 +37,6 @@ const palpites = {
       "10h - BA - Resultado do dia 12/12/2026 (Sábado)\nDeu Dezena, Palpite 7210 no 8º Prêmio!",
       "10h - BA - Resultado do dia 12/12/2026 (Sábado)\nDeu Dezena, Palpite 7710 no 8º Prêmio!"
     ]
-  },
-  "LOTECE": {
-    "palpites": [
-      "1218",
-      "1215",
-      "1217",
-      "1238",
-      "1235",
-      "1237",
-      "1248",
-      "1245",
-      "1247",
-      "1318",
-      "1315",
-      "1317",
-      "1338",
-      "1335",
-      "1337",
-      "1348",
-      "1345",
-      "1347",
-      "1418",
-      "1415",
-      "1417",
-      "1438",
-      "1435",
-      "1437",
-      "1448",
-      "1445",
-      "1447",
-      "3218",
-      "3215",
-      "3217"
-    ],
-    "frases": []
   },
   "LOOK/GOIAS": {
     "palpites": [
@@ -208,9 +128,6 @@ const palpites = {
       "5818"
     ],
     "frases": [
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 5016 no 8º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 5316 no 8º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 5916 no 8º Prêmio!",
       "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Centena, Palpite 3842 no 2º Prêmio!",
       "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 3842 no 2º Prêmio!",
       "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 3542 no 2º Prêmio!",
@@ -228,6 +145,86 @@ const palpites = {
       "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 3528 no 10º Prêmio!",
       "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 3228 no 10º Prêmio!"
     ]
+  },
+  "BAHIA MALUCA": {
+    "palpites": [
+      "1805",
+      "1801",
+      "1803",
+      "1815",
+      "1811",
+      "1813",
+      "1825",
+      "1821",
+      "1823",
+      "1205",
+      "1201",
+      "1203",
+      "1215",
+      "1211",
+      "1213",
+      "1225",
+      "1221",
+      "1223",
+      "1005",
+      "1001",
+      "1003",
+      "1015",
+      "1011",
+      "1013",
+      "1025",
+      "1021",
+      "1023",
+      "3805",
+      "3801",
+      "3803"
+    ],
+    "frases": [
+      "10h - MALUCA - Resultado do dia 12/12/2026 (Sábado)\nDeu Centena, Palpite 0075 no 2º Prêmio!",
+      "10h - MALUCA - Resultado do dia 12/12/2026 (Sábado)\nDeu Dezena, Palpite 0075 no 2º Prêmio!",
+      "10h - MALUCA - Resultado do dia 12/12/2026 (Sábado)\nDeu Dezena, Palpite 0775 no 2º Prêmio!",
+      "10h - MALUCA - Resultado do dia 12/12/2026 (Sábado)\nDeu Dezena, Palpite 0875 no 2º Prêmio!",
+      "10h - MALUCA - Resultado do dia 12/12/2026 (Sábado)\nDeu Centena, Palpite 4075 no 2º Prêmio!",
+      "10h - MALUCA - Resultado do dia 12/12/2026 (Sábado)\nDeu Dezena, Palpite 4075 no 2º Prêmio!",
+      "10h - MALUCA - Resultado do dia 12/12/2026 (Sábado)\nDeu Dezena, Palpite 0020 no 9º Prêmio!",
+      "10h - MALUCA - Resultado do dia 12/12/2026 (Sábado)\nDeu Dezena, Palpite 0720 no 9º Prêmio!",
+      "10h - MALUCA - Resultado do dia 12/12/2026 (Sábado)\nDeu Dezena, Palpite 0820 no 9º Prêmio!"
+    ]
+  },
+  "LOTECE": {
+    "palpites": [
+      "1218",
+      "1215",
+      "1217",
+      "1238",
+      "1235",
+      "1237",
+      "1248",
+      "1245",
+      "1247",
+      "1318",
+      "1315",
+      "1317",
+      "1338",
+      "1335",
+      "1337",
+      "1348",
+      "1345",
+      "1347",
+      "1418",
+      "1415",
+      "1417",
+      "1438",
+      "1435",
+      "1437",
+      "1448",
+      "1445",
+      "1447",
+      "3218",
+      "3215",
+      "3217"
+    ],
+    "frases": []
   },
   "PT RIO": {
     "palpites": [
