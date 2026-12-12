@@ -1,6 +1,77 @@
 const resultado = {
   "BAHIA MALUCA": [
     {
+      "titulo": "21h - MALUCA - BA - Resultado do dia 11/12/2026 (Sexta-feira)",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "3584",
+          "21",
+          "Touro"
+        ],
+        [
+          "2º",
+          "2262",
+          "16",
+          "Leão"
+        ],
+        [
+          "3º",
+          "7687",
+          "22",
+          "Tigre"
+        ],
+        [
+          "4º",
+          "8248",
+          "12",
+          "Elefante"
+        ],
+        [
+          "5º",
+          "3900",
+          "25",
+          "Vaca"
+        ],
+        [
+          "6º",
+          "6823",
+          "06",
+          "Cabra"
+        ],
+        [
+          "7º",
+          "0379",
+          "20",
+          "Peru"
+        ],
+        [
+          "8º",
+          "5237",
+          "10",
+          "Coelho"
+        ],
+        [
+          "9º",
+          "6681",
+          "21",
+          "Touro"
+        ],
+        [
+          "10º",
+          "3246",
+          "12",
+          "Elefante"
+        ]
+      ]
+    },
+    {
       "titulo": "19h - MALUCA - BA - Resultado do dia 11/12/2026 (Sexta-feira)",
       "conteudo": [
         [
@@ -286,6 +357,77 @@ const resultado = {
     }
   ],
   "BAHIA": [
+    {
+      "titulo": "21h - BA - Resultado do dia 11/12/2026 (Sexta-feira)",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "8723",
+          "06",
+          "Cabra"
+        ],
+        [
+          "2º",
+          "2625",
+          "07",
+          "Carneiro"
+        ],
+        [
+          "3º",
+          "4868",
+          "17",
+          "Macaco"
+        ],
+        [
+          "4º",
+          "8724",
+          "06",
+          "Cabra"
+        ],
+        [
+          "5º",
+          "0093",
+          "24",
+          "Veado"
+        ],
+        [
+          "6º",
+          "6506",
+          "02",
+          "Águia"
+        ],
+        [
+          "7º",
+          "6238",
+          "10",
+          "Coelho"
+        ],
+        [
+          "8º",
+          "8372",
+          "18",
+          "Porco"
+        ],
+        [
+          "9º",
+          "1793",
+          "24",
+          "Veado"
+        ],
+        [
+          "10º",
+          "6423",
+          "06",
+          "Cabra"
+        ]
+      ]
+    },
     {
       "titulo": "19h - BA - Resultado do dia 11/12/2026 (Sexta-feira)",
       "conteudo": [
