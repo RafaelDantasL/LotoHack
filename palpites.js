@@ -33,10 +33,19 @@ const palpites = {
       "2048"
     ],
     "frases": [
-      "10h - MALUCA - Resultado do dia 13/12/2026 (Domingo)\nDeu Dezena, Palpite 1821 no 2º Prêmio!",
-      "10h - MALUCA - Resultado do dia 13/12/2026 (Domingo)\nDeu Dezena, Palpite 1221 no 2º Prêmio!",
-      "10h - MALUCA - Resultado do dia 13/12/2026 (Domingo)\nDeu Centena, Palpite 1021 no 2º Prêmio!",
-      "10h - MALUCA - Resultado do dia 13/12/2026 (Domingo)\nDeu Dezena, Palpite 1021 no 2º Prêmio!"
+      "10h - MALUCA - Resultado do dia 13/12/2026 (Domingo)\nDeu Dezena, Palpite 1038 no 4º Prêmio!",
+      "10h - MALUCA - Resultado do dia 13/12/2026 (Domingo)\nDeu Dezena, Palpite 1238 no 4º Prêmio!",
+      "10h - MALUCA - Resultado do dia 13/12/2026 (Domingo)\nDeu Centena, Palpite 1338 no 4º Prêmio!",
+      "10h - MALUCA - Resultado do dia 13/12/2026 (Domingo)\nDeu Dezena, Palpite 1338 no 4º Prêmio!",
+      "10h - MALUCA - Resultado do dia 13/12/2026 (Domingo)\nDeu Dezena, Palpite 1042 no 6º Prêmio!",
+      "10h - MALUCA - Resultado do dia 13/12/2026 (Domingo)\nDeu Dezena, Palpite 1242 no 6º Prêmio!",
+      "10h - MALUCA - Resultado do dia 13/12/2026 (Domingo)\nDeu Centena, Palpite 1342 no 6º Prêmio!",
+      "10h - MALUCA - Resultado do dia 13/12/2026 (Domingo)\nDeu Dezena, Palpite 1342 no 6º Prêmio!",
+      "10h - MALUCA - Resultado do dia 13/12/2026 (Domingo)\nDeu Dezena, Palpite 2042 no 6º Prêmio!",
+      "10h - MALUCA - Resultado do dia 13/12/2026 (Domingo)\nDeu Dezena, Palpite 1028 no 9º Prêmio!",
+      "10h - MALUCA - Resultado do dia 13/12/2026 (Domingo)\nDeu Centena, Palpite 1228 no 9º Prêmio!",
+      "10h - MALUCA - Resultado do dia 13/12/2026 (Domingo)\nDeu Dezena, Palpite 1228 no 9º Prêmio!",
+      "10h - MALUCA - Resultado do dia 13/12/2026 (Domingo)\nDeu Dezena, Palpite 1328 no 9º Prêmio!"
     ]
   },
   "BAHIA": {
@@ -73,6 +82,10 @@ const palpites = {
       "3768"
     ],
     "frases": [
+      "10h - BA - Resultado do dia 13/12/2026 (Domingo)\nDeu Dezena, Palpite 1000 no 2º Prêmio!",
+      "10h - BA - Resultado do dia 13/12/2026 (Domingo)\nDeu Dezena, Palpite 1200 no 2º Prêmio!",
+      "10h - BA - Resultado do dia 13/12/2026 (Domingo)\nDeu Centena, Palpite 1500 no 2º Prêmio!",
+      "10h - BA - Resultado do dia 13/12/2026 (Domingo)\nDeu Dezena, Palpite 1500 no 2º Prêmio!",
       "10h - BA - Resultado do dia 13/12/2026 (Domingo)\nDeu Dezena, Palpite 2768 no 6º Prêmio!",
       "10h - BA - Resultado do dia 13/12/2026 (Domingo)\nDeu Dezena, Palpite 2068 no 6º Prêmio!",
       "10h - BA - Resultado do dia 13/12/2026 (Domingo)\nDeu Milhar, Palpite 2168 no 6º Prêmio!",
