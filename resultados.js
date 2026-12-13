@@ -970,6 +970,77 @@ const resultado = {
   ],
   "LOTEP": [
     {
+      "titulo": "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 12:45",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "1875",
+          "19",
+          "Pavão"
+        ],
+        [
+          "2º",
+          "8999",
+          "25",
+          "Vaca"
+        ],
+        [
+          "3º",
+          "7043",
+          "11",
+          "Cavalo"
+        ],
+        [
+          "4º",
+          "2617",
+          "05",
+          "Cachorro"
+        ],
+        [
+          "5º",
+          "4979",
+          "20",
+          "Peru"
+        ],
+        [
+          "6º",
+          "1872",
+          "18",
+          "Porco"
+        ],
+        [
+          "7º",
+          "8906",
+          "02",
+          "Águia"
+        ],
+        [
+          "8º",
+          "7941",
+          "11",
+          "Cavalo"
+        ],
+        [
+          "9º",
+          "5937",
+          "10",
+          "Coelho"
+        ],
+        [
+          "10º",
+          "0169",
+          "18",
+          "Porco"
+        ]
+      ]
+    },
+    {
       "titulo": "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 10:45",
       "conteudo": [
         [
@@ -1108,6 +1179,77 @@ const resultado = {
           "6053",
           "14",
           "Gato"
+        ]
+      ]
+    },
+    {
+      "titulo": "Resultado do Jogo do Bicho LOTEP - PB, 12:45",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "8147",
+          "12",
+          "Elefante"
+        ],
+        [
+          "2º",
+          "1103",
+          "01",
+          "Avestruz"
+        ],
+        [
+          "3º",
+          "2883",
+          "21",
+          "Touro"
+        ],
+        [
+          "4º",
+          "3740",
+          "10",
+          "Coelho"
+        ],
+        [
+          "5º",
+          "7766",
+          "17",
+          "Macaco"
+        ],
+        [
+          "6º",
+          "8123",
+          "06",
+          "Cabra"
+        ],
+        [
+          "7º",
+          "1187",
+          "22",
+          "Tigre"
+        ],
+        [
+          "8º",
+          "4084",
+          "21",
+          "Touro"
+        ],
+        [
+          "9º",
+          "7330",
+          "08",
+          "Camelo"
+        ],
+        [
+          "10º",
+          "4363",
+          "16",
+          "Leão"
         ]
       ]
     },
