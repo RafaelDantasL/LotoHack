@@ -1,6 +1,77 @@
 const resultado = {
   "BAHIA MALUCA": [
     {
+      "titulo": "12h - MALUCA - BA - Resultado do dia 13/12/2026 (Domingo)",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "6004",
+          "01",
+          "Avestruz"
+        ],
+        [
+          "2º",
+          "7242",
+          "11",
+          "Cavalo"
+        ],
+        [
+          "3º",
+          "5330",
+          "08",
+          "Camelo"
+        ],
+        [
+          "4º",
+          "1484",
+          "21",
+          "Touro"
+        ],
+        [
+          "5º",
+          "5461",
+          "16",
+          "Leão"
+        ],
+        [
+          "6º",
+          "2654",
+          "14",
+          "Gato"
+        ],
+        [
+          "7º",
+          "1491",
+          "23",
+          "Urso"
+        ],
+        [
+          "8º",
+          "3711",
+          "03",
+          "Burro"
+        ],
+        [
+          "9º",
+          "6534",
+          "09",
+          "Cobra"
+        ],
+        [
+          "10º",
+          "1868",
+          "17",
+          "Macaco"
+        ]
+      ]
+    },
+    {
       "titulo": "11h FEDERAL - MALUCA - BA - Resultado do dia 13/12/2026 (Domingo)",
       "conteudo": [
         [
@@ -144,6 +215,77 @@ const resultado = {
     }
   ],
   "BAHIA": [
+    {
+      "titulo": "12h - BA - Resultado do dia 13/12/2026 (Domingo)",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "1576",
+          "19",
+          "Pavão"
+        ],
+        [
+          "2º",
+          "4320",
+          "05",
+          "Cachorro"
+        ],
+        [
+          "3º",
+          "8340",
+          "10",
+          "Coelho"
+        ],
+        [
+          "4º",
+          "4024",
+          "06",
+          "Cabra"
+        ],
+        [
+          "5º",
+          "1645",
+          "12",
+          "Elefante"
+        ],
+        [
+          "6º",
+          "6312",
+          "03",
+          "Burro"
+        ],
+        [
+          "7º",
+          "5746",
+          "12",
+          "Elefante"
+        ],
+        [
+          "8º",
+          "3195",
+          "24",
+          "Veado"
+        ],
+        [
+          "9º",
+          "4114",
+          "04",
+          "Borboleta"
+        ],
+        [
+          "10º",
+          "8681",
+          "21",
+          "Touro"
+        ]
+      ]
+    },
     {
       "titulo": "11h FEDERAL - BA - Resultado do dia 13/12/2026 (Domingo)",
       "conteudo": [
@@ -1239,6 +1381,59 @@ const resultado = {
     }
   ],
   "PT SP": [
+    {
+      "titulo": "Resultado do Jogo do Bicho SP, 12:00 - PTSP",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "3728",
+          "07",
+          "Carneiro"
+        ],
+        [
+          "2º",
+          "8860",
+          "15",
+          "Jacaré"
+        ],
+        [
+          "3º",
+          "0375",
+          "19",
+          "Pavão"
+        ],
+        [
+          "4º",
+          "5425",
+          "07",
+          "Carneiro"
+        ],
+        [
+          "5º",
+          "1305",
+          "02",
+          "Águia"
+        ],
+        [
+          "6º · Soma6º prêmio, soma",
+          "9693",
+          "",
+          ""
+        ],
+        [
+          "7º · Mult.7º prêmio, multiplicação",
+          "030",
+          "",
+          ""
+        ]
+      ]
+    },
     {
       "titulo": "Resultado do Jogo do Bicho SP, 11hs - PTSP",
       "conteudo": [
