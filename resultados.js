@@ -676,6 +676,77 @@ const resultado = {
   ],
   "LOTEP": [
     {
+      "titulo": "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 10:45",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "0893",
+          "24",
+          "Veado"
+        ],
+        [
+          "2º",
+          "7872",
+          "18",
+          "Porco"
+        ],
+        [
+          "3º",
+          "6235",
+          "09",
+          "Cobra"
+        ],
+        [
+          "4º",
+          "0240",
+          "10",
+          "Coelho"
+        ],
+        [
+          "5º",
+          "3301",
+          "01",
+          "Avestruz"
+        ],
+        [
+          "6º",
+          "0760",
+          "15",
+          "Jacaré"
+        ],
+        [
+          "7º",
+          "8822",
+          "06",
+          "Cabra"
+        ],
+        [
+          "8º",
+          "9734",
+          "09",
+          "Cobra"
+        ],
+        [
+          "9º",
+          "3250",
+          "13",
+          "Galo"
+        ],
+        [
+          "10º",
+          "1107",
+          "02",
+          "Águia"
+        ]
+      ]
+    },
+    {
       "titulo": "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45",
       "conteudo": [
         [
