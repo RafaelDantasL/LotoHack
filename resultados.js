@@ -220,6 +220,100 @@ const resultado = {
   ],
   "LOOK/GOIAS": [
     {
+      "titulo": "Resultado do Jogo do Bicho LOOK - GOIÁS, 11h",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "2123",
+          "06",
+          "Cabra"
+        ],
+        [
+          "2º",
+          "9834",
+          "09",
+          "Cobra"
+        ],
+        [
+          "3º",
+          "9311",
+          "03",
+          "Burro"
+        ],
+        [
+          "4º",
+          "5456",
+          "14",
+          "Gato"
+        ],
+        [
+          "5º",
+          "3623",
+          "06",
+          "Cabra"
+        ],
+        [
+          "6º · Soma6º prêmio, soma",
+          "0347",
+          "",
+          ""
+        ],
+        [
+          "7º · Mult.7º prêmio, multiplicação",
+          "877",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "titulo": "Resultado do Jogo do Bicho LOOK - GOIÁS, 11h",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "6º",
+          "2995",
+          "24",
+          "Veado"
+        ],
+        [
+          "7º",
+          "1834",
+          "09",
+          "Cobra"
+        ],
+        [
+          "8º",
+          "2315",
+          "04",
+          "Borboleta"
+        ],
+        [
+          "9º",
+          "3416",
+          "04",
+          "Borboleta"
+        ],
+        [
+          "10º",
+          "0907",
+          "02",
+          "Águia"
+        ]
+      ]
+    },
+    {
       "titulo": "Resultado do Jogo do Bicho LOOK - GOIÁS, 09h",
       "conteudo": [
         [
@@ -748,6 +842,100 @@ const resultado = {
     }
   ],
   "PT RIO": [
+    {
+      "titulo": "Resultado do Jogo do Bicho RJ, 11:20, PTM",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "3735",
+          "09",
+          "Cobra"
+        ],
+        [
+          "2º",
+          "3556",
+          "14",
+          "Gato"
+        ],
+        [
+          "3º",
+          "8715",
+          "04",
+          "Borboleta"
+        ],
+        [
+          "4º",
+          "2269",
+          "18",
+          "Porco"
+        ],
+        [
+          "5º",
+          "9792",
+          "23",
+          "Urso"
+        ],
+        [
+          "6º · Soma6º prêmio, soma",
+          "8067",
+          "",
+          ""
+        ],
+        [
+          "7º · Mult.7º prêmio, multiplicação",
+          "281",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "titulo": "Resultado do Jogo do Bicho RJ, 11:20, PTM",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "6º",
+          "3382",
+          "21",
+          "Touro"
+        ],
+        [
+          "7º",
+          "7572",
+          "18",
+          "Porco"
+        ],
+        [
+          "8º",
+          "3516",
+          "04",
+          "Borboleta"
+        ],
+        [
+          "9º",
+          "5659",
+          "15",
+          "Jacaré"
+        ],
+        [
+          "10º",
+          "8196",
+          "24",
+          "Veado"
+        ]
+      ]
+    },
     {
       "titulo": "Resultado do Jogo do Bicho RJ, 09:20, PT",
       "conteudo": [
