@@ -1,6 +1,77 @@
 const resultado = {
   "BAHIA MALUCA": [
     {
+      "titulo": "21h - MALUCA - BA - Resultado do dia 14/12/2026 (Segunda-feira)",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "5602",
+          "01",
+          "Avestruz"
+        ],
+        [
+          "2º",
+          "8632",
+          "08",
+          "Camelo"
+        ],
+        [
+          "3º",
+          "2098",
+          "25",
+          "Vaca"
+        ],
+        [
+          "4º",
+          "4802",
+          "01",
+          "Avestruz"
+        ],
+        [
+          "5º",
+          "9945",
+          "12",
+          "Elefante"
+        ],
+        [
+          "6º",
+          "6550",
+          "13",
+          "Galo"
+        ],
+        [
+          "7º",
+          "0840",
+          "10",
+          "Coelho"
+        ],
+        [
+          "8º",
+          "9478",
+          "20",
+          "Peru"
+        ],
+        [
+          "9º",
+          "4863",
+          "16",
+          "Leão"
+        ],
+        [
+          "10º",
+          "4232",
+          "08",
+          "Camelo"
+        ]
+      ]
+    },
+    {
       "titulo": "19h - MALUCA - BA - Resultado do dia 14/12/2026 (Segunda-feira)",
       "conteudo": [
         [
@@ -286,6 +357,77 @@ const resultado = {
     }
   ],
   "BAHIA": [
+    {
+      "titulo": "21h - BA - Resultado do dia 14/12/2026 (Segunda-feira)",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "4285",
+          "22",
+          "Tigre"
+        ],
+        [
+          "2º",
+          "8066",
+          "17",
+          "Macaco"
+        ],
+        [
+          "3º",
+          "0930",
+          "08",
+          "Camelo"
+        ],
+        [
+          "4º",
+          "2822",
+          "06",
+          "Cabra"
+        ],
+        [
+          "5º",
+          "5499",
+          "25",
+          "Vaca"
+        ],
+        [
+          "6º",
+          "4906",
+          "02",
+          "Águia"
+        ],
+        [
+          "7º",
+          "8485",
+          "22",
+          "Tigre"
+        ],
+        [
+          "8º",
+          "6745",
+          "12",
+          "Elefante"
+        ],
+        [
+          "9º",
+          "3800",
+          "25",
+          "Vaca"
+        ],
+        [
+          "10º",
+          "2324",
+          "06",
+          "Cabra"
+        ]
+      ]
+    },
     {
       "titulo": "19h - BA - Resultado do dia 14/12/2026 (Segunda-feira)",
       "conteudo": [
