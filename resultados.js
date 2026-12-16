@@ -1187,6 +1187,59 @@ const resultado = {
           "Tigre"
         ]
       ]
+    },
+    {
+      "titulo": "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "5569",
+          "18",
+          "Porco"
+        ],
+        [
+          "2º",
+          "5431",
+          "08",
+          "Camelo"
+        ],
+        [
+          "3º",
+          "2183",
+          "21",
+          "Touro"
+        ],
+        [
+          "4º",
+          "0787",
+          "22",
+          "Tigre"
+        ],
+        [
+          "5º",
+          "2605",
+          "02",
+          "Águia"
+        ],
+        [
+          "6º · Soma6º prêmio, soma",
+          "6575",
+          "",
+          ""
+        ],
+        [
+          "7º · Mult.7º prêmio, multiplicação",
+          "245",
+          "",
+          ""
+        ]
+      ]
     }
   ],
   "LOTEP": [
