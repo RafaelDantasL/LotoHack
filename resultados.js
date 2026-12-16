@@ -2709,6 +2709,100 @@ const resultado = {
   ],
   "PT RIO": [
     {
+      "titulo": "Resultado do Jogo do Bicho RJ, 21:20, CORUJA",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "5675",
+          "19",
+          "Pavão"
+        ],
+        [
+          "2º",
+          "3772",
+          "18",
+          "Porco"
+        ],
+        [
+          "3º",
+          "7292",
+          "23",
+          "Urso"
+        ],
+        [
+          "4º",
+          "8506",
+          "02",
+          "Águia"
+        ],
+        [
+          "5º",
+          "7048",
+          "12",
+          "Elefante"
+        ],
+        [
+          "6º · Soma6º prêmio, soma",
+          "2293",
+          "",
+          ""
+        ],
+        [
+          "7º · Mult.7º prêmio, multiplicação",
+          "406",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "titulo": "Resultado do Jogo do Bicho RJ, 21:20, CORUJA",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "6º",
+          "5378",
+          "20",
+          "Peru"
+        ],
+        [
+          "7º",
+          "6725",
+          "07",
+          "Carneiro"
+        ],
+        [
+          "8º",
+          "7790",
+          "23",
+          "Urso"
+        ],
+        [
+          "9º",
+          "5226",
+          "07",
+          "Carneiro"
+        ],
+        [
+          "10º",
+          "7412",
+          "03",
+          "Burro"
+        ]
+      ]
+    },
+    {
       "titulo": "Resultado do Jogo do Bicho RJ, 18:20, PTN",
       "conteudo": [
         [
