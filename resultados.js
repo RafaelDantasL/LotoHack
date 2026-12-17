@@ -1,6 +1,77 @@
 const resultado = {
   "BAHIA MALUCA": [
     {
+      "titulo": "21h - MALUCA - BA - Resultado do dia 16/12/2026 (Quarta-feira)",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "3674",
+          "19",
+          "Pavão"
+        ],
+        [
+          "2º",
+          "4391",
+          "23",
+          "Urso"
+        ],
+        [
+          "3º",
+          "5307",
+          "02",
+          "Águia"
+        ],
+        [
+          "4º",
+          "4493",
+          "24",
+          "Veado"
+        ],
+        [
+          "5º",
+          "9106",
+          "02",
+          "Águia"
+        ],
+        [
+          "6º",
+          "3293",
+          "24",
+          "Veado"
+        ],
+        [
+          "7º",
+          "0252",
+          "13",
+          "Galo"
+        ],
+        [
+          "8º",
+          "0783",
+          "21",
+          "Touro"
+        ],
+        [
+          "9º",
+          "4183",
+          "21",
+          "Touro"
+        ],
+        [
+          "10º",
+          "6582",
+          "21",
+          "Touro"
+        ]
+      ]
+    },
+    {
       "titulo": "20h FEDERAL - MALUCA - BA - Resultado do dia 16/12/2026 (Quarta-feira)",
       "conteudo": [
         [
@@ -286,6 +357,77 @@ const resultado = {
     }
   ],
   "BAHIA": [
+    {
+      "titulo": "21h - BA - Resultado do dia 16/12/2026 (Quarta-feira)",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "4543",
+          "11",
+          "Cavalo"
+        ],
+        [
+          "2º",
+          "4336",
+          "09",
+          "Cobra"
+        ],
+        [
+          "3º",
+          "9097",
+          "25",
+          "Vaca"
+        ],
+        [
+          "4º",
+          "3714",
+          "04",
+          "Borboleta"
+        ],
+        [
+          "5º",
+          "6019",
+          "05",
+          "Cachorro"
+        ],
+        [
+          "6º",
+          "4003",
+          "01",
+          "Avestruz"
+        ],
+        [
+          "7º",
+          "1722",
+          "06",
+          "Cabra"
+        ],
+        [
+          "8º",
+          "8859",
+          "15",
+          "Jacaré"
+        ],
+        [
+          "9º",
+          "3323",
+          "06",
+          "Cabra"
+        ],
+        [
+          "10º",
+          "2856",
+          "14",
+          "Gato"
+        ]
+      ]
+    },
     {
       "titulo": "20h FEDERAL - BA - Resultado do dia 16/12/2026 (Quarta-feira)",
       "conteudo": [
