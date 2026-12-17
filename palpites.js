@@ -32,42 +32,18 @@ const palpites = {
       "2023",
       "2024"
     ],
-    "frases": []
-  },
-  "PT SP": {
-    "palpites": [
-      "0103",
-      "0101",
-      "0107",
-      "0133",
-      "0131",
-      "0137",
-      "0153",
-      "0151",
-      "0157",
-      "0403",
-      "0401",
-      "0407",
-      "0433",
-      "0431",
-      "0437",
-      "0453",
-      "0451",
-      "0457",
-      "0503",
-      "0501",
-      "0507",
-      "0533",
-      "0531",
-      "0537",
-      "0553",
-      "0551",
-      "0557",
-      "2103",
-      "2101",
-      "2107"
-    ],
-    "frases": []
+    "frases": [
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Centena, Palpite 1023 no 1º Prêmio!",
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 1023 no 1º Prêmio!",
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 1223 no 1º Prêmio!",
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 1323 no 1º Prêmio!",
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Centena, Palpite 2023 no 1º Prêmio!",
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 2023 no 1º Prêmio!",
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 1054 no 4º Prêmio!",
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Centena, Palpite 1254 no 4º Prêmio!",
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 1254 no 4º Prêmio!",
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 1354 no 4º Prêmio!"
+    ]
   },
   "BAHIA MALUCA": {
     "palpites": [
@@ -241,6 +217,41 @@ const palpites = {
       "5204",
       "5208",
       "5206"
+    ],
+    "frases": []
+  },
+  "PT SP": {
+    "palpites": [
+      "0103",
+      "0101",
+      "0107",
+      "0133",
+      "0131",
+      "0137",
+      "0153",
+      "0151",
+      "0157",
+      "0403",
+      "0401",
+      "0407",
+      "0433",
+      "0431",
+      "0437",
+      "0453",
+      "0451",
+      "0457",
+      "0503",
+      "0501",
+      "0507",
+      "0533",
+      "0531",
+      "0537",
+      "0553",
+      "0551",
+      "0557",
+      "2103",
+      "2101",
+      "2107"
     ],
     "frases": []
   }
