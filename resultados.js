@@ -534,6 +534,77 @@ const resultado = {
       ]
     },
     {
+      "titulo": "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 10:45",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "5441",
+          "11",
+          "Cavalo"
+        ],
+        [
+          "2º",
+          "6225",
+          "07",
+          "Carneiro"
+        ],
+        [
+          "3º",
+          "2220",
+          "05",
+          "Cachorro"
+        ],
+        [
+          "4º",
+          "1160",
+          "15",
+          "Jacaré"
+        ],
+        [
+          "5º",
+          "9712",
+          "03",
+          "Burro"
+        ],
+        [
+          "6º",
+          "5621",
+          "06",
+          "Cabra"
+        ],
+        [
+          "7º",
+          "4221",
+          "06",
+          "Cabra"
+        ],
+        [
+          "8º",
+          "4226",
+          "07",
+          "Carneiro"
+        ],
+        [
+          "9º",
+          "1500",
+          "25",
+          "Vaca"
+        ],
+        [
+          "10º",
+          "0326",
+          "07",
+          "Carneiro"
+        ]
+      ]
+    },
+    {
       "titulo": "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45",
       "conteudo": [
         [
