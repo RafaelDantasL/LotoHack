@@ -1,6 +1,77 @@
 const resultado = {
   "BAHIA MALUCA": [
     {
+      "titulo": "21h - MALUCA - BA - Resultado do dia 17/12/2026 (Quinta-feira)",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "3656",
+          "14",
+          "Gato"
+        ],
+        [
+          "2º",
+          "2841",
+          "11",
+          "Cavalo"
+        ],
+        [
+          "3º",
+          "5932",
+          "08",
+          "Camelo"
+        ],
+        [
+          "4º",
+          "4557",
+          "15",
+          "Jacaré"
+        ],
+        [
+          "5º",
+          "0354",
+          "14",
+          "Gato"
+        ],
+        [
+          "6º",
+          "9647",
+          "12",
+          "Elefante"
+        ],
+        [
+          "7º",
+          "0375",
+          "19",
+          "Pavão"
+        ],
+        [
+          "8º",
+          "2324",
+          "06",
+          "Cabra"
+        ],
+        [
+          "9º",
+          "1173",
+          "19",
+          "Pavão"
+        ],
+        [
+          "10º",
+          "5279",
+          "20",
+          "Peru"
+        ]
+      ]
+    },
+    {
       "titulo": "19h - MALUCA - BA - Resultado do dia 17/12/2026 (Quinta-feira)",
       "conteudo": [
         [
@@ -286,6 +357,77 @@ const resultado = {
     }
   ],
   "BAHIA": [
+    {
+      "titulo": "21h - BA - Resultado do dia 17/12/2026 (Quinta-feira)",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "4523",
+          "06",
+          "Cabra"
+        ],
+        [
+          "2º",
+          "5986",
+          "22",
+          "Tigre"
+        ],
+        [
+          "3º",
+          "5345",
+          "12",
+          "Elefante"
+        ],
+        [
+          "4º",
+          "7216",
+          "04",
+          "Borboleta"
+        ],
+        [
+          "5º",
+          "4530",
+          "08",
+          "Camelo"
+        ],
+        [
+          "6º",
+          "1209",
+          "03",
+          "Burro"
+        ],
+        [
+          "7º",
+          "1336",
+          "09",
+          "Cobra"
+        ],
+        [
+          "8º",
+          "7274",
+          "19",
+          "Pavão"
+        ],
+        [
+          "9º",
+          "3457",
+          "15",
+          "Jacaré"
+        ],
+        [
+          "10º",
+          "9725",
+          "07",
+          "Carneiro"
+        ]
+      ]
+    },
     {
       "titulo": "19h - BA - Resultado do dia 17/12/2026 (Quinta-feira)",
       "conteudo": [
