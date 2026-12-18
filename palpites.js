@@ -33,13 +33,21 @@ const palpites = {
       "4001"
     ],
     "frases": [
-      "10h - MALUCA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 9047 no 2º Prêmio!",
-      "10h - MALUCA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 9147 no 2º Prêmio!",
-      "10h - MALUCA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 9947 no 2º Prêmio!",
-      "10h - MALUCA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 1047 no 2º Prêmio!",
-      "10h - MALUCA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 9077 no 5º Prêmio!",
-      "10h - MALUCA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 9177 no 5º Prêmio!",
-      "10h - MALUCA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 9977 no 5º Prêmio!"
+      "10h - MALUCA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Milhar, Palpite 2013 no 1º Prêmio!",
+      "10h - MALUCA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 2413 no 1º Prêmio!",
+      "10h - MALUCA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 2613 no 1º Prêmio!",
+      "10h - MALUCA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Milhar, Palpite 2003 no 4º Prêmio!",
+      "10h - MALUCA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 2403 no 4º Prêmio!",
+      "10h - MALUCA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 2603 no 4º Prêmio!",
+      "10h - MALUCA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Centena, Palpite 4003 no 4º Prêmio!",
+      "10h - MALUCA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 4003 no 4º Prêmio!",
+      "10h - MALUCA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 2017 no 6º Prêmio!",
+      "10h - MALUCA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 2417 no 6º Prêmio!",
+      "10h - MALUCA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 2617 no 6º Prêmio!",
+      "10h - MALUCA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 2023 no 9º Prêmio!",
+      "10h - MALUCA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Centena, Palpite 2423 no 9º Prêmio!",
+      "10h - MALUCA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 2423 no 9º Prêmio!",
+      "10h - MALUCA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 2623 no 9º Prêmio!"
     ]
   },
   "BAHIA": {
@@ -76,12 +84,21 @@ const palpites = {
       "0670"
     ],
     "frases": [
-      "10h - BA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 0141 no 3º Prêmio!",
-      "10h - BA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 0441 no 3º Prêmio!",
-      "10h - BA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Milhar, Palpite 0541 no 3º Prêmio!",
-      "10h - BA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 0191 no 8º Prêmio!",
-      "10h - BA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 0491 no 8º Prêmio!",
-      "10h - BA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 0591 no 8º Prêmio!"
+      "10h - BA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Centena, Palpite 7670 no 2º Prêmio!",
+      "10h - BA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 7670 no 2º Prêmio!",
+      "10h - BA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 7470 no 2º Prêmio!",
+      "10h - BA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 7770 no 2º Prêmio!",
+      "10h - BA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Milhar, Palpite 0670 no 2º Prêmio!",
+      "10h - BA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 7641 no 3º Prêmio!",
+      "10h - BA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 7441 no 3º Prêmio!",
+      "10h - BA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 7741 no 3º Prêmio!",
+      "10h - BA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 7673 no 4º Prêmio!",
+      "10h - BA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 7473 no 4º Prêmio!",
+      "10h - BA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 7773 no 4º Prêmio!",
+      "10h - BA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 0673 no 4º Prêmio!",
+      "10h - BA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 7643 no 6º Prêmio!",
+      "10h - BA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 7443 no 6º Prêmio!",
+      "10h - BA - Resultado do dia 18/12/2026 (Sexta-feira)\nDeu Milhar, Palpite 7743 no 6º Prêmio!"
     ]
   },
   "LOTECE": {
@@ -334,6 +351,18 @@ const palpites = {
       "4208"
     ],
     "frases": [
+      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 3259 no 1º Prêmio!",
+      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 3059 no 1º Prêmio!",
+      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 3759 no 1º Prêmio!",
+      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Milhar, Palpite 3208 no 4º Prêmio!",
+      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 3008 no 4º Prêmio!",
+      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 3708 no 4º Prêmio!",
+      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Centena, Palpite 4208 no 4º Prêmio!",
+      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 4208 no 4º Prêmio!",
+      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 3229 no 5º Prêmio!",
+      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Centena, Palpite 3029 no 5º Prêmio!",
+      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 3029 no 5º Prêmio!",
+      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 3729 no 5º Prêmio!",
       "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 3259 no 1º Prêmio!",
       "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 3059 no 1º Prêmio!",
       "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 3759 no 1º Prêmio!",
