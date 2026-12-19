@@ -84,6 +84,9 @@ const palpites = {
       "1018"
     ],
     "frases": [
+      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 0678 no 5º Prêmio!",
+      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 0178 no 5º Prêmio!",
+      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 0478 no 5º Prêmio!",
       "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 0003 no 2º Prêmio!",
       "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 0103 no 2º Prêmio!",
       "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Centena, Palpite 0203 no 2º Prêmio!",
@@ -104,6 +107,83 @@ const palpites = {
       "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 0113 no 10º Prêmio!",
       "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 0213 no 10º Prêmio!",
       "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 1013 no 10º Prêmio!"
+    ]
+  },
+  "PT RIO": {
+    "palpites": [
+      "0205",
+      "0203",
+      "0208",
+      "0215",
+      "0213",
+      "0218",
+      "0265",
+      "0263",
+      "0268",
+      "0405",
+      "0403",
+      "0408",
+      "0415",
+      "0413",
+      "0418",
+      "0465",
+      "0463",
+      "0468",
+      "0505",
+      "0503",
+      "0508",
+      "0515",
+      "0513",
+      "0518",
+      "0565",
+      "0563",
+      "0568",
+      "1205",
+      "1203",
+      "1208"
+    ],
+    "frases": []
+  },
+  "PT SP": {
+    "palpites": [
+      "0810",
+      "0812",
+      "0813",
+      "0820",
+      "0822",
+      "0823",
+      "0860",
+      "0862",
+      "0863",
+      "0010",
+      "0012",
+      "0013",
+      "0020",
+      "0022",
+      "0023",
+      "0060",
+      "0062",
+      "0063",
+      "0310",
+      "0312",
+      "0313",
+      "0320",
+      "0322",
+      "0323",
+      "0360",
+      "0362",
+      "0363",
+      "5810",
+      "5812",
+      "5813"
+    ],
+    "frases": [
+      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 0862 no 3º Prêmio!",
+      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 0062 no 3º Prêmio!",
+      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 0362 no 3º Prêmio!",
+      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Milhar, Palpite 0823 no 4º Prêmio!",
+      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 0023 no 4º Prêmio!",
+      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 0323 no 4º Prêmio!"
     ]
   }
 };
