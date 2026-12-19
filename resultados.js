@@ -433,6 +433,100 @@ const resultado = {
   ],
   "LOOK/GOIAS": [
     {
+      "titulo": "Resultado do Jogo do Bicho LOOK - GOIÁS, 11h",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "6097",
+          "25",
+          "Vaca"
+        ],
+        [
+          "2º",
+          "3661",
+          "16",
+          "Leão"
+        ],
+        [
+          "3º",
+          "6132",
+          "08",
+          "Camelo"
+        ],
+        [
+          "4º",
+          "6733",
+          "09",
+          "Cobra"
+        ],
+        [
+          "5º",
+          "8281",
+          "21",
+          "Touro"
+        ],
+        [
+          "6º · Soma6º prêmio, soma",
+          "0904",
+          "",
+          ""
+        ],
+        [
+          "7º · Mult.7º prêmio, multiplicação",
+          "321",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "titulo": "Resultado do Jogo do Bicho LOOK - GOIÁS, 11h",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "6º",
+          "6366",
+          "17",
+          "Macaco"
+        ],
+        [
+          "7º",
+          "0617",
+          "05",
+          "Cachorro"
+        ],
+        [
+          "8º",
+          "9633",
+          "09",
+          "Cobra"
+        ],
+        [
+          "9º",
+          "7123",
+          "06",
+          "Cabra"
+        ],
+        [
+          "10º",
+          "4643",
+          "11",
+          "Cavalo"
+        ]
+      ]
+    },
+    {
       "titulo": "Resultado do Jogo do Bicho LOOK - GOIÁS, 09h",
       "conteudo": [
         [
