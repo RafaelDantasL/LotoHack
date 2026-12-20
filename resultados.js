@@ -72,6 +72,77 @@ const resultado = {
       ]
     },
     {
+      "titulo": "21h FEDERAL - MALUCA - BA - Resultado do dia 19/12/2026 (Sábado)",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "9628",
+          "07",
+          "Carneiro"
+        ],
+        [
+          "2º",
+          "1067",
+          "17",
+          "Macaco"
+        ],
+        [
+          "3º",
+          "0544",
+          "11",
+          "Cavalo"
+        ],
+        [
+          "4º",
+          "8361",
+          "16",
+          "Leão"
+        ],
+        [
+          "5º",
+          "3286",
+          "22",
+          "Tigre"
+        ],
+        [
+          "6º",
+          "6294",
+          "24",
+          "Veado"
+        ],
+        [
+          "7º",
+          "0965",
+          "17",
+          "Macaco"
+        ],
+        [
+          "8º",
+          "3397",
+          "25",
+          "Vaca"
+        ],
+        [
+          "9º",
+          "2416",
+          "04",
+          "Borboleta"
+        ],
+        [
+          "10º",
+          "5524",
+          "06",
+          "Cabra"
+        ]
+      ]
+    },
+    {
       "titulo": "15h - MALUCA - BA - Resultado do dia 19/12/2026 (Sábado)",
       "conteudo": [
         [
