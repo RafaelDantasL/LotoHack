@@ -1,4 +1,44 @@
 const palpites = {
+  "LOOK/GOIAS": {
+    "palpites": [
+      "0674",
+      "0671",
+      "0677",
+      "0694",
+      "0691",
+      "0697",
+      "0604",
+      "0601",
+      "0607",
+      "0174",
+      "0171",
+      "0177",
+      "0194",
+      "0191",
+      "0197",
+      "0104",
+      "0101",
+      "0107",
+      "0874",
+      "0871",
+      "0877",
+      "0894",
+      "0891",
+      "0897",
+      "0804",
+      "0801",
+      "0807",
+      "2674",
+      "2671",
+      "2677"
+    ],
+    "frases": [
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Centena, Palpite 6601 no 2º Prêmio!",
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 6601 no 2º Prêmio!",
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 6001 no 2º Prêmio!",
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 6101 no 2º Prêmio!"
+    ]
+  },
   "BAHIA MALUCA": {
     "palpites": [
       "1220",
@@ -77,6 +117,16 @@ const palpites = {
       "10h - BA - Resultado do dia 19/12/2026 (Sábado)\nDeu Dezena, Palpite 2120 no 8º Prêmio!",
       "10h - BA - Resultado do dia 19/12/2026 (Sábado)\nDeu Centena, Palpite 2220 no 8º Prêmio!",
       "10h - BA - Resultado do dia 19/12/2026 (Sábado)\nDeu Dezena, Palpite 2220 no 8º Prêmio!",
+      "10h - BA - Resultado do dia 19/12/2026 (Sábado)\nDeu Dezena, Palpite 3020 no 8º Prêmio!",
+      "10h - BA - Resultado do dia 19/12/2026 (Sábado)\nDeu Milhar, Palpite 2029 no 3º Prêmio!",
+      "10h - BA - Resultado do dia 19/12/2026 (Sábado)\nDeu Dezena, Palpite 2129 no 3º Prêmio!",
+      "10h - BA - Resultado do dia 19/12/2026 (Sábado)\nDeu Dezena, Palpite 2229 no 3º Prêmio!",
+      "10h - BA - Resultado do dia 19/12/2026 (Sábado)\nDeu Centena, Palpite 3029 no 3º Prêmio!",
+      "10h - BA - Resultado do dia 19/12/2026 (Sábado)\nDeu Dezena, Palpite 3029 no 3º Prêmio!",
+      "10h - BA - Resultado do dia 19/12/2026 (Sábado)\nDeu Dezena, Palpite 2020 no 8º Prêmio!",
+      "10h - BA - Resultado do dia 19/12/2026 (Sábado)\nDeu Dezena, Palpite 2120 no 8º Prêmio!",
+      "10h - BA - Resultado do dia 19/12/2026 (Sábado)\nDeu Centena, Palpite 2220 no 8º Prêmio!",
+      "10h - BA - Resultado do dia 19/12/2026 (Sábado)\nDeu Dezena, Palpite 2220 no 8º Prêmio!",
       "10h - BA - Resultado do dia 19/12/2026 (Sábado)\nDeu Dezena, Palpite 3020 no 8º Prêmio!"
     ]
   },
@@ -112,41 +162,6 @@ const palpites = {
       "1408",
       "1402",
       "1403"
-    ],
-    "frases": []
-  },
-  "LOOK/GOIAS": {
-    "palpites": [
-      "6651",
-      "6654",
-      "6656",
-      "6601",
-      "6604",
-      "6606",
-      "6621",
-      "6624",
-      "6626",
-      "6051",
-      "6054",
-      "6056",
-      "6001",
-      "6004",
-      "6006",
-      "6021",
-      "6024",
-      "6026",
-      "6151",
-      "6154",
-      "6156",
-      "6101",
-      "6104",
-      "6106",
-      "6121",
-      "6124",
-      "6126",
-      "1651",
-      "1654",
-      "1656"
     ],
     "frases": []
   },
