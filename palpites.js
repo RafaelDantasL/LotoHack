@@ -72,28 +72,7 @@ const palpites = {
       "0600",
       "0602"
     ],
-    "frases": [
-      "10h - BA - Resultado do dia 19/12/2026 (Sábado)\nDeu Milhar, Palpite 2029 no 3º Prêmio!",
-      "10h - BA - Resultado do dia 19/12/2026 (Sábado)\nDeu Dezena, Palpite 2129 no 3º Prêmio!",
-      "10h - BA - Resultado do dia 19/12/2026 (Sábado)\nDeu Dezena, Palpite 2229 no 3º Prêmio!",
-      "10h - BA - Resultado do dia 19/12/2026 (Sábado)\nDeu Centena, Palpite 3029 no 3º Prêmio!",
-      "10h - BA - Resultado do dia 19/12/2026 (Sábado)\nDeu Dezena, Palpite 3029 no 3º Prêmio!",
-      "10h - BA - Resultado do dia 19/12/2026 (Sábado)\nDeu Dezena, Palpite 2020 no 8º Prêmio!",
-      "10h - BA - Resultado do dia 19/12/2026 (Sábado)\nDeu Dezena, Palpite 2120 no 8º Prêmio!",
-      "10h - BA - Resultado do dia 19/12/2026 (Sábado)\nDeu Centena, Palpite 2220 no 8º Prêmio!",
-      "10h - BA - Resultado do dia 19/12/2026 (Sábado)\nDeu Dezena, Palpite 2220 no 8º Prêmio!",
-      "10h - BA - Resultado do dia 19/12/2026 (Sábado)\nDeu Dezena, Palpite 3020 no 8º Prêmio!",
-      "10h - BA - Resultado do dia 19/12/2026 (Sábado)\nDeu Milhar, Palpite 2029 no 3º Prêmio!",
-      "10h - BA - Resultado do dia 19/12/2026 (Sábado)\nDeu Dezena, Palpite 2129 no 3º Prêmio!",
-      "10h - BA - Resultado do dia 19/12/2026 (Sábado)\nDeu Dezena, Palpite 2229 no 3º Prêmio!",
-      "10h - BA - Resultado do dia 19/12/2026 (Sábado)\nDeu Centena, Palpite 3029 no 3º Prêmio!",
-      "10h - BA - Resultado do dia 19/12/2026 (Sábado)\nDeu Dezena, Palpite 3029 no 3º Prêmio!",
-      "10h - BA - Resultado do dia 19/12/2026 (Sábado)\nDeu Dezena, Palpite 2020 no 8º Prêmio!",
-      "10h - BA - Resultado do dia 19/12/2026 (Sábado)\nDeu Dezena, Palpite 2120 no 8º Prêmio!",
-      "10h - BA - Resultado do dia 19/12/2026 (Sábado)\nDeu Centena, Palpite 2220 no 8º Prêmio!",
-      "10h - BA - Resultado do dia 19/12/2026 (Sábado)\nDeu Dezena, Palpite 2220 no 8º Prêmio!",
-      "10h - BA - Resultado do dia 19/12/2026 (Sábado)\nDeu Dezena, Palpite 3020 no 8º Prêmio!"
-    ]
+    "frases": []
   },
   "LOOK/GOIAS": {
     "palpites": [
@@ -237,75 +216,5 @@ const palpites = {
       "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 7464 no 4º Prêmio!",
       "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 6964 no 4º Prêmio!"
     ]
-  },
-  "LOTECE": {
-    "palpites": [
-      "6408",
-      "6402",
-      "6403",
-      "6418",
-      "6412",
-      "6413",
-      "6428",
-      "6422",
-      "6423",
-      "6008",
-      "6002",
-      "6003",
-      "6018",
-      "6012",
-      "6013",
-      "6028",
-      "6022",
-      "6023",
-      "6208",
-      "6202",
-      "6203",
-      "6218",
-      "6212",
-      "6213",
-      "6228",
-      "6222",
-      "6223",
-      "1408",
-      "1402",
-      "1403"
-    ],
-    "frases": []
-  },
-  "PT RIO": {
-    "palpites": [
-      "0205",
-      "0203",
-      "0208",
-      "0215",
-      "0213",
-      "0218",
-      "0265",
-      "0263",
-      "0268",
-      "0405",
-      "0403",
-      "0408",
-      "0415",
-      "0413",
-      "0418",
-      "0465",
-      "0463",
-      "0468",
-      "0505",
-      "0503",
-      "0508",
-      "0515",
-      "0513",
-      "0518",
-      "0565",
-      "0563",
-      "0568",
-      "1205",
-      "1203",
-      "1208"
-    ],
-    "frases": []
   }
 };
