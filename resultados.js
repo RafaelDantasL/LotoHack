@@ -573,77 +573,6 @@ const resultado = {
   ],
   "LOTECE": [
     {
-      "titulo": "Resultado do Jogo do Bicho LOTECE - CE, 19:00 (noite)",
-      "conteudo": [
-        [
-          "Prêmio",
-          "Milhar",
-          "Grupo",
-          "Bicho"
-        ],
-        [
-          "1º",
-          "6193",
-          "24",
-          "Veado"
-        ],
-        [
-          "2º",
-          "4778",
-          "20",
-          "Peru"
-        ],
-        [
-          "3º",
-          "9029",
-          "08",
-          "Camelo"
-        ],
-        [
-          "4º",
-          "3363",
-          "16",
-          "Leão"
-        ],
-        [
-          "5º",
-          "0568",
-          "17",
-          "Macaco"
-        ],
-        [
-          "6º",
-          "1802",
-          "01",
-          "Avestruz"
-        ],
-        [
-          "7º",
-          "5874",
-          "19",
-          "Pavão"
-        ],
-        [
-          "8º",
-          "7243",
-          "11",
-          "Cavalo"
-        ],
-        [
-          "9º",
-          "2992",
-          "23",
-          "Urso"
-        ],
-        [
-          "10º",
-          "7190",
-          "23",
-          "Urso"
-        ]
-      ]
-    },
-    {
       "titulo": "Resultado do Jogo do Bicho LOTECE - CE, 15:45 (tarde II)",
       "conteudo": [
         [
@@ -855,9 +784,250 @@ const resultado = {
           "Elefante"
         ]
       ]
+    },
+    {
+      "titulo": "Resultado do Jogo do Bicho A FEDERAL DO BRASIL CE - Ceará Federal",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "8019",
+          "05",
+          "Cachorro"
+        ],
+        [
+          "2º",
+          "3506",
+          "02",
+          "Águia"
+        ],
+        [
+          "3º",
+          "6462",
+          "16",
+          "Leão"
+        ],
+        [
+          "4º",
+          "1478",
+          "20",
+          "Peru"
+        ],
+        [
+          "5º",
+          "6823",
+          "06",
+          "Cabra"
+        ],
+        [
+          "6º · Soma6º prêmio, soma",
+          "6288",
+          "",
+          ""
+        ],
+        [
+          "7º · Mult.7º prêmio, multiplicação",
+          "664",
+          "",
+          ""
+        ]
+      ]
     }
   ],
   "LOOK/GOIAS": [
+    {
+      "titulo": "Resultado do Jogo do Bicho FEDERAL",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "8019",
+          "05",
+          "Cachorro"
+        ],
+        [
+          "2º",
+          "3506",
+          "02",
+          "Águia"
+        ],
+        [
+          "3º",
+          "6462",
+          "16",
+          "Leão"
+        ],
+        [
+          "4º",
+          "1478",
+          "20",
+          "Peru"
+        ],
+        [
+          "5º",
+          "6823",
+          "06",
+          "Cabra"
+        ],
+        [
+          "6º · Soma6º prêmio, soma",
+          "6288",
+          "",
+          ""
+        ],
+        [
+          "7º · Mult.7º prêmio, multiplicação",
+          "664",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "titulo": "Resultado do Jogo do Bicho FEDERAL",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "6º",
+          "8361",
+          "16",
+          "Leão"
+        ],
+        [
+          "7º",
+          "0544",
+          "11",
+          "Cavalo"
+        ],
+        [
+          "8º",
+          "1067",
+          "17",
+          "Macaco"
+        ],
+        [
+          "9º",
+          "9628",
+          "07",
+          "Carneiro"
+        ],
+        [
+          "10º",
+          "5888",
+          "22",
+          "Tigre"
+        ]
+      ]
+    },
+    {
+      "titulo": "Resultado do Jogo do Bicho FEDERAL",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "8019",
+          "05",
+          "Cachorro"
+        ],
+        [
+          "2º",
+          "3506",
+          "02",
+          "Águia"
+        ],
+        [
+          "3º",
+          "6462",
+          "16",
+          "Leão"
+        ],
+        [
+          "4º",
+          "1478",
+          "20",
+          "Peru"
+        ],
+        [
+          "5º",
+          "6823",
+          "06",
+          "Cabra"
+        ],
+        [
+          "6º · Soma6º prêmio, soma",
+          "6288",
+          "",
+          ""
+        ],
+        [
+          "7º · Mult.7º prêmio, multiplicação",
+          "664",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "titulo": "Resultado do Jogo do Bicho FEDERAL",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "6º",
+          "8361",
+          "16",
+          "Leão"
+        ],
+        [
+          "7º",
+          "0544",
+          "11",
+          "Cavalo"
+        ],
+        [
+          "8º",
+          "1067",
+          "17",
+          "Macaco"
+        ],
+        [
+          "9º",
+          "9628",
+          "07",
+          "Carneiro"
+        ],
+        [
+          "10º",
+          "5888",
+          "22",
+          "Tigre"
+        ]
+      ]
+    },
     {
       "titulo": "Resultado do Jogo do Bicho LOOK - GOIÁS, 21h",
       "conteudo": [
@@ -1784,6 +1954,361 @@ const resultado = {
   ],
   "LOTEP": [
     {
+      "titulo": "Resultado do Jogo do Bicho PB - FEDERAL",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "8019",
+          "05",
+          "Cachorro"
+        ],
+        [
+          "2º",
+          "3506",
+          "02",
+          "Águia"
+        ],
+        [
+          "3º",
+          "6462",
+          "16",
+          "Leão"
+        ],
+        [
+          "4º",
+          "1478",
+          "20",
+          "Peru"
+        ],
+        [
+          "5º",
+          "6823",
+          "06",
+          "Cabra"
+        ],
+        [
+          "6º",
+          "8361",
+          "16",
+          "Leão"
+        ],
+        [
+          "7º",
+          "0544",
+          "11",
+          "Cavalo"
+        ],
+        [
+          "8º",
+          "1067",
+          "17",
+          "Macaco"
+        ],
+        [
+          "9º",
+          "9628",
+          "07",
+          "Carneiro"
+        ],
+        [
+          "10º",
+          "5888",
+          "22",
+          "Tigre"
+        ]
+      ]
+    },
+    {
+      "titulo": "Resultado do Jogo do Bicho LOTEP - PB, 18h",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "4777",
+          "20",
+          "Peru"
+        ],
+        [
+          "2º",
+          "7762",
+          "16",
+          "Leão"
+        ],
+        [
+          "3º",
+          "4546",
+          "12",
+          "Elefante"
+        ],
+        [
+          "4º",
+          "9205",
+          "02",
+          "Águia"
+        ],
+        [
+          "5º",
+          "6150",
+          "13",
+          "Galo"
+        ],
+        [
+          "6º",
+          "4749",
+          "13",
+          "Galo"
+        ],
+        [
+          "7º",
+          "7752",
+          "13",
+          "Galo"
+        ],
+        [
+          "8º",
+          "7640",
+          "10",
+          "Coelho"
+        ],
+        [
+          "9º",
+          "7265",
+          "17",
+          "Macaco"
+        ],
+        [
+          "10º",
+          "9846",
+          "12",
+          "Elefante"
+        ]
+      ]
+    },
+    {
+      "titulo": "Resultado do Jogo do Bicho LOTEP - PB, 15:45h",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "2436",
+          "09",
+          "Cobra"
+        ],
+        [
+          "2º",
+          "8885",
+          "22",
+          "Tigre"
+        ],
+        [
+          "3º",
+          "0394",
+          "24",
+          "Veado"
+        ],
+        [
+          "4º",
+          "1936",
+          "09",
+          "Cobra"
+        ],
+        [
+          "5º",
+          "2323",
+          "06",
+          "Cabra"
+        ],
+        [
+          "6º",
+          "2801",
+          "01",
+          "Avestruz"
+        ],
+        [
+          "7º",
+          "4839",
+          "10",
+          "Coelho"
+        ],
+        [
+          "8º",
+          "3893",
+          "24",
+          "Veado"
+        ],
+        [
+          "9º",
+          "6546",
+          "12",
+          "Elefante"
+        ],
+        [
+          "10º",
+          "4053",
+          "14",
+          "Gato"
+        ]
+      ]
+    },
+    {
+      "titulo": "Resultado do Jogo do Bicho LOTEP - PB, 12:45",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "9477",
+          "20",
+          "Peru"
+        ],
+        [
+          "2º",
+          "8159",
+          "15",
+          "Jacaré"
+        ],
+        [
+          "3º",
+          "3341",
+          "11",
+          "Cavalo"
+        ],
+        [
+          "4º",
+          "6715",
+          "04",
+          "Borboleta"
+        ],
+        [
+          "5º",
+          "3148",
+          "12",
+          "Elefante"
+        ],
+        [
+          "6º",
+          "9836",
+          "09",
+          "Cobra"
+        ],
+        [
+          "7º",
+          "4137",
+          "10",
+          "Coelho"
+        ],
+        [
+          "8º",
+          "7541",
+          "11",
+          "Cavalo"
+        ],
+        [
+          "9º",
+          "7915",
+          "04",
+          "Borboleta"
+        ],
+        [
+          "10º",
+          "0269",
+          "18",
+          "Porco"
+        ]
+      ]
+    },
+    {
+      "titulo": "Resultado do Jogo do Bicho LOTEP - PB, 10:45",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "9861",
+          "16",
+          "Leão"
+        ],
+        [
+          "2º",
+          "6316",
+          "04",
+          "Borboleta"
+        ],
+        [
+          "3º",
+          "5194",
+          "24",
+          "Veado"
+        ],
+        [
+          "4º",
+          "9409",
+          "03",
+          "Burro"
+        ],
+        [
+          "5º",
+          "8738",
+          "10",
+          "Coelho"
+        ],
+        [
+          "6º",
+          "9659",
+          "15",
+          "Jacaré"
+        ],
+        [
+          "7º",
+          "8314",
+          "04",
+          "Borboleta"
+        ],
+        [
+          "8º",
+          "6190",
+          "23",
+          "Urso"
+        ],
+        [
+          "9º",
+          "1649",
+          "13",
+          "Galo"
+        ],
+        [
+          "10º",
+          "5330",
+          "08",
+          "Camelo"
+        ]
+      ]
+    },
+    {
       "titulo": "Resultado do Jogo do Bicho PB, Paratodos 20:00",
       "conteudo": [
         [
@@ -2279,9 +2804,11 @@ const resultado = {
           "Borboleta"
         ]
       ]
-    },
+    }
+  ],
+  "PT RIO": [
     {
-      "titulo": "Resultado do Jogo do Bicho LOTEP - PB, 18h",
+      "titulo": "Resultado do Jogo do Bicho A FEDERAL DO BRASIL - RJ",
       "conteudo": [
         [
           "Prêmio",
@@ -2291,281 +2818,48 @@ const resultado = {
         ],
         [
           "1º",
-          "4777",
-          "20",
-          "Peru"
+          "8019",
+          "05",
+          "Cachorro"
         ],
         [
           "2º",
-          "7762",
-          "16",
-          "Leão"
-        ],
-        [
-          "3º",
-          "4546",
-          "12",
-          "Elefante"
-        ],
-        [
-          "4º",
-          "9205",
+          "3506",
           "02",
           "Águia"
         ],
         [
-          "5º",
-          "6150",
-          "13",
-          "Galo"
-        ],
-        [
-          "6º",
-          "4749",
-          "13",
-          "Galo"
-        ],
-        [
-          "7º",
-          "7752",
-          "13",
-          "Galo"
-        ],
-        [
-          "8º",
-          "7640",
-          "10",
-          "Coelho"
-        ],
-        [
-          "9º",
-          "7265",
-          "17",
-          "Macaco"
-        ],
-        [
-          "10º",
-          "9846",
-          "12",
-          "Elefante"
-        ]
-      ]
-    },
-    {
-      "titulo": "Resultado do Jogo do Bicho LOTEP - PB, 15:45h",
-      "conteudo": [
-        [
-          "Prêmio",
-          "Milhar",
-          "Grupo",
-          "Bicho"
-        ],
-        [
-          "1º",
-          "2436",
-          "09",
-          "Cobra"
-        ],
-        [
-          "2º",
-          "8885",
-          "22",
-          "Tigre"
-        ],
-        [
           "3º",
-          "0394",
-          "24",
-          "Veado"
-        ],
-        [
-          "4º",
-          "1936",
-          "09",
-          "Cobra"
-        ],
-        [
-          "5º",
-          "2323",
-          "06",
-          "Cabra"
-        ],
-        [
-          "6º",
-          "2801",
-          "01",
-          "Avestruz"
-        ],
-        [
-          "7º",
-          "4839",
-          "10",
-          "Coelho"
-        ],
-        [
-          "8º",
-          "3893",
-          "24",
-          "Veado"
-        ],
-        [
-          "9º",
-          "6546",
-          "12",
-          "Elefante"
-        ],
-        [
-          "10º",
-          "4053",
-          "14",
-          "Gato"
-        ]
-      ]
-    },
-    {
-      "titulo": "Resultado do Jogo do Bicho LOTEP - PB, 12:45",
-      "conteudo": [
-        [
-          "Prêmio",
-          "Milhar",
-          "Grupo",
-          "Bicho"
-        ],
-        [
-          "1º",
-          "9477",
-          "20",
-          "Peru"
-        ],
-        [
-          "2º",
-          "8159",
-          "15",
-          "Jacaré"
-        ],
-        [
-          "3º",
-          "3341",
-          "11",
-          "Cavalo"
-        ],
-        [
-          "4º",
-          "6715",
-          "04",
-          "Borboleta"
-        ],
-        [
-          "5º",
-          "3148",
-          "12",
-          "Elefante"
-        ],
-        [
-          "6º",
-          "9836",
-          "09",
-          "Cobra"
-        ],
-        [
-          "7º",
-          "4137",
-          "10",
-          "Coelho"
-        ],
-        [
-          "8º",
-          "7541",
-          "11",
-          "Cavalo"
-        ],
-        [
-          "9º",
-          "7915",
-          "04",
-          "Borboleta"
-        ],
-        [
-          "10º",
-          "0269",
-          "18",
-          "Porco"
-        ]
-      ]
-    },
-    {
-      "titulo": "Resultado do Jogo do Bicho LOTEP - PB, 10:45",
-      "conteudo": [
-        [
-          "Prêmio",
-          "Milhar",
-          "Grupo",
-          "Bicho"
-        ],
-        [
-          "1º",
-          "9861",
+          "6462",
           "16",
           "Leão"
         ],
         [
-          "2º",
-          "6316",
-          "04",
-          "Borboleta"
-        ],
-        [
-          "3º",
-          "5194",
-          "24",
-          "Veado"
-        ],
-        [
           "4º",
-          "9409",
-          "03",
-          "Burro"
+          "1478",
+          "20",
+          "Peru"
         ],
         [
           "5º",
-          "8738",
-          "10",
-          "Coelho"
+          "6823",
+          "06",
+          "Cabra"
         ],
         [
-          "6º",
-          "9659",
-          "15",
-          "Jacaré"
+          "6º · Soma6º prêmio, soma",
+          "6288",
+          "",
+          ""
         ],
         [
-          "7º",
-          "8314",
-          "04",
-          "Borboleta"
-        ],
-        [
-          "8º",
-          "6190",
-          "23",
-          "Urso"
-        ],
-        [
-          "9º",
-          "1649",
-          "13",
-          "Galo"
-        ],
-        [
-          "10º",
-          "5330",
-          "08",
-          "Camelo"
+          "7º · Mult.7º prêmio, multiplicação",
+          "664",
+          "",
+          ""
         ]
       ]
-    }
-  ],
-  "PT RIO": [
+    },
     {
       "titulo": "Resultado do Jogo do Bicho RJ, 19:30, PTN",
       "conteudo": [
@@ -2943,6 +3237,59 @@ const resultado = {
       ]
     },
     {
+      "titulo": "Resultado do Jogo do Bicho A FEDERAL DO BRASIL - RJ",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "8019",
+          "05",
+          "Cachorro"
+        ],
+        [
+          "2º",
+          "3506",
+          "02",
+          "Águia"
+        ],
+        [
+          "3º",
+          "6462",
+          "16",
+          "Leão"
+        ],
+        [
+          "4º",
+          "1478",
+          "20",
+          "Peru"
+        ],
+        [
+          "5º",
+          "6823",
+          "06",
+          "Cabra"
+        ],
+        [
+          "6º · Soma6º prêmio, soma",
+          "6288",
+          "",
+          ""
+        ],
+        [
+          "7º · Mult.7º prêmio, multiplicação",
+          "664",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
       "titulo": "Resultado do Jogo do Bicho RJ, 09:20, PT",
       "conteudo": [
         [
@@ -3129,6 +3476,100 @@ const resultado = {
           "1291",
           "23",
           "Urso"
+        ]
+      ]
+    },
+    {
+      "titulo": "Resultado do Jogo do Bicho SP, 20hs - PT FEDERAL",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "8019",
+          "05",
+          "Cachorro"
+        ],
+        [
+          "2º",
+          "3506",
+          "02",
+          "Águia"
+        ],
+        [
+          "3º",
+          "6462",
+          "16",
+          "Leão"
+        ],
+        [
+          "4º",
+          "1478",
+          "20",
+          "Peru"
+        ],
+        [
+          "5º",
+          "6823",
+          "06",
+          "Cabra"
+        ],
+        [
+          "6º · Soma6º prêmio, soma",
+          "6288",
+          "",
+          ""
+        ],
+        [
+          "7º · Mult.7º prêmio, multiplicação",
+          "664",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "titulo": "Resultado do Jogo do Bicho SP, 20hs - PT FEDERAL",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "6º",
+          "8361",
+          "16",
+          "Leão"
+        ],
+        [
+          "7º",
+          "0544",
+          "11",
+          "Cavalo"
+        ],
+        [
+          "8º",
+          "1067",
+          "17",
+          "Macaco"
+        ],
+        [
+          "9º",
+          "9628",
+          "07",
+          "Carneiro"
+        ],
+        [
+          "10º",
+          "5888",
+          "22",
+          "Tigre"
         ]
       ]
     },
@@ -3464,6 +3905,100 @@ const resultado = {
           "504",
           "",
           ""
+        ]
+      ]
+    },
+    {
+      "titulo": "Resultado do Jogo do Bicho SP, 11hs - PT FEDERAL",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "8019",
+          "05",
+          "Cachorro"
+        ],
+        [
+          "2º",
+          "3506",
+          "02",
+          "Águia"
+        ],
+        [
+          "3º",
+          "6462",
+          "16",
+          "Leão"
+        ],
+        [
+          "4º",
+          "1478",
+          "20",
+          "Peru"
+        ],
+        [
+          "5º",
+          "6823",
+          "06",
+          "Cabra"
+        ],
+        [
+          "6º · Soma6º prêmio, soma",
+          "6288",
+          "",
+          ""
+        ],
+        [
+          "7º · Mult.7º prêmio, multiplicação",
+          "664",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "titulo": "Resultado do Jogo do Bicho SP, 11hs - PT FEDERAL",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "6º",
+          "8361",
+          "16",
+          "Leão"
+        ],
+        [
+          "7º",
+          "0544",
+          "11",
+          "Cavalo"
+        ],
+        [
+          "8º",
+          "1067",
+          "17",
+          "Macaco"
+        ],
+        [
+          "9º",
+          "9628",
+          "07",
+          "Carneiro"
+        ],
+        [
+          "10º",
+          "5888",
+          "22",
+          "Tigre"
         ]
       ]
     },
