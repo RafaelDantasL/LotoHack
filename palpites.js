@@ -37,5 +37,40 @@ const palpites = {
       "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 0240 no 3º Prêmio!",
       "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 0340 no 3º Prêmio!"
     ]
+  },
+  "PT SP": {
+    "palpites": [
+      "4054",
+      "4051",
+      "4055",
+      "4074",
+      "4071",
+      "4075",
+      "4084",
+      "4081",
+      "4085",
+      "4354",
+      "4351",
+      "4355",
+      "4374",
+      "4371",
+      "4375",
+      "4384",
+      "4381",
+      "4385",
+      "4554",
+      "4551",
+      "4555",
+      "4574",
+      "4571",
+      "4575",
+      "4584",
+      "4581",
+      "4585",
+      "8054",
+      "8051",
+      "8055"
+    ],
+    "frases": []
   }
 };
