@@ -114,46 +114,6 @@ const palpites = {
       "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Dezena, Palpite 0321 no 6º Prêmio!"
     ]
   },
-  "BAHIA MALUCA": {
-    "palpites": [
-      "2020",
-      "2024",
-      "2025",
-      "2010",
-      "2014",
-      "2015",
-      "2000",
-      "2004",
-      "2005",
-      "2420",
-      "2424",
-      "2425",
-      "2410",
-      "2414",
-      "2415",
-      "2400",
-      "2404",
-      "2405",
-      "2220",
-      "2224",
-      "2225",
-      "2210",
-      "2214",
-      "2215",
-      "2200",
-      "2204",
-      "2205",
-      "1020",
-      "1024",
-      "1025"
-    ],
-    "frases": [
-      "10h - MALUCA - Resultado do dia 21/12/2026 (Segunda-feira)\nDeu Dezena, Palpite 0814 no 7º Prêmio!",
-      "10h - MALUCA - Resultado do dia 21/12/2026 (Segunda-feira)\nDeu Centena, Palpite 0014 no 7º Prêmio!",
-      "10h - MALUCA - Resultado do dia 21/12/2026 (Segunda-feira)\nDeu Dezena, Palpite 0014 no 7º Prêmio!",
-      "10h - MALUCA - Resultado do dia 21/12/2026 (Segunda-feira)\nDeu Dezena, Palpite 0114 no 7º Prêmio!"
-    ]
-  },
   "LOTEP": {
     "palpites": [
       "5151",
@@ -187,11 +147,7 @@ const palpites = {
       "6153",
       "6154"
     ],
-    "frases": [
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 1525 no 7º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 1125 no 7º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 1825 no 7º Prêmio!"
-    ]
+    "frases": []
   },
   "PT RIO": {
     "palpites": [
@@ -238,58 +194,6 @@ const palpites = {
       "Resultado do Jogo do Bicho RJ, 09:20, PT\nDeu Dezena, Palpite 7460 no 5º Prêmio!",
       "Resultado do Jogo do Bicho RJ, 09:20, PT\nDeu Milhar, Palpite 7060 no 5º Prêmio!",
       "Resultado do Jogo do Bicho RJ, 09:20, PT\nDeu Dezena, Palpite 7160 no 5º Prêmio!"
-    ]
-  },
-  "PT SP": {
-    "palpites": [
-      "4054",
-      "4051",
-      "4055",
-      "4074",
-      "4071",
-      "4075",
-      "4084",
-      "4081",
-      "4085",
-      "4354",
-      "4351",
-      "4355",
-      "4374",
-      "4371",
-      "4375",
-      "4384",
-      "4381",
-      "4385",
-      "4554",
-      "4551",
-      "4555",
-      "4574",
-      "4571",
-      "4575",
-      "4584",
-      "4581",
-      "4585",
-      "8054",
-      "8051",
-      "8055"
-    ],
-    "frases": [
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 4071 no 1º Prêmio!",
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 4371 no 1º Prêmio!",
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Centena, Palpite 4571 no 1º Prêmio!",
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 4571 no 1º Prêmio!",
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 4054 no 3º Prêmio!",
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Centena, Palpite 4354 no 3º Prêmio!",
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 4354 no 3º Prêmio!",
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 4554 no 3º Prêmio!",
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 8054 no 3º Prêmio!",
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 4054 no 4º Prêmio!",
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 4354 no 4º Prêmio!",
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 4554 no 4º Prêmio!",
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 8054 no 4º Prêmio!",
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Milhar, Palpite 4085 no 5º Prêmio!",
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 4385 no 5º Prêmio!",
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 4585 no 5º Prêmio!"
     ]
   }
 };
