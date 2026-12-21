@@ -103,23 +103,6 @@ const palpites = {
       "1501"
     ],
     "frases": [
-      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 0440 no 3º Prêmio!",
-      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 0240 no 3º Prêmio!",
-      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 0340 no 3º Prêmio!",
-      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 7073 no 2º Prêmio!",
-      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Milhar, Palpite 7473 no 2º Prêmio!",
-      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 7673 no 2º Prêmio!",
-      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 0073 no 2º Prêmio!",
-      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 7040 no 3º Prêmio!",
-      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 7440 no 3º Prêmio!",
-      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 7640 no 3º Prêmio!",
-      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Milhar, Palpite 7035 no 5º Prêmio!",
-      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 7435 no 5º Prêmio!",
-      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 7635 no 5º Prêmio!",
-      "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Dezena, Palpite 7043 no 4º Prêmio!",
-      "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Centena, Palpite 7443 no 4º Prêmio!",
-      "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Dezena, Palpite 7443 no 4º Prêmio!",
-      "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Dezena, Palpite 7643 no 4º Prêmio!",
       "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Centena, Palpite 0503 no 2º Prêmio!",
       "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Dezena, Palpite 0503 no 2º Prêmio!",
       "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Dezena, Palpite 0203 no 2º Prêmio!",
@@ -129,6 +112,46 @@ const palpites = {
       "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Milhar, Palpite 0521 no 6º Prêmio!",
       "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Dezena, Palpite 0221 no 6º Prêmio!",
       "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Dezena, Palpite 0321 no 6º Prêmio!"
+    ]
+  },
+  "BAHIA MALUCA": {
+    "palpites": [
+      "2020",
+      "2024",
+      "2025",
+      "2010",
+      "2014",
+      "2015",
+      "2000",
+      "2004",
+      "2005",
+      "2420",
+      "2424",
+      "2425",
+      "2410",
+      "2414",
+      "2415",
+      "2400",
+      "2404",
+      "2405",
+      "2220",
+      "2224",
+      "2225",
+      "2210",
+      "2214",
+      "2215",
+      "2200",
+      "2204",
+      "2205",
+      "1020",
+      "1024",
+      "1025"
+    ],
+    "frases": [
+      "10h - MALUCA - Resultado do dia 21/12/2026 (Segunda-feira)\nDeu Dezena, Palpite 0814 no 7º Prêmio!",
+      "10h - MALUCA - Resultado do dia 21/12/2026 (Segunda-feira)\nDeu Centena, Palpite 0014 no 7º Prêmio!",
+      "10h - MALUCA - Resultado do dia 21/12/2026 (Segunda-feira)\nDeu Dezena, Palpite 0014 no 7º Prêmio!",
+      "10h - MALUCA - Resultado do dia 21/12/2026 (Segunda-feira)\nDeu Dezena, Palpite 0114 no 7º Prêmio!"
     ]
   },
   "LOTEP": {
@@ -215,46 +238,6 @@ const palpites = {
       "Resultado do Jogo do Bicho RJ, 09:20, PT\nDeu Dezena, Palpite 7460 no 5º Prêmio!",
       "Resultado do Jogo do Bicho RJ, 09:20, PT\nDeu Milhar, Palpite 7060 no 5º Prêmio!",
       "Resultado do Jogo do Bicho RJ, 09:20, PT\nDeu Dezena, Palpite 7160 no 5º Prêmio!"
-    ]
-  },
-  "BAHIA MALUCA": {
-    "palpites": [
-      "2020",
-      "2024",
-      "2025",
-      "2010",
-      "2014",
-      "2015",
-      "2000",
-      "2004",
-      "2005",
-      "2420",
-      "2424",
-      "2425",
-      "2410",
-      "2414",
-      "2415",
-      "2400",
-      "2404",
-      "2405",
-      "2220",
-      "2224",
-      "2225",
-      "2210",
-      "2214",
-      "2215",
-      "2200",
-      "2204",
-      "2205",
-      "1020",
-      "1024",
-      "1025"
-    ],
-    "frases": [
-      "10h - MALUCA - Resultado do dia 21/12/2026 (Segunda-feira)\nDeu Dezena, Palpite 0814 no 7º Prêmio!",
-      "10h - MALUCA - Resultado do dia 21/12/2026 (Segunda-feira)\nDeu Centena, Palpite 0014 no 7º Prêmio!",
-      "10h - MALUCA - Resultado do dia 21/12/2026 (Segunda-feira)\nDeu Dezena, Palpite 0014 no 7º Prêmio!",
-      "10h - MALUCA - Resultado do dia 21/12/2026 (Segunda-feira)\nDeu Dezena, Palpite 0114 no 7º Prêmio!"
     ]
   },
   "PT SP": {
