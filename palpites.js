@@ -33,6 +33,10 @@ const palpites = {
       "1025"
     ],
     "frases": [
+      "10h - MALUCA - Resultado do dia 21/12/2026 (Segunda-feira)\nDeu Dezena, Palpite 0814 no 7º Prêmio!",
+      "10h - MALUCA - Resultado do dia 21/12/2026 (Segunda-feira)\nDeu Centena, Palpite 0014 no 7º Prêmio!",
+      "10h - MALUCA - Resultado do dia 21/12/2026 (Segunda-feira)\nDeu Dezena, Palpite 0014 no 7º Prêmio!",
+      "10h - MALUCA - Resultado do dia 21/12/2026 (Segunda-feira)\nDeu Dezena, Palpite 0114 no 7º Prêmio!",
       "10h - MALUCA - Resultado do dia 21/12/2026 (Segunda-feira)\nDeu Dezena, Palpite 2024 no 3º Prêmio!",
       "10h - MALUCA - Resultado do dia 21/12/2026 (Segunda-feira)\nDeu Dezena, Palpite 2424 no 3º Prêmio!",
       "10h - MALUCA - Resultado do dia 21/12/2026 (Segunda-feira)\nDeu Milhar, Palpite 2224 no 3º Prêmio!",
@@ -245,9 +249,23 @@ const palpites = {
       "6154"
     ],
     "frases": [
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 1525 no 7º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 1125 no 7º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 1825 no 7º Prêmio!"
+      "Resultado do Jogo do Bicho LOTEP - PB, 10:45\nDeu Dezena, Palpite 5153 no 3º Prêmio!",
+      "Resultado do Jogo do Bicho LOTEP - PB, 10:45\nDeu Dezena, Palpite 5753 no 3º Prêmio!",
+      "Resultado do Jogo do Bicho LOTEP - PB, 10:45\nDeu Milhar, Palpite 5053 no 3º Prêmio!",
+      "Resultado do Jogo do Bicho LOTEP - PB, 10:45\nDeu Dezena, Palpite 6153 no 3º Prêmio!",
+      "Resultado do Jogo do Bicho LOTEP - PB, 10:45\nDeu Dezena, Palpite 5153 no 6º Prêmio!",
+      "Resultado do Jogo do Bicho LOTEP - PB, 10:45\nDeu Dezena, Palpite 5753 no 6º Prêmio!",
+      "Resultado do Jogo do Bicho LOTEP - PB, 10:45\nDeu Dezena, Palpite 5053 no 6º Prêmio!",
+      "Resultado do Jogo do Bicho LOTEP - PB, 10:45\nDeu Dezena, Palpite 6153 no 6º Prêmio!",
+      "Resultado do Jogo do Bicho LOTEP - PB, 10:45\nDeu Centena, Palpite 5101 no 7º Prêmio!",
+      "Resultado do Jogo do Bicho LOTEP - PB, 10:45\nDeu Dezena, Palpite 5101 no 7º Prêmio!",
+      "Resultado do Jogo do Bicho LOTEP - PB, 10:45\nDeu Dezena, Palpite 5701 no 7º Prêmio!",
+      "Resultado do Jogo do Bicho LOTEP - PB, 10:45\nDeu Dezena, Palpite 5001 no 7º Prêmio!",
+      "Resultado do Jogo do Bicho LOTEP - PB, 10:45\nDeu Dezena, Palpite 5154 no 8º Prêmio!",
+      "Resultado do Jogo do Bicho LOTEP - PB, 10:45\nDeu Centena, Palpite 5754 no 8º Prêmio!",
+      "Resultado do Jogo do Bicho LOTEP - PB, 10:45\nDeu Dezena, Palpite 5754 no 8º Prêmio!",
+      "Resultado do Jogo do Bicho LOTEP - PB, 10:45\nDeu Dezena, Palpite 5054 no 8º Prêmio!",
+      "Resultado do Jogo do Bicho LOTEP - PB, 10:45\nDeu Dezena, Palpite 6154 no 8º Prêmio!"
     ]
   },
   "PT RIO": {
