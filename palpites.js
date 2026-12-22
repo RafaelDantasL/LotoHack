@@ -116,57 +116,6 @@ const palpites = {
       "Resultado do Jogo do Bicho LOTECE - CE, 11:00 (manhã)\nDeu Dezena, Palpite 5342 no 7º Prêmio!"
     ]
   },
-  "LOTEP": {
-    "palpites": [
-      "6562",
-      "6567",
-      "6561",
-      "6512",
-      "6517",
-      "6511",
-      "6542",
-      "6547",
-      "6541",
-      "6262",
-      "6267",
-      "6261",
-      "6212",
-      "6217",
-      "6211",
-      "6242",
-      "6247",
-      "6241",
-      "6162",
-      "6167",
-      "6161",
-      "6112",
-      "6117",
-      "6111",
-      "6142",
-      "6147",
-      "6141",
-      "1562",
-      "1567",
-      "1561"
-    ],
-    "frases": [
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 6517 no 4º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Milhar, Palpite 6217 no 4º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 6117 no 4º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Centena, Palpite 6512 no 7º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 6512 no 7º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 6212 no 7º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 6112 no 7º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 6561 no 8º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 6261 no 8º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 6161 no 8º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 1561 no 8º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 6547 no 9º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Centena, Palpite 6247 no 9º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 6247 no 9º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 6147 no 9º Prêmio!"
-    ]
-  },
   "LOOK/GOIAS": {
     "palpites": [
       "1712",
@@ -210,6 +159,41 @@ const palpites = {
       "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 5563 no 5º Prêmio!",
       "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 0063 no 5º Prêmio!"
     ]
+  },
+  "LOTEP": {
+    "palpites": [
+      "1803",
+      "1801",
+      "1806",
+      "1813",
+      "1811",
+      "1816",
+      "1833",
+      "1831",
+      "1836",
+      "1003",
+      "1001",
+      "1006",
+      "1013",
+      "1011",
+      "1016",
+      "1033",
+      "1031",
+      "1036",
+      "1503",
+      "1501",
+      "1506",
+      "1513",
+      "1511",
+      "1516",
+      "1533",
+      "1531",
+      "1536",
+      "8803",
+      "8801",
+      "8806"
+    ],
+    "frases": []
   },
   "PT RIO": {
     "palpites": [
