@@ -843,6 +843,100 @@ const resultado = {
   ],
   "PT RIO": [
     {
+      "titulo": "Resultado do Jogo do Bicho RJ, 11:20, PTM",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "0538",
+          "10",
+          "Coelho"
+        ],
+        [
+          "2º",
+          "2523",
+          "06",
+          "Cabra"
+        ],
+        [
+          "3º",
+          "6037",
+          "10",
+          "Coelho"
+        ],
+        [
+          "4º",
+          "1333",
+          "09",
+          "Cobra"
+        ],
+        [
+          "5º",
+          "0496",
+          "24",
+          "Veado"
+        ],
+        [
+          "6º · Soma6º prêmio, soma",
+          "0927",
+          "",
+          ""
+        ],
+        [
+          "7º · Mult.7º prêmio, multiplicação",
+          "357",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "titulo": "Resultado do Jogo do Bicho RJ, 11:20, PTM",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "6º",
+          "0261",
+          "16",
+          "Leão"
+        ],
+        [
+          "7º",
+          "5503",
+          "01",
+          "Avestruz"
+        ],
+        [
+          "8º",
+          "3233",
+          "09",
+          "Cobra"
+        ],
+        [
+          "9º",
+          "8373",
+          "19",
+          "Pavão"
+        ],
+        [
+          "10º",
+          "8297",
+          "25",
+          "Vaca"
+        ]
+      ]
+    },
+    {
       "titulo": "Resultado do Jogo do Bicho RJ, 09:20, PT",
       "conteudo": [
         [
