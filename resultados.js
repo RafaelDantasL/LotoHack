@@ -916,6 +916,100 @@ const resultado = {
   ],
   "PT SP": [
     {
+      "titulo": "Resultado do Jogo do Bicho SP, 10hs - PTSP",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "4006",
+          "02",
+          "Águia"
+        ],
+        [
+          "2º",
+          "2348",
+          "12",
+          "Elefante"
+        ],
+        [
+          "3º",
+          "9622",
+          "06",
+          "Cabra"
+        ],
+        [
+          "4º",
+          "2062",
+          "16",
+          "Leão"
+        ],
+        [
+          "5º",
+          "4314",
+          "04",
+          "Borboleta"
+        ],
+        [
+          "6º · Soma6º prêmio, soma",
+          "2352",
+          "",
+          ""
+        ],
+        [
+          "7º · Mult.7º prêmio, multiplicação",
+          "406",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "titulo": "Resultado do Jogo do Bicho SP, 10hs - PTSP",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "6º",
+          "4292",
+          "23",
+          "Urso"
+        ],
+        [
+          "7º",
+          "0360",
+          "15",
+          "Jacaré"
+        ],
+        [
+          "8º",
+          "0426",
+          "07",
+          "Carneiro"
+        ],
+        [
+          "9º",
+          "6822",
+          "06",
+          "Cabra"
+        ],
+        [
+          "10º",
+          "4252",
+          "13",
+          "Galo"
+        ]
+      ]
+    },
+    {
       "titulo": "Resultado do Jogo do Bicho SP, 08hs - PTSP",
       "conteudo": [
         [
