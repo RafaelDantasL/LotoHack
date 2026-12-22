@@ -32,7 +32,26 @@ const palpites = {
       "2953",
       "2950"
     ],
-    "frases": []
+    "frases": [
+      "10h - MALUCA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Dezena, Palpite 1934 no 3º Prêmio!",
+      "10h - MALUCA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Dezena, Palpite 1134 no 3º Prêmio!",
+      "10h - MALUCA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Centena, Palpite 1234 no 3º Prêmio!",
+      "10h - MALUCA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Dezena, Palpite 1234 no 3º Prêmio!",
+      "10h - MALUCA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Dezena, Palpite 1960 no 6º Prêmio!",
+      "10h - MALUCA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Milhar, Palpite 1160 no 6º Prêmio!",
+      "10h - MALUCA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Dezena, Palpite 1260 no 6º Prêmio!",
+      "10h - MALUCA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Dezena, Palpite 1954 no 8º Prêmio!",
+      "10h - MALUCA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Centena, Palpite 1154 no 8º Prêmio!",
+      "10h - MALUCA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Dezena, Palpite 1154 no 8º Prêmio!",
+      "10h - MALUCA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Dezena, Palpite 1254 no 8º Prêmio!",
+      "10h - MALUCA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Dezena, Palpite 2954 no 8º Prêmio!",
+      "10h - MALUCA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Centena, Palpite 1953 no 10º Prêmio!",
+      "10h - MALUCA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Dezena, Palpite 1953 no 10º Prêmio!",
+      "10h - MALUCA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Dezena, Palpite 1153 no 10º Prêmio!",
+      "10h - MALUCA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Dezena, Palpite 1253 no 10º Prêmio!",
+      "10h - MALUCA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Centena, Palpite 2953 no 10º Prêmio!",
+      "10h - MALUCA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Dezena, Palpite 2953 no 10º Prêmio!"
+    ]
   },
   "BAHIA": {
     "palpites": [
@@ -68,9 +87,71 @@ const palpites = {
       "3318"
     ],
     "frases": [
-      "10h - BA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Dezena, Palpite 1210 no 9º Prêmio!",
-      "10h - BA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Dezena, Palpite 1910 no 9º Prêmio!",
-      "10h - BA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Dezena, Palpite 1010 no 9º Prêmio!"
+      "10h - BA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Centena, Palpite 2358 no 3º Prêmio!",
+      "10h - BA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Dezena, Palpite 2358 no 3º Prêmio!",
+      "10h - BA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Dezena, Palpite 2258 no 3º Prêmio!",
+      "10h - BA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Dezena, Palpite 2458 no 3º Prêmio!",
+      "10h - BA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Dezena, Palpite 2311 no 6º Prêmio!",
+      "10h - BA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Milhar, Palpite 2211 no 6º Prêmio!",
+      "10h - BA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Dezena, Palpite 2411 no 6º Prêmio!",
+      "10h - BA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Dezena, Palpite 3311 no 6º Prêmio!",
+      "10h - BA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Dezena, Palpite 2391 no 7º Prêmio!",
+      "10h - BA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Dezena, Palpite 2291 no 7º Prêmio!",
+      "10h - BA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Dezena, Palpite 2491 no 7º Prêmio!",
+      "10h - BA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Dezena, Palpite 2310 no 9º Prêmio!",
+      "10h - BA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Dezena, Palpite 2210 no 9º Prêmio!",
+      "10h - BA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Centena, Palpite 2410 no 9º Prêmio!",
+      "10h - BA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Dezena, Palpite 2410 no 9º Prêmio!",
+      "10h - BA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Dezena, Palpite 3310 no 9º Prêmio!",
+      "10h - BA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Dezena, Palpite 2398 no 10º Prêmio!",
+      "10h - BA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Dezena, Palpite 2298 no 10º Prêmio!",
+      "10h - BA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Dezena, Palpite 2498 no 10º Prêmio!"
+    ]
+  },
+  "PT SP": {
+    "palpites": [
+      "0085",
+      "0081",
+      "0086",
+      "0015",
+      "0011",
+      "0016",
+      "0035",
+      "0031",
+      "0036",
+      "0185",
+      "0181",
+      "0186",
+      "0115",
+      "0111",
+      "0116",
+      "0135",
+      "0131",
+      "0136",
+      "0285",
+      "0281",
+      "0286",
+      "0215",
+      "0211",
+      "0216",
+      "0235",
+      "0231",
+      "0236",
+      "1085",
+      "1081",
+      "1086"
+    ],
+    "frases": [
+      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 0036 no 1º Prêmio!",
+      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 0136 no 1º Prêmio!",
+      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 0236 no 1º Prêmio!",
+      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 0015 no 2º Prêmio!",
+      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 0115 no 2º Prêmio!",
+      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 0215 no 2º Prêmio!",
+      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 0081 no 4º Prêmio!",
+      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Milhar, Palpite 0181 no 4º Prêmio!",
+      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 0281 no 4º Prêmio!",
+      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 1081 no 4º Prêmio!"
     ]
   },
   "LOTECE": {
@@ -150,6 +231,19 @@ const palpites = {
       "3715"
     ],
     "frases": [
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 5060 no 1º Prêmio!",
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Milhar, Palpite 5160 no 1º Prêmio!",
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 5560 no 1º Prêmio!",
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 0060 no 1º Prêmio!",
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 5063 no 5º Prêmio!",
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 5163 no 5º Prêmio!",
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 5563 no 5º Prêmio!",
+      "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 0063 no 5º Prêmio!",
+      "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Centena, Palpite 1712 no 1º Prêmio!",
+      "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Dezena, Palpite 1712 no 1º Prêmio!",
+      "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Dezena, Palpite 1012 no 1º Prêmio!",
+      "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Dezena, Palpite 1112 no 1º Prêmio!",
+      "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Milhar, Palpite 3712 no 1º Prêmio!",
       "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Centena, Palpite 1712 no 1º Prêmio!",
       "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Dezena, Palpite 1712 no 1º Prêmio!",
       "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Dezena, Palpite 1012 no 1º Prêmio!",
@@ -258,52 +352,6 @@ const palpites = {
       "Resultado do Jogo do Bicho RJ, 09:20, PT\nDeu Dezena, Palpite 0015 no 5º Prêmio!",
       "Resultado do Jogo do Bicho RJ, 09:20, PT\nDeu Dezena, Palpite 0215 no 5º Prêmio!",
       "Resultado do Jogo do Bicho RJ, 09:20, PT\nDeu Dezena, Palpite 0815 no 5º Prêmio!"
-    ]
-  },
-  "PT SP": {
-    "palpites": [
-      "0085",
-      "0081",
-      "0086",
-      "0015",
-      "0011",
-      "0016",
-      "0035",
-      "0031",
-      "0036",
-      "0185",
-      "0181",
-      "0186",
-      "0115",
-      "0111",
-      "0116",
-      "0135",
-      "0131",
-      "0136",
-      "0285",
-      "0281",
-      "0286",
-      "0215",
-      "0211",
-      "0216",
-      "0235",
-      "0231",
-      "0236",
-      "1085",
-      "1081",
-      "1086"
-    ],
-    "frases": [
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 0036 no 1º Prêmio!",
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 0136 no 1º Prêmio!",
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 0236 no 1º Prêmio!",
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 0015 no 2º Prêmio!",
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 0115 no 2º Prêmio!",
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 0215 no 2º Prêmio!",
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 0081 no 4º Prêmio!",
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Milhar, Palpite 0181 no 4º Prêmio!",
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 0281 no 4º Prêmio!",
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 1081 no 4º Prêmio!"
     ]
   }
 };
