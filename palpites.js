@@ -34,52 +34,6 @@ const palpites = {
     ],
     "frases": []
   },
-  "PT SP": {
-    "palpites": [
-      "0085",
-      "0081",
-      "0086",
-      "0015",
-      "0011",
-      "0016",
-      "0035",
-      "0031",
-      "0036",
-      "0185",
-      "0181",
-      "0186",
-      "0115",
-      "0111",
-      "0116",
-      "0135",
-      "0131",
-      "0136",
-      "0285",
-      "0281",
-      "0286",
-      "0215",
-      "0211",
-      "0216",
-      "0235",
-      "0231",
-      "0236",
-      "1085",
-      "1081",
-      "1086"
-    ],
-    "frases": [
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 0036 no 1º Prêmio!",
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 0136 no 1º Prêmio!",
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 0236 no 1º Prêmio!",
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 0015 no 2º Prêmio!",
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 0115 no 2º Prêmio!",
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 0215 no 2º Prêmio!",
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 0081 no 4º Prêmio!",
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Milhar, Palpite 0181 no 4º Prêmio!",
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 0281 no 4º Prêmio!",
-      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 1081 no 4º Prêmio!"
-    ]
-  },
   "BAHIA": {
     "palpites": [
       "2310",
@@ -118,41 +72,6 @@ const palpites = {
       "10h - BA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Dezena, Palpite 1910 no 9º Prêmio!",
       "10h - BA - Resultado do dia 22/12/2026 (Terça-feira)\nDeu Dezena, Palpite 1010 no 9º Prêmio!"
     ]
-  },
-  "LOTECE": {
-    "palpites": [
-      "5122",
-      "5123",
-      "5125",
-      "5142",
-      "5143",
-      "5145",
-      "5152",
-      "5153",
-      "5155",
-      "5022",
-      "5023",
-      "5025",
-      "5042",
-      "5043",
-      "5045",
-      "5052",
-      "5053",
-      "5055",
-      "5322",
-      "5323",
-      "5325",
-      "5342",
-      "5343",
-      "5345",
-      "5352",
-      "5353",
-      "5355",
-      "7122",
-      "7123",
-      "7125"
-    ],
-    "frases": []
   },
   "LOOK/GOIAS": {
     "palpites": [
@@ -267,5 +186,51 @@ const palpites = {
       "2096"
     ],
     "frases": []
+  },
+  "PT SP": {
+    "palpites": [
+      "0085",
+      "0081",
+      "0086",
+      "0015",
+      "0011",
+      "0016",
+      "0035",
+      "0031",
+      "0036",
+      "0185",
+      "0181",
+      "0186",
+      "0115",
+      "0111",
+      "0116",
+      "0135",
+      "0131",
+      "0136",
+      "0285",
+      "0281",
+      "0286",
+      "0215",
+      "0211",
+      "0216",
+      "0235",
+      "0231",
+      "0236",
+      "1085",
+      "1081",
+      "1086"
+    ],
+    "frases": [
+      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 0036 no 1º Prêmio!",
+      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 0136 no 1º Prêmio!",
+      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 0236 no 1º Prêmio!",
+      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 0015 no 2º Prêmio!",
+      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 0115 no 2º Prêmio!",
+      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 0215 no 2º Prêmio!",
+      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 0081 no 4º Prêmio!",
+      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Milhar, Palpite 0181 no 4º Prêmio!",
+      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 0281 no 4º Prêmio!",
+      "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 1081 no 4º Prêmio!"
+    ]
   }
 };
