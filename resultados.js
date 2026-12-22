@@ -358,77 +358,6 @@ const resultado = {
   ],
   "BAHIA": [
     {
-      "titulo": "21h - BA - Resultado do dia 21/12/2026 (Segunda-feira)",
-      "conteudo": [
-        [
-          "Prêmio",
-          "Milhar",
-          "Grupo",
-          "Bicho"
-        ],
-        [
-          "1º",
-          "9451",
-          "13",
-          "Galo"
-        ],
-        [
-          "2º",
-          "3398",
-          "25",
-          "Vaca"
-        ],
-        [
-          "3º",
-          "6293",
-          "24",
-          "Veado"
-        ],
-        [
-          "4º",
-          "3832",
-          "08",
-          "Camelo"
-        ],
-        [
-          "5º",
-          "9100",
-          "25",
-          "Vaca"
-        ],
-        [
-          "6º",
-          "3590",
-          "23",
-          "Urso"
-        ],
-        [
-          "7º",
-          "2086",
-          "22",
-          "Tigre"
-        ],
-        [
-          "8º",
-          "1505",
-          "02",
-          "Águia"
-        ],
-        [
-          "9º",
-          "9664",
-          "16",
-          "Leão"
-        ],
-        [
-          "10º",
-          "3107",
-          "02",
-          "Águia"
-        ]
-      ]
-    },
-    {
       "titulo": "19h - BA - Resultado do dia 21/12/2026 (Segunda-feira)",
       "conteudo": [
         [
@@ -1000,6 +929,100 @@ const resultado = {
     }
   ],
   "LOOK/GOIAS": [
+    {
+      "titulo": "Resultado do Jogo do Bicho LOOK - GOIÁS, 23h",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "5516",
+          "04",
+          "Borboleta"
+        ],
+        [
+          "2º",
+          "0251",
+          "13",
+          "Galo"
+        ],
+        [
+          "3º",
+          "8385",
+          "22",
+          "Tigre"
+        ],
+        [
+          "4º",
+          "5963",
+          "16",
+          "Leão"
+        ],
+        [
+          "5º",
+          "3203",
+          "01",
+          "Avestruz"
+        ],
+        [
+          "6º · Soma6º prêmio, soma",
+          "3318",
+          "",
+          ""
+        ],
+        [
+          "7º · Mult.7º prêmio, multiplicação",
+          "384",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "titulo": "Resultado do Jogo do Bicho LOOK - GOIÁS, 23h",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "6º",
+          "5085",
+          "22",
+          "Tigre"
+        ],
+        [
+          "7º",
+          "5239",
+          "10",
+          "Coelho"
+        ],
+        [
+          "8º",
+          "1586",
+          "22",
+          "Tigre"
+        ],
+        [
+          "9º",
+          "6153",
+          "14",
+          "Gato"
+        ],
+        [
+          "10º",
+          "1381",
+          "21",
+          "Touro"
+        ]
+      ]
+    },
     {
       "titulo": "Resultado do Jogo do Bicho LOOK - GOIÁS, 21h",
       "conteudo": [
