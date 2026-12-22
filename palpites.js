@@ -120,50 +120,5 @@ const palpites = {
       "10h - BA - Resultado do dia 21/12/2026 (Segunda-feira)\nDeu Dezena, Palpite 1005 no 10º Prêmio!",
       "10h - BA - Resultado do dia 21/12/2026 (Segunda-feira)\nDeu Dezena, Palpite 2205 no 10º Prêmio!"
     ]
-  },
-  "LOOK/GOIAS": {
-    "palpites": [
-      "0503",
-      "0500",
-      "0501",
-      "0523",
-      "0520",
-      "0521",
-      "0533",
-      "0530",
-      "0531",
-      "0203",
-      "0200",
-      "0201",
-      "0223",
-      "0220",
-      "0221",
-      "0233",
-      "0230",
-      "0231",
-      "0303",
-      "0300",
-      "0301",
-      "0323",
-      "0320",
-      "0321",
-      "0333",
-      "0330",
-      "0331",
-      "1503",
-      "1500",
-      "1501"
-    ],
-    "frases": [
-      "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Centena, Palpite 0503 no 2º Prêmio!",
-      "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Dezena, Palpite 0503 no 2º Prêmio!",
-      "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Dezena, Palpite 0203 no 2º Prêmio!",
-      "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Dezena, Palpite 0303 no 2º Prêmio!",
-      "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Centena, Palpite 1503 no 2º Prêmio!",
-      "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Dezena, Palpite 1503 no 2º Prêmio!",
-      "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Milhar, Palpite 0521 no 6º Prêmio!",
-      "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Dezena, Palpite 0221 no 6º Prêmio!",
-      "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 09h\nDeu Dezena, Palpite 0321 no 6º Prêmio!"
-    ]
   }
 };
