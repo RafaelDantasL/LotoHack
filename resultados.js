@@ -1974,7 +1974,7 @@ const resultado = {
   ],
   "PT RIO": [
     {
-      "titulo": "Resultado do Jogo do Bicho RJ, 21:20, CORUJA",
+      "titulo": "Resultado do Jogo do Bicho RJ, 09:20, PT",
       "conteudo": [
         [
           "Prêmio",
@@ -1984,513 +1984,43 @@ const resultado = {
         ],
         [
           "1º",
-          "3128",
-          "07",
-          "Carneiro"
-        ],
-        [
-          "2º",
-          "1518",
-          "05",
-          "Cachorro"
-        ],
-        [
-          "3º",
-          "1351",
-          "13",
-          "Galo"
-        ],
-        [
-          "4º",
-          "2513",
-          "04",
-          "Borboleta"
-        ],
-        [
-          "5º",
-          "3633",
-          "09",
-          "Cobra"
-        ],
-        [
-          "6º · Soma6º prêmio, soma",
-          "2143",
-          "",
-          ""
-        ],
-        [
-          "7º · Mult.7º prêmio, multiplicação",
-          "748",
-          "",
-          ""
-        ]
-      ]
-    },
-    {
-      "titulo": "Resultado do Jogo do Bicho RJ, 21:20, CORUJA",
-      "conteudo": [
-        [
-          "Prêmio",
-          "Milhar",
-          "Grupo",
-          "Bicho"
-        ],
-        [
-          "6º",
-          "3112",
-          "03",
-          "Burro"
-        ],
-        [
-          "7º",
-          "1535",
-          "09",
-          "Cobra"
-        ],
-        [
-          "8º",
-          "2151",
-          "13",
-          "Galo"
-        ],
-        [
-          "9º",
-          "8813",
-          "04",
-          "Borboleta"
-        ],
-        [
-          "10º",
-          "7754",
-          "14",
-          "Gato"
-        ]
-      ]
-    },
-    {
-      "titulo": "Resultado do Jogo do Bicho RJ, 18:20, PTN",
-      "conteudo": [
-        [
-          "Prêmio",
-          "Milhar",
-          "Grupo",
-          "Bicho"
-        ],
-        [
-          "1º",
-          "3962",
-          "16",
-          "Leão"
-        ],
-        [
-          "2º",
-          "7752",
-          "13",
-          "Galo"
-        ],
-        [
-          "3º",
-          "6272",
-          "18",
-          "Porco"
-        ],
-        [
-          "4º",
-          "3355",
-          "14",
-          "Gato"
-        ],
-        [
-          "5º",
-          "6048",
-          "12",
-          "Elefante"
-        ],
-        [
-          "6º · Soma6º prêmio, soma",
-          "7389",
-          "",
-          ""
-        ],
-        [
-          "7º · Mult.7º prêmio, multiplicação",
-          "713",
-          "",
-          ""
-        ]
-      ]
-    },
-    {
-      "titulo": "Resultado do Jogo do Bicho RJ, 18:20, PTN",
-      "conteudo": [
-        [
-          "Prêmio",
-          "Milhar",
-          "Grupo",
-          "Bicho"
-        ],
-        [
-          "6º",
-          "3763",
-          "16",
-          "Leão"
-        ],
-        [
-          "7º",
-          "9723",
-          "06",
-          "Cabra"
-        ],
-        [
-          "8º",
-          "6575",
-          "19",
-          "Pavão"
-        ],
-        [
-          "9º",
-          "2225",
-          "07",
-          "Carneiro"
-        ],
-        [
-          "10º",
-          "9675",
-          "19",
-          "Pavão"
-        ]
-      ]
-    },
-    {
-      "titulo": "Resultado do Jogo do Bicho RJ, 16:00, PTV",
-      "conteudo": [
-        [
-          "Prêmio",
-          "Milhar",
-          "Grupo",
-          "Bicho"
-        ],
-        [
-          "1º",
-          "3898",
-          "25",
-          "Vaca"
-        ],
-        [
-          "2º",
-          "2877",
-          "20",
-          "Peru"
-        ],
-        [
-          "3º",
-          "7685",
-          "22",
-          "Tigre"
-        ],
-        [
-          "4º",
-          "9265",
+          "5065",
           "17",
           "Macaco"
         ],
         [
-          "5º",
-          "8176",
-          "19",
-          "Pavão"
+          "2º",
+          "0194",
+          "24",
+          "Veado"
         ],
         [
-          "6º · Soma6º prêmio, soma",
-          "1901",
-          "",
-          ""
-        ],
-        [
-          "7º · Mult.7º prêmio, multiplicação",
-          "214",
-          "",
-          ""
-        ]
-      ]
-    },
-    {
-      "titulo": "Resultado do Jogo do Bicho RJ, 16:00, PTV",
-      "conteudo": [
-        [
-          "Prêmio",
-          "Milhar",
-          "Grupo",
-          "Bicho"
-        ],
-        [
-          "6º",
-          "3279",
-          "20",
-          "Peru"
-        ],
-        [
-          "7º",
-          "8862",
-          "16",
-          "Leão"
-        ],
-        [
-          "8º",
-          "9786",
-          "22",
-          "Tigre"
-        ],
-        [
-          "9º",
-          "8755",
-          "14",
-          "Gato"
-        ],
-        [
-          "10º",
-          "2583",
+          "3º",
+          "2483",
           "21",
           "Touro"
-        ]
-      ]
-    },
-    {
-      "titulo": "Resultado do Jogo do Bicho RJ, 14:20, PT",
-      "conteudo": [
-        [
-          "Prêmio",
-          "Milhar",
-          "Grupo",
-          "Bicho"
-        ],
-        [
-          "1º",
-          "6495",
-          "24",
-          "Veado"
-        ],
-        [
-          "2º",
-          "2134",
-          "09",
-          "Cobra"
-        ],
-        [
-          "3º",
-          "7700",
-          "25",
-          "Vaca"
         ],
         [
           "4º",
-          "2104",
-          "01",
-          "Avestruz"
+          "6649",
+          "13",
+          "Galo"
         ],
         [
           "5º",
-          "3299",
-          "25",
-          "Vaca"
-        ],
-        [
-          "6º · Soma6º prêmio, soma",
-          "1732",
-          "",
-          ""
-        ],
-        [
-          "7º · Mult.7º prêmio, multiplicação",
-          "860",
-          "",
-          ""
-        ]
-      ]
-    },
-    {
-      "titulo": "Resultado do Jogo do Bicho RJ, 14:20, PT",
-      "conteudo": [
-        [
-          "Prêmio",
-          "Milhar",
-          "Grupo",
-          "Bicho"
-        ],
-        [
-          "6º",
-          "6272",
-          "18",
-          "Porco"
-        ],
-        [
-          "7º",
-          "4171",
-          "18",
-          "Porco"
-        ],
-        [
-          "8º",
-          "9300",
-          "25",
-          "Vaca"
-        ],
-        [
-          "9º",
-          "5404",
-          "01",
-          "Avestruz"
-        ],
-        [
-          "10º",
-          "6879",
-          "20",
-          "Peru"
-        ]
-      ]
-    },
-    {
-      "titulo": "Resultado do Jogo do Bicho RJ, 11:20, PTM",
-      "conteudo": [
-        [
-          "Prêmio",
-          "Milhar",
-          "Grupo",
-          "Bicho"
-        ],
-        [
-          "1º",
-          "0538",
-          "10",
-          "Coelho"
-        ],
-        [
-          "2º",
-          "2523",
-          "06",
-          "Cabra"
-        ],
-        [
-          "3º",
-          "6037",
-          "10",
-          "Coelho"
-        ],
-        [
-          "4º",
-          "1333",
-          "09",
-          "Cobra"
-        ],
-        [
-          "5º",
-          "0496",
-          "24",
-          "Veado"
-        ],
-        [
-          "6º · Soma6º prêmio, soma",
-          "0927",
-          "",
-          ""
-        ],
-        [
-          "7º · Mult.7º prêmio, multiplicação",
-          "357",
-          "",
-          ""
-        ]
-      ]
-    },
-    {
-      "titulo": "Resultado do Jogo do Bicho RJ, 11:20, PTM",
-      "conteudo": [
-        [
-          "Prêmio",
-          "Milhar",
-          "Grupo",
-          "Bicho"
-        ],
-        [
-          "6º",
-          "0261",
-          "16",
-          "Leão"
-        ],
-        [
-          "7º",
-          "5503",
-          "01",
-          "Avestruz"
-        ],
-        [
-          "8º",
-          "3233",
-          "09",
-          "Cobra"
-        ],
-        [
-          "9º",
-          "8373",
-          "19",
-          "Pavão"
-        ],
-        [
-          "10º",
-          "8297",
-          "25",
-          "Vaca"
-        ]
-      ]
-    },
-    {
-      "titulo": "Resultado do Jogo do Bicho RJ, 09:20, PT",
-      "conteudo": [
-        [
-          "Prêmio",
-          "Milhar",
-          "Grupo",
-          "Bicho"
-        ],
-        [
-          "1º",
-          "2309",
-          "03",
-          "Burro"
-        ],
-        [
-          "2º",
-          "9028",
+          "1125",
           "07",
           "Carneiro"
         ],
         [
-          "3º",
-          "0399",
-          "25",
-          "Vaca"
-        ],
-        [
-          "4º",
-          "6554",
-          "14",
-          "Gato"
-        ],
-        [
-          "5º",
-          "2595",
-          "24",
-          "Veado"
-        ],
-        [
           "6º · Soma6º prêmio, soma",
-          "0885",
+          "5516",
           "",
           ""
         ],
         [
           "7º · Mult.7º prêmio, multiplicação",
-          "845",
+          "982",
           "",
           ""
         ]
@@ -2507,33 +2037,33 @@ const resultado = {
         ],
         [
           "6º",
-          "2906",
-          "02",
-          "Águia"
+          "5026",
+          "07",
+          "Carneiro"
         ],
         [
           "7º",
-          "3035",
-          "09",
-          "Cobra"
+          "0146",
+          "12",
+          "Elefante"
         ],
         [
           "8º",
-          "0295",
-          "24",
-          "Veado"
+          "6984",
+          "21",
+          "Touro"
         ],
         [
           "9º",
-          "9894",
-          "24",
-          "Veado"
+          "5439",
+          "10",
+          "Coelho"
         ],
         [
           "10º",
-          "7015",
-          "04",
-          "Borboleta"
+          "3111",
+          "03",
+          "Burro"
         ]
       ]
     }
