@@ -112,52 +112,6 @@ const palpites = {
       "Resultado do Jogo do Bicho LOTECE - CE, 11:00 (manhã)\nDeu Dezena, Palpite 2076 no 3º Prêmio!"
     ]
   },
-  "LOTEP": {
-    "palpites": [
-      "6220",
-      "6222",
-      "6229",
-      "6250",
-      "6252",
-      "6259",
-      "6200",
-      "6202",
-      "6209",
-      "6720",
-      "6722",
-      "6729",
-      "6750",
-      "6752",
-      "6759",
-      "6700",
-      "6702",
-      "6709",
-      "6820",
-      "6822",
-      "6829",
-      "6850",
-      "6852",
-      "6859",
-      "6800",
-      "6802",
-      "6809",
-      "2220",
-      "2222",
-      "2229"
-    ],
-    "frases": [
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 6209 no 4º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 6709 no 4º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 6809 no 4º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 6222 no 6º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Milhar, Palpite 6722 no 6º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 6822 no 6º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 2222 no 6º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 6250 no 8º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 6750 no 8º Prêmio!",
-      "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45\nDeu Dezena, Palpite 6850 no 8º Prêmio!"
-    ]
-  },
   "LOOK/GOIAS": {
     "palpites": [
       "0934",
@@ -204,6 +158,45 @@ const palpites = {
       "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 1650 no 5º Prêmio!",
       "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Centena, Palpite 3350 no 5º Prêmio!",
       "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 3350 no 5º Prêmio!"
+    ]
+  },
+  "LOTEP": {
+    "palpites": [
+      "7555",
+      "7550",
+      "7551",
+      "7565",
+      "7560",
+      "7561",
+      "7575",
+      "7570",
+      "7571",
+      "7955",
+      "7950",
+      "7951",
+      "7965",
+      "7960",
+      "7961",
+      "7975",
+      "7970",
+      "7971",
+      "7055",
+      "7050",
+      "7051",
+      "7065",
+      "7060",
+      "7061",
+      "7075",
+      "7070",
+      "7071",
+      "1555",
+      "1550",
+      "1551"
+    ],
+    "frases": [
+      "Resultado do Jogo do Bicho LOTEP - PB, 10:45\nDeu Dezena, Palpite 6250 no 2º Prêmio!",
+      "Resultado do Jogo do Bicho LOTEP - PB, 10:45\nDeu Dezena, Palpite 6750 no 2º Prêmio!",
+      "Resultado do Jogo do Bicho LOTEP - PB, 10:45\nDeu Dezena, Palpite 6850 no 2º Prêmio!"
     ]
   },
   "PT RIO": {
