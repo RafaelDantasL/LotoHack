@@ -1,6 +1,77 @@
 const resultado = {
   "BAHIA MALUCA": [
     {
+      "titulo": "21h - MALUCA - BA - Resultado do dia 23/12/2026 (Quarta-feira)",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "0676",
+          "19",
+          "Pavão"
+        ],
+        [
+          "2º",
+          "6550",
+          "13",
+          "Galo"
+        ],
+        [
+          "3º",
+          "7618",
+          "05",
+          "Cachorro"
+        ],
+        [
+          "4º",
+          "9834",
+          "09",
+          "Cobra"
+        ],
+        [
+          "5º",
+          "4601",
+          "01",
+          "Avestruz"
+        ],
+        [
+          "6º",
+          "5425",
+          "07",
+          "Carneiro"
+        ],
+        [
+          "7º",
+          "4512",
+          "03",
+          "Burro"
+        ],
+        [
+          "8º",
+          "7496",
+          "24",
+          "Veado"
+        ],
+        [
+          "9º",
+          "9131",
+          "08",
+          "Camelo"
+        ],
+        [
+          "10º",
+          "4163",
+          "16",
+          "Leão"
+        ]
+      ]
+    },
+    {
       "titulo": "20h FEDERAL - MALUCA - BA - Resultado do dia 23/12/2026 (Quarta-feira)",
       "conteudo": [
         [
@@ -286,6 +357,77 @@ const resultado = {
     }
   ],
   "BAHIA": [
+    {
+      "titulo": "21h - BA - Resultado do dia 23/12/2026 (Quarta-feira)",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "9760",
+          "15",
+          "Jacaré"
+        ],
+        [
+          "2º",
+          "8656",
+          "14",
+          "Gato"
+        ],
+        [
+          "3º",
+          "3157",
+          "15",
+          "Jacaré"
+        ],
+        [
+          "4º",
+          "4806",
+          "02",
+          "Águia"
+        ],
+        [
+          "5º",
+          "1064",
+          "16",
+          "Leão"
+        ],
+        [
+          "6º",
+          "9745",
+          "12",
+          "Elefante"
+        ],
+        [
+          "7º",
+          "1454",
+          "14",
+          "Gato"
+        ],
+        [
+          "8º",
+          "3912",
+          "03",
+          "Burro"
+        ],
+        [
+          "9º",
+          "1625",
+          "07",
+          "Carneiro"
+        ],
+        [
+          "10º",
+          "3614",
+          "04",
+          "Borboleta"
+        ]
+      ]
+    },
     {
       "titulo": "20h FEDERAL - BA - Resultado do dia 23/12/2026 (Quarta-feira)",
       "conteudo": [
