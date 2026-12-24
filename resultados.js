@@ -1,6 +1,77 @@
 const resultado = {
   "BAHIA MALUCA": [
     {
+      "titulo": "12h - MALUCA - BA - Resultado do dia 24/12/2026 (Quinta-feira)",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "8131",
+          "08",
+          "Camelo"
+        ],
+        [
+          "2º",
+          "1189",
+          "23",
+          "Urso"
+        ],
+        [
+          "3º",
+          "7658",
+          "15",
+          "Jacaré"
+        ],
+        [
+          "4º",
+          "6068",
+          "17",
+          "Macaco"
+        ],
+        [
+          "5º",
+          "7290",
+          "23",
+          "Urso"
+        ],
+        [
+          "6º",
+          "3939",
+          "10",
+          "Coelho"
+        ],
+        [
+          "7º",
+          "3110",
+          "03",
+          "Burro"
+        ],
+        [
+          "8º",
+          "4984",
+          "21",
+          "Touro"
+        ],
+        [
+          "9º",
+          "0548",
+          "12",
+          "Elefante"
+        ],
+        [
+          "10º",
+          "0422",
+          "06",
+          "Cabra"
+        ]
+      ]
+    },
+    {
       "titulo": "10h - MALUCA - Resultado do dia 24/12/2026 (Quinta-feira)",
       "conteudo": [
         [
@@ -73,6 +144,77 @@ const resultado = {
     }
   ],
   "BAHIA": [
+    {
+      "titulo": "12h - BA - Resultado do dia 24/12/2026 (Quinta-feira)",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "6718",
+          "05",
+          "Cachorro"
+        ],
+        [
+          "2º",
+          "0611",
+          "03",
+          "Burro"
+        ],
+        [
+          "3º",
+          "6583",
+          "21",
+          "Touro"
+        ],
+        [
+          "4º",
+          "8891",
+          "23",
+          "Urso"
+        ],
+        [
+          "5º",
+          "0927",
+          "07",
+          "Carneiro"
+        ],
+        [
+          "6º",
+          "0433",
+          "09",
+          "Cobra"
+        ],
+        [
+          "7º",
+          "5919",
+          "05",
+          "Cachorro"
+        ],
+        [
+          "8º",
+          "4813",
+          "04",
+          "Borboleta"
+        ],
+        [
+          "9º",
+          "8409",
+          "03",
+          "Burro"
+        ],
+        [
+          "10º",
+          "2240",
+          "10",
+          "Coelho"
+        ]
+      ]
+    },
     {
       "titulo": "10h - BA - Resultado do dia 24/12/2026 (Quinta-feira)",
       "conteudo": [
@@ -1085,6 +1227,59 @@ const resultado = {
     }
   ],
   "PT SP": [
+    {
+      "titulo": "Resultado do Jogo do Bicho SP, 12:00 - PTSP",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "4659",
+          "15",
+          "Jacaré"
+        ],
+        [
+          "2º",
+          "8576",
+          "19",
+          "Pavão"
+        ],
+        [
+          "3º",
+          "1973",
+          "19",
+          "Pavão"
+        ],
+        [
+          "4º",
+          "8059",
+          "15",
+          "Jacaré"
+        ],
+        [
+          "5º",
+          "7688",
+          "22",
+          "Tigre"
+        ],
+        [
+          "6º · Soma6º prêmio, soma",
+          "0955",
+          "",
+          ""
+        ],
+        [
+          "7º · Mult.7º prêmio, multiplicação",
+          "955",
+          "",
+          ""
+        ]
+      ]
+    },
     {
       "titulo": "Resultado do Jogo do Bicho SP, 10hs - PTSP",
       "conteudo": [
