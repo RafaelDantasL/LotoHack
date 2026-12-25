@@ -1,6 +1,77 @@
 const resultado = {
   "BAHIA MALUCA": [
     {
+      "titulo": "21h - MALUCA - BA - Resultado do dia 24/12/2026 (Quinta-feira)",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "1266",
+          "17",
+          "Macaco"
+        ],
+        [
+          "2º",
+          "2004",
+          "01",
+          "Avestruz"
+        ],
+        [
+          "3º",
+          "0919",
+          "05",
+          "Cachorro"
+        ],
+        [
+          "4º",
+          "1962",
+          "16",
+          "Leão"
+        ],
+        [
+          "5º",
+          "4628",
+          "07",
+          "Carneiro"
+        ],
+        [
+          "6º",
+          "1254",
+          "14",
+          "Gato"
+        ],
+        [
+          "7º",
+          "8240",
+          "10",
+          "Coelho"
+        ],
+        [
+          "8º",
+          "3396",
+          "24",
+          "Veado"
+        ],
+        [
+          "9º",
+          "6480",
+          "20",
+          "Peru"
+        ],
+        [
+          "10º",
+          "1141",
+          "11",
+          "Cavalo"
+        ]
+      ]
+    },
+    {
       "titulo": "19h - MALUCA - BA - Resultado do dia 24/12/2026 (Quinta-feira)",
       "conteudo": [
         [
@@ -286,6 +357,77 @@ const resultado = {
     }
   ],
   "BAHIA": [
+    {
+      "titulo": "21h - BA - Resultado do dia 24/12/2026 (Quinta-feira)",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "1021",
+          "06",
+          "Cabra"
+        ],
+        [
+          "2º",
+          "9902",
+          "01",
+          "Avestruz"
+        ],
+        [
+          "3º",
+          "6106",
+          "02",
+          "Águia"
+        ],
+        [
+          "4º",
+          "2946",
+          "12",
+          "Elefante"
+        ],
+        [
+          "5º",
+          "8264",
+          "16",
+          "Leão"
+        ],
+        [
+          "6º",
+          "6381",
+          "21",
+          "Touro"
+        ],
+        [
+          "7º",
+          "4322",
+          "06",
+          "Cabra"
+        ],
+        [
+          "8º",
+          "8945",
+          "12",
+          "Elefante"
+        ],
+        [
+          "9º",
+          "0604",
+          "01",
+          "Avestruz"
+        ],
+        [
+          "10º",
+          "1411",
+          "03",
+          "Burro"
+        ]
+      ]
+    },
     {
       "titulo": "19h - BA - Resultado do dia 24/12/2026 (Quinta-feira)",
       "conteudo": [
