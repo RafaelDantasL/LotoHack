@@ -86,6 +86,9 @@ const palpites = {
       "0500"
     ],
     "frases": [
+      "10h - BA - Resultado do dia 25/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 1245 no 7º Prêmio!",
+      "10h - BA - Resultado do dia 25/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 1445 no 7º Prêmio!",
+      "10h - BA - Resultado do dia 25/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 1645 no 7º Prêmio!",
       "10h - BA - Resultado do dia 25/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 7550 no 3º Prêmio!",
       "10h - BA - Resultado do dia 25/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 7250 no 3º Prêmio!",
       "10h - BA - Resultado do dia 25/12/2026 (Sexta-feira)\nDeu Dezena, Palpite 7750 no 3º Prêmio!",
