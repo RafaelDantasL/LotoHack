@@ -1313,6 +1313,77 @@ const resultado = {
           "Cabra"
         ]
       ]
+    },
+    {
+      "titulo": "Resultado do Jogo do Bicho PB, Paratodos 09:45",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "8186",
+          "22",
+          "Tigre"
+        ],
+        [
+          "2º",
+          "5196",
+          "24",
+          "Veado"
+        ],
+        [
+          "3º",
+          "2218",
+          "05",
+          "Cachorro"
+        ],
+        [
+          "4º",
+          "0555",
+          "14",
+          "Gato"
+        ],
+        [
+          "5º",
+          "5514",
+          "04",
+          "Borboleta"
+        ],
+        [
+          "6º",
+          "8520",
+          "05",
+          "Cachorro"
+        ],
+        [
+          "7º",
+          "1125",
+          "07",
+          "Carneiro"
+        ],
+        [
+          "8º",
+          "8915",
+          "04",
+          "Borboleta"
+        ],
+        [
+          "9º",
+          "6685",
+          "22",
+          "Tigre"
+        ],
+        [
+          "10º",
+          "6914",
+          "04",
+          "Borboleta"
+        ]
+      ]
     }
   ],
   "PT RIO": [
