@@ -534,6 +534,77 @@ const resultado = {
       ]
     },
     {
+      "titulo": "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 10:45",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "6623",
+          "06",
+          "Cabra"
+        ],
+        [
+          "2º",
+          "1117",
+          "05",
+          "Cachorro"
+        ],
+        [
+          "3º",
+          "9992",
+          "23",
+          "Urso"
+        ],
+        [
+          "4º",
+          "4163",
+          "16",
+          "Leão"
+        ],
+        [
+          "5º",
+          "5144",
+          "11",
+          "Cavalo"
+        ],
+        [
+          "6º",
+          "6194",
+          "24",
+          "Veado"
+        ],
+        [
+          "7º",
+          "6191",
+          "23",
+          "Urso"
+        ],
+        [
+          "8º",
+          "2196",
+          "24",
+          "Veado"
+        ],
+        [
+          "9º",
+          "3723",
+          "06",
+          "Cabra"
+        ],
+        [
+          "10º",
+          "5343",
+          "11",
+          "Cavalo"
+        ]
+      ]
+    },
+    {
       "titulo": "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 9:45",
       "conteudo": [
         [
@@ -601,6 +672,77 @@ const resultado = {
           "9424",
           "06",
           "Cabra"
+        ]
+      ]
+    },
+    {
+      "titulo": "Resultado do Jogo do Bicho LOTEP - PB, 10:45",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "0738",
+          "10",
+          "Coelho"
+        ],
+        [
+          "2º",
+          "2775",
+          "19",
+          "Pavão"
+        ],
+        [
+          "3º",
+          "0849",
+          "13",
+          "Galo"
+        ],
+        [
+          "4º",
+          "1491",
+          "23",
+          "Urso"
+        ],
+        [
+          "5º",
+          "4278",
+          "20",
+          "Peru"
+        ],
+        [
+          "6º",
+          "0201",
+          "01",
+          "Avestruz"
+        ],
+        [
+          "7º",
+          "7784",
+          "21",
+          "Touro"
+        ],
+        [
+          "8º",
+          "3749",
+          "13",
+          "Galo"
+        ],
+        [
+          "9º",
+          "8591",
+          "23",
+          "Urso"
+        ],
+        [
+          "10º",
+          "0456",
+          "14",
+          "Gato"
         ]
       ]
     }
