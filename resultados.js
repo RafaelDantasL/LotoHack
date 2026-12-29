@@ -1,6 +1,77 @@
 const resultado = {
   "BAHIA MALUCA": [
     {
+      "titulo": "21h - MALUCA - BA - Resultado do dia 28/12/2026 (Segunda-feira)",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "1280",
+          "20",
+          "Peru"
+        ],
+        [
+          "2º",
+          "6234",
+          "09",
+          "Cobra"
+        ],
+        [
+          "3º",
+          "4420",
+          "05",
+          "Cachorro"
+        ],
+        [
+          "4º",
+          "0806",
+          "02",
+          "Águia"
+        ],
+        [
+          "5º",
+          "2865",
+          "17",
+          "Macaco"
+        ],
+        [
+          "6º",
+          "7957",
+          "15",
+          "Jacaré"
+        ],
+        [
+          "7º",
+          "3581",
+          "21",
+          "Touro"
+        ],
+        [
+          "8º",
+          "4916",
+          "04",
+          "Borboleta"
+        ],
+        [
+          "9º",
+          "7003",
+          "01",
+          "Avestruz"
+        ],
+        [
+          "10º",
+          "2512",
+          "03",
+          "Burro"
+        ]
+      ]
+    },
+    {
       "titulo": "19h - MALUCA - BA - Resultado do dia 28/12/2026 (Segunda-feira)",
       "conteudo": [
         [
@@ -286,6 +357,77 @@ const resultado = {
     }
   ],
   "BAHIA": [
+    {
+      "titulo": "21h - BA - Resultado do dia 28/12/2026 (Segunda-feira)",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "0461",
+          "16",
+          "Leão"
+        ],
+        [
+          "2º",
+          "8422",
+          "06",
+          "Cabra"
+        ],
+        [
+          "3º",
+          "0238",
+          "10",
+          "Coelho"
+        ],
+        [
+          "4º",
+          "6040",
+          "10",
+          "Coelho"
+        ],
+        [
+          "5º",
+          "5682",
+          "21",
+          "Touro"
+        ],
+        [
+          "6º",
+          "7437",
+          "10",
+          "Coelho"
+        ],
+        [
+          "7º",
+          "0959",
+          "15",
+          "Jacaré"
+        ],
+        [
+          "8º",
+          "0185",
+          "22",
+          "Tigre"
+        ],
+        [
+          "9º",
+          "3617",
+          "05",
+          "Cachorro"
+        ],
+        [
+          "10º",
+          "2152",
+          "13",
+          "Galo"
+        ]
+      ]
+    },
     {
       "titulo": "19h - BA - Resultado do dia 28/12/2026 (Segunda-feira)",
       "conteudo": [
