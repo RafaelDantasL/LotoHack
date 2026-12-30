@@ -823,6 +823,77 @@ const resultado = {
       ]
     },
     {
+      "titulo": "Resultado do Jogo do Bicho LOTEP - PB, 12:45",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "1833",
+          "09",
+          "Cobra"
+        ],
+        [
+          "2º",
+          "3716",
+          "04",
+          "Borboleta"
+        ],
+        [
+          "3º",
+          "0966",
+          "17",
+          "Macaco"
+        ],
+        [
+          "4º",
+          "3218",
+          "05",
+          "Cachorro"
+        ],
+        [
+          "5º",
+          "0552",
+          "13",
+          "Galo"
+        ],
+        [
+          "6º",
+          "1303",
+          "01",
+          "Avestruz"
+        ],
+        [
+          "7º",
+          "8792",
+          "23",
+          "Urso"
+        ],
+        [
+          "8º",
+          "3161",
+          "16",
+          "Leão"
+        ],
+        [
+          "9º",
+          "3668",
+          "17",
+          "Macaco"
+        ],
+        [
+          "10º",
+          "7209",
+          "03",
+          "Burro"
+        ]
+      ]
+    },
+    {
       "titulo": "Resultado do Jogo do Bicho LOTEP - PB, 10:45",
       "conteudo": [
         [
@@ -890,6 +961,77 @@ const resultado = {
           "3276",
           "19",
           "Pavão"
+        ]
+      ]
+    },
+    {
+      "titulo": "Resultado do Jogo do Bicho CAMPINA GRANDE - PB, 12:45",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "7911",
+          "03",
+          "Burro"
+        ],
+        [
+          "2º",
+          "7186",
+          "22",
+          "Tigre"
+        ],
+        [
+          "3º",
+          "0245",
+          "12",
+          "Elefante"
+        ],
+        [
+          "4º",
+          "9475",
+          "19",
+          "Pavão"
+        ],
+        [
+          "5º",
+          "0984",
+          "21",
+          "Touro"
+        ],
+        [
+          "6º",
+          "7709",
+          "03",
+          "Burro"
+        ],
+        [
+          "7º",
+          "9124",
+          "06",
+          "Cabra"
+        ],
+        [
+          "8º",
+          "1847",
+          "12",
+          "Elefante"
+        ],
+        [
+          "9º",
+          "1655",
+          "14",
+          "Gato"
+        ],
+        [
+          "10º",
+          "6136",
+          "09",
+          "Cobra"
         ]
       ]
     },
@@ -1227,6 +1369,59 @@ const resultado = {
     }
   ],
   "PT SP": [
+    {
+      "titulo": "Resultado do Jogo do Bicho SP, 12:00 - PTSP",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "7506",
+          "02",
+          "Águia"
+        ],
+        [
+          "2º",
+          "7507",
+          "02",
+          "Águia"
+        ],
+        [
+          "3º",
+          "6002",
+          "01",
+          "Avestruz"
+        ],
+        [
+          "4º",
+          "4771",
+          "18",
+          "Porco"
+        ],
+        [
+          "5º",
+          "1706",
+          "02",
+          "Águia"
+        ],
+        [
+          "6º · Soma6º prêmio, soma",
+          "7492",
+          "",
+          ""
+        ],
+        [
+          "7º · Mult.7º prêmio, multiplicação",
+          "347",
+          "",
+          ""
+        ]
+      ]
+    },
     {
       "titulo": "Resultado do Jogo do Bicho SP, 10hs - PTSP",
       "conteudo": [
