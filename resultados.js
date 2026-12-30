@@ -1,6 +1,77 @@
 const resultado = {
   "BAHIA MALUCA": [
     {
+      "titulo": "12h - MALUCA - BA - Resultado do dia 30/12/2026 (Quarta-feira)",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "3724",
+          "06",
+          "Cabra"
+        ],
+        [
+          "2º",
+          "4476",
+          "19",
+          "Pavão"
+        ],
+        [
+          "3º",
+          "8585",
+          "22",
+          "Tigre"
+        ],
+        [
+          "4º",
+          "3354",
+          "14",
+          "Gato"
+        ],
+        [
+          "5º",
+          "1036",
+          "09",
+          "Cobra"
+        ],
+        [
+          "6º",
+          "3218",
+          "05",
+          "Cachorro"
+        ],
+        [
+          "7º",
+          "0231",
+          "08",
+          "Camelo"
+        ],
+        [
+          "8º",
+          "9162",
+          "16",
+          "Leão"
+        ],
+        [
+          "9º",
+          "9893",
+          "24",
+          "Veado"
+        ],
+        [
+          "10º",
+          "8016",
+          "04",
+          "Borboleta"
+        ]
+      ]
+    },
+    {
       "titulo": "10h - MALUCA - Resultado do dia 30/12/2026 (Quarta-feira)",
       "conteudo": [
         [
@@ -73,6 +144,77 @@ const resultado = {
     }
   ],
   "BAHIA": [
+    {
+      "titulo": "12h - BA - Resultado do dia 30/12/2026 (Quarta-feira)",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "3843",
+          "11",
+          "Cavalo"
+        ],
+        [
+          "2º",
+          "3547",
+          "12",
+          "Elefante"
+        ],
+        [
+          "3º",
+          "5872",
+          "18",
+          "Porco"
+        ],
+        [
+          "4º",
+          "4564",
+          "16",
+          "Leão"
+        ],
+        [
+          "5º",
+          "6301",
+          "01",
+          "Avestruz"
+        ],
+        [
+          "6º",
+          "9903",
+          "01",
+          "Avestruz"
+        ],
+        [
+          "7º",
+          "8122",
+          "06",
+          "Cabra"
+        ],
+        [
+          "8º",
+          "9631",
+          "08",
+          "Camelo"
+        ],
+        [
+          "9º",
+          "3218",
+          "05",
+          "Cachorro"
+        ],
+        [
+          "10º",
+          "6108",
+          "02",
+          "Águia"
+        ]
+      ]
+    },
     {
       "titulo": "10h - BA - Resultado do dia 30/12/2026 (Quarta-feira)",
       "conteudo": [
@@ -498,6 +640,59 @@ const resultado = {
           "7650",
           "13",
           "Galo"
+        ]
+      ]
+    },
+    {
+      "titulo": "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 11h",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "0381",
+          "21",
+          "Touro"
+        ],
+        [
+          "2º",
+          "7748",
+          "12",
+          "Elefante"
+        ],
+        [
+          "3º",
+          "4130",
+          "08",
+          "Camelo"
+        ],
+        [
+          "4º",
+          "9763",
+          "16",
+          "Leão"
+        ],
+        [
+          "5º",
+          "9648",
+          "12",
+          "Elefante"
+        ],
+        [
+          "6º · Soma6º prêmio, soma",
+          "1670",
+          "",
+          ""
+        ],
+        [
+          "7º · Mult.7º prêmio, multiplicação",
+          "951",
+          "",
+          ""
         ]
       ]
     },
@@ -1032,6 +1227,100 @@ const resultado = {
     }
   ],
   "PT SP": [
+    {
+      "titulo": "Resultado do Jogo do Bicho SP, 10hs - PTSP",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "8505",
+          "02",
+          "Águia"
+        ],
+        [
+          "2º",
+          "9263",
+          "16",
+          "Leão"
+        ],
+        [
+          "3º",
+          "4414",
+          "04",
+          "Borboleta"
+        ],
+        [
+          "4º",
+          "3947",
+          "12",
+          "Elefante"
+        ],
+        [
+          "5º",
+          "2748",
+          "12",
+          "Elefante"
+        ],
+        [
+          "6º · Soma6º prêmio, soma",
+          "8877",
+          "",
+          ""
+        ],
+        [
+          "7º · Mult.7º prêmio, multiplicação",
+          "781",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "titulo": "Resultado do Jogo do Bicho SP, 10hs - PTSP",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "6º",
+          "8943",
+          "11",
+          "Cavalo"
+        ],
+        [
+          "7º",
+          "5249",
+          "13",
+          "Galo"
+        ],
+        [
+          "8º",
+          "0614",
+          "04",
+          "Borboleta"
+        ],
+        [
+          "9º",
+          "5347",
+          "12",
+          "Elefante"
+        ],
+        [
+          "10º",
+          "9030",
+          "08",
+          "Camelo"
+        ]
+      ]
+    },
     {
       "titulo": "Resultado do Jogo do Bicho SP, 08hs - PTSP",
       "conteudo": [
