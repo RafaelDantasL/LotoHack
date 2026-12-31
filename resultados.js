@@ -1659,6 +1659,59 @@ const resultado = {
       ]
     },
     {
+      "titulo": "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 21h",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "4716",
+          "04",
+          "Borboleta"
+        ],
+        [
+          "2º",
+          "9824",
+          "06",
+          "Cabra"
+        ],
+        [
+          "3º",
+          "4195",
+          "24",
+          "Veado"
+        ],
+        [
+          "4º",
+          "4785",
+          "22",
+          "Tigre"
+        ],
+        [
+          "5º",
+          "0123",
+          "06",
+          "Cabra"
+        ],
+        [
+          "6º · Soma6º prêmio, soma",
+          "3643",
+          "",
+          ""
+        ],
+        [
+          "7º · Mult.7º prêmio, multiplicação",
+          "329",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
       "titulo": "Resultado do Jogo do Bicho BOA SORTE - GOIÁS, 18h",
       "conteudo": [
         [
