@@ -1,6 +1,77 @@
 const resultado = {
   "BAHIA MALUCA": [
     {
+      "titulo": "21h - MALUCA - BA - Resultado do dia 31/12/2026 (Quinta-feira)",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "8840",
+          "10",
+          "Coelho"
+        ],
+        [
+          "2º",
+          "8156",
+          "14",
+          "Gato"
+        ],
+        [
+          "3º",
+          "8690",
+          "23",
+          "Urso"
+        ],
+        [
+          "4º",
+          "2250",
+          "13",
+          "Galo"
+        ],
+        [
+          "5º",
+          "3464",
+          "16",
+          "Leão"
+        ],
+        [
+          "6º",
+          "1392",
+          "23",
+          "Urso"
+        ],
+        [
+          "7º",
+          "4128",
+          "07",
+          "Carneiro"
+        ],
+        [
+          "8º",
+          "9881",
+          "21",
+          "Touro"
+        ],
+        [
+          "9º",
+          "6181",
+          "21",
+          "Touro"
+        ],
+        [
+          "10º",
+          "2431",
+          "08",
+          "Camelo"
+        ]
+      ]
+    },
+    {
       "titulo": "19h - MALUCA - BA - Resultado do dia 31/12/2026 (Quinta-feira)",
       "conteudo": [
         [
@@ -286,6 +357,77 @@ const resultado = {
     }
   ],
   "BAHIA": [
+    {
+      "titulo": "21h - BA - Resultado do dia 31/12/2026 (Quinta-feira)",
+      "conteudo": [
+        [
+          "Prêmio",
+          "Milhar",
+          "Grupo",
+          "Bicho"
+        ],
+        [
+          "1º",
+          "2888",
+          "22",
+          "Tigre"
+        ],
+        [
+          "2º",
+          "2618",
+          "05",
+          "Cachorro"
+        ],
+        [
+          "3º",
+          "5954",
+          "14",
+          "Gato"
+        ],
+        [
+          "4º",
+          "0060",
+          "15",
+          "Jacaré"
+        ],
+        [
+          "5º",
+          "4643",
+          "11",
+          "Cavalo"
+        ],
+        [
+          "6º",
+          "6941",
+          "11",
+          "Cavalo"
+        ],
+        [
+          "7º",
+          "1813",
+          "04",
+          "Borboleta"
+        ],
+        [
+          "8º",
+          "8829",
+          "08",
+          "Camelo"
+        ],
+        [
+          "9º",
+          "1182",
+          "21",
+          "Touro"
+        ],
+        [
+          "10º",
+          "1342",
+          "11",
+          "Cavalo"
+        ]
+      ]
+    },
     {
       "titulo": "19h - BA - Resultado do dia 31/12/2026 (Quinta-feira)",
       "conteudo": [
