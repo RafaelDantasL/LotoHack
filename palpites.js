@@ -273,40 +273,5 @@ const palpites = {
       "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Centena, Palpite 1168 no 5º Prêmio!",
       "Resultado do Jogo do Bicho SP, 08hs - PTSP\nDeu Dezena, Palpite 1168 no 5º Prêmio!"
     ]
-  },
-  "LOTECE": {
-    "palpites": [
-      "3172",
-      "3171",
-      "3175",
-      "3152",
-      "3151",
-      "3155",
-      "3132",
-      "3131",
-      "3135",
-      "3472",
-      "3471",
-      "3475",
-      "3452",
-      "3451",
-      "3455",
-      "3432",
-      "3431",
-      "3435",
-      "3572",
-      "3571",
-      "3575",
-      "3552",
-      "3551",
-      "3555",
-      "3532",
-      "3531",
-      "3535",
-      "4172",
-      "4171",
-      "4175"
-    ],
-    "frases": []
   }
 };
