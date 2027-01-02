@@ -52,5 +52,45 @@ const palpites = {
       "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 4491 no 3º Prêmio!",
       "Resultado do Jogo do Bicho LOOK - GOIÁS, 07h\nDeu Dezena, Palpite 4091 no 3º Prêmio!"
     ]
+  },
+  "PT RIO": {
+    "palpites": [
+      "9201",
+      "9202",
+      "9204",
+      "9221",
+      "9222",
+      "9224",
+      "9241",
+      "9242",
+      "9244",
+      "9101",
+      "9102",
+      "9104",
+      "9121",
+      "9122",
+      "9124",
+      "9141",
+      "9142",
+      "9144",
+      "9401",
+      "9402",
+      "9404",
+      "9421",
+      "9422",
+      "9424",
+      "9441",
+      "9442",
+      "9444",
+      "4201",
+      "4202",
+      "4204"
+    ],
+    "frases": [
+      "Resultado do Jogo do Bicho RJ, 09:20, PT\nDeu Dezena, Palpite 4202 no 2º Prêmio!",
+      "Resultado do Jogo do Bicho RJ, 09:20, PT\nDeu Dezena, Palpite 4602 no 2º Prêmio!",
+      "Resultado do Jogo do Bicho RJ, 09:20, PT\nDeu Dezena, Palpite 4102 no 2º Prêmio!",
+      "Resultado do Jogo do Bicho RJ, 09:20, PT\nDeu Dezena, Palpite 8202 no 2º Prêmio!"
+    ]
   }
 };
